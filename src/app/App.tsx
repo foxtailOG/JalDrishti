@@ -5,7 +5,10 @@ import { WaterConsumptionChart } from "../app/components/WaterConsumptionChart";
 import { RainfallChart } from "../app/components/RainfallChart";
 import { DroughtRiskIndicator } from "../app/components/DroughtRiskIndicator";
 import { ForecastCards } from "../app/components/ForecastCards";
+import { WaterDemandPage } from "../app/pages/WaterDemandPage";
+
 import { useState } from "react";
+
 
 type TimeRange = "7D" | "30D" | "90D";
 type ModelType = "rf" | "lstm" | "ensemble";
@@ -54,48 +57,54 @@ export default function App() {
               </p>
             </div>
 
-            {activeView === "dashboard" && (
-              <>
-                {/* Filters */}
-                <DashboardFilters 
-                  area={area}
-                  timeRange={timeRange}
-                  modelType={modelType}
-                  onAreaChange={setArea}
-                  onTimeRangeChange={setTimeRange}
-                  onModelTypeChange={setModelType}
-                />
+            {/* Dashboard View */}
+{activeView === "dashboard" && (
+  <>
+    <DashboardFilters 
+      area={area}
+      timeRange={timeRange}
+      modelType={modelType}
+      onAreaChange={setArea}
+      onTimeRangeChange={setTimeRange}
+      onModelTypeChange={setModelType}
+    />
 
-                {/* Forecast Summary Cards */}
-                <ForecastCards modelType={modelType} area={area} />
+    <ForecastCards modelType={modelType} area={area} />
 
-                {/* Charts Grid */}
-                <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-                  {/* Water Consumption Chart - Takes 2 columns */}
-                  <div className="lg:col-span-2">
-                    <WaterConsumptionChart timeRange={timeRange} area={area} />
-                  </div>
+    <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div className="lg:col-span-2">
+        <WaterConsumptionChart timeRange={timeRange} area={area} />
+      </div>
 
-                  {/* Drought Risk Indicator - Takes 1 column */}
-                  <div className="lg:col-span-1">
-                    <DroughtRiskIndicator area={area} />
-                  </div>
-                </div>
+      <div className="lg:col-span-1">
+        <DroughtRiskIndicator area={area} />
+      </div>
+    </div>
 
-                {/* Rainfall Chart - Full Width */}
-                <div className="grid grid-cols-1">
-                  <RainfallChart timeRange={timeRange} area={area} />
-                </div>
-              </>
-            )}
+    <div className="grid grid-cols-1">
+      <RainfallChart timeRange={timeRange} area={area} />
+    </div>
+  </>
+)}
 
-            {activeView !== "dashboard" && (
-              <div className="bg-white rounded-lg shadow-md p-12 text-center">
-                <p className="text-gray-500 text-lg">
-                  {activeView.charAt(0).toUpperCase() + activeView.slice(1)} view content will be displayed here
-                </p>
-              </div>
-            )}
+{/* Water Demand Analysis View */}
+{activeView === "demand" && (
+  <WaterDemandPage
+    area={area}
+    timeRange={timeRange}
+    modelType={modelType}
+  />
+)}
+
+{/* Other Views Placeholder */}
+{activeView !== "dashboard" && activeView !== "demand" && (
+  <div className="bg-white rounded-lg shadow-md p-12 text-center">
+    <p className="text-gray-500 text-lg">
+      {activeView.charAt(0).toUpperCase() + activeView.slice(1)} view content will be displayed here
+    </p>
+  </div>
+)}
+
           </div>
         </main>
       </div>
