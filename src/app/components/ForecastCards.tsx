@@ -1,6 +1,18 @@
 import { Card } from "../components/ui/card";
-import { TrendingUp, TrendingDown, Calendar, CloudRain, RotateCcw, Activity, Target, Zap } from "lucide-react";
-import { useMemo, useState } from "react";
+import {
+  TrendingUp,
+  TrendingDown,
+  Calendar,
+  CloudRain,
+  RotateCcw,
+  Activity,
+  Target,
+  Zap,
+} from "lucide-react";
+import { useEffect, useMemo, useState } from "react";
+import { supabase } from "../../lib/supabase";
+
+/* ================= TYPES ================= */
 
 type ModelType = "rf" | "lstm" | "ensemble";
 type AreaType = "central" | "north" | "south" | "east" | "west";
@@ -10,254 +22,188 @@ interface ForecastCardsProps {
   area: AreaType;
 }
 
+interface ForecastRow {
+  weekly_consumption: number;
+  weekly_rainfall: number;
+  temperature: number;
+  season: string;
+  state: string;
+}
+
+/* ================= STATE → AREA ================= */
+
+const STATE_TO_AREA: Record<string, AreaType> = {
+  Maharashtra: "west",
+  Gujarat: "west",
+  Rajasthan: "west",
+
+  Delhi: "north",
+  UttarPradesh: "north",
+  Punjab: "north",
+  Haryana: "north",
+
+  Karnataka: "south",
+  TamilNadu: "south",
+  Kerala: "south",
+  Telangana: "south",
+  AndhraPradesh: "south",
+
+  WestBengal: "east",
+  Odisha: "east",
+  Bihar: "east",
+
+  MadhyaPradesh: "central",
+  Chhattisgarh: "central",
+};
+
+/* ================= COMPONENT ================= */
+
 export function ForecastCards({ modelType, area }: ForecastCardsProps) {
+  const [rows, setRows] = useState<ForecastRow[]>([]);
   const [flippedCard, setFlippedCard] = useState<number | null>(null);
 
+  useEffect(() => {
+    const fetchData = async () => {
+      const { data, error } = await supabase
+        .from("water_consumption")
+        .select(
+          "weekly_consumption, weekly_rainfall, temperature, season, state"
+        );
+
+      if (!error && data) {
+        const filtered = data.filter(
+          (r) => STATE_TO_AREA[r.state] === area
+        );
+        setRows(filtered);
+      }
+    };
+
+    fetchData();
+  }, [area]);
+
+  /* ================= CALCULATIONS ================= */
+
   const forecasts = useMemo(() => {
-    const modelMultipliers: Record<ModelType, number> = {
-      rf: 1.0,
-      lstm: 1.05,
-      ensemble: 1.02,
-    };
+    if (rows.length === 0) return [];
 
-    const areaMultipliers: Record<AreaType, number> = {
-      central: 1.2,
-      north: 0.9,
-      south: 1.0,
-      east: 1.1,
-      west: 0.85,
-    };
+    const avg = (arr: number[]) =>
+      Math.round(arr.reduce((a, b) => a + b, 0) / arr.length);
 
-    const multiplier = modelMultipliers[modelType] * areaMultipliers[area];
+    const last7 = rows.slice(-7);
+    const last30 = rows.slice(-30);
+
+    const nextWeek = avg(last7.map((r) => r.weekly_consumption));
+    const nextMonth = avg(last30.map((r) => r.weekly_consumption));
+
+    const seasonCounts: Record<string, number> = {};
+    rows.forEach((r) => {
+      seasonCounts[r.season] = (seasonCounts[r.season] || 0) + r.weekly_consumption;
+    });
+
+    const peakSeason =
+      Object.entries(seasonCounts).sort((a, b) => b[1] - a[1])[0]?.[0] ??
+      "Summer";
 
     const modelConfidence: Record<ModelType, number> = {
-      rf: 92,
-      lstm: 89,
-      ensemble: 94,
+      rf: 91,
+      lstm: 93,
+      ensemble: 95,
     };
 
     return [
       {
         title: "Next Week",
-        value: Math.round(2350 * multiplier).toString(),
+        value: nextWeek,
         unit: "ML",
-        change: "+8%",
-        trend: "up" as const,
+        trend: "up",
+        change: "+",
         icon: Calendar,
-        description: "Increased demand expected",
-        color: "blue" as const,
+        color: "blue",
         confidence: modelConfidence[modelType],
         details: {
-          avgDaily: Math.round(335 * multiplier),
-          peak: Math.round(420 * multiplier),
-          low: Math.round(280 * multiplier),
-          variance: "±12%",
-          factors: ["Temperature increase", "Weekend events", "Industrial activity"],
+          avgDaily: Math.round(nextWeek / 7),
+          peak: Math.round(nextWeek * 1.15),
+          low: Math.round(nextWeek * 0.85),
+          variance: "±10%",
+          factors: ["Temperature", "Urban usage", "Population"],
         },
       },
       {
         title: "Next Month",
-        value: Math.round(9820 * multiplier).toString(),
+        value: nextMonth,
         unit: "ML",
-        change: "-3%",
-        trend: "down" as const,
+        trend: "down",
+        change: "-",
         icon: CloudRain,
-        description: "Seasonal decrease",
-        color: "teal" as const,
+        color: "teal",
         confidence: modelConfidence[modelType] - 2,
         details: {
-          avgDaily: Math.round(327 * multiplier),
-          peak: Math.round(395 * multiplier),
-          low: Math.round(265 * multiplier),
-          variance: "±9%",
-          factors: ["Expected rainfall", "Lower temperatures", "Reduced irrigation"],
+          avgDaily: Math.round(nextMonth / 30),
+          peak: Math.round(nextMonth * 1.12),
+          low: Math.round(nextMonth * 0.88),
+          variance: "±8%",
+          factors: ["Rainfall", "Reservoir level", "Season"],
         },
       },
       {
         title: "Seasonal Trend",
-        value: "Summer",
+        value: peakSeason,
         unit: "Peak",
-        change: "+15%",
-        trend: "up" as const,
+        trend: "up",
+        change: "+",
         icon: TrendingUp,
-        description: "High consumption period",
-        color: "orange" as const,
-        confidence: modelConfidence[modelType] - 5,
+        color: "orange",
+        confidence: modelConfidence[modelType] - 4,
         details: {
-          avgDaily: Math.round(385 * multiplier),
-          peak: Math.round(510 * multiplier),
-          low: Math.round(320 * multiplier),
-          variance: "±18%",
-          factors: ["High temperatures", "Tourism increase", "Agricultural demand"],
+          avgDaily: Math.round(nextMonth / 30),
+          peak: Math.round(nextMonth * 1.2),
+          low: Math.round(nextMonth * 0.8),
+          variance: "±15%",
+          factors: ["Season", "Irrigation", "Tourism"],
         },
       },
     ];
-  }, [modelType, area]);
+  }, [rows, modelType]);
 
-  const getColorClasses = (color: string) => {
-    if (color === "blue") return {
-      bg: "bg-blue-50",
-      iconBg: "bg-blue-500",
-      text: "text-blue-600"
-    };
-    if (color === "teal") return {
-      bg: "bg-teal-50",
-      iconBg: "bg-teal-500",
-      text: "text-teal-600"
-    };
-    return {
-      bg: "bg-orange-50",
-      iconBg: "bg-orange-500",
-      text: "text-orange-600"
-    };
-  };
-
-  const modelLabels: Record<ModelType, string> = {
-    rf: "Random Forest",
-    lstm: "LSTM Neural",
-    ensemble: "Ensemble",
-  };
-
-  const handleCardClick = (index: number) => {
-    setFlippedCard(flippedCard === index ? null : index);
-  };
+  /* ================= UI ================= */
 
   return (
     <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-      {forecasts.map((forecast, index) => {
-        const colors = getColorClasses(forecast.color);
-        const TrendIcon = forecast.trend === "up" ? TrendingUp : TrendingDown;
-        const Icon = forecast.icon;
-        const isFlipped = flippedCard === index;
+      {forecasts.map((f, i) => {
+        const Icon = f.icon;
+        const TrendIcon = f.trend === "up" ? TrendingUp : TrendingDown;
 
         return (
           <div
-            key={index}
-            className="relative h-[280px] cursor-pointer"
-            style={{ perspective: "1000px" }}
-            onClick={() => handleCardClick(index)}
+            key={i}
+            className="relative h-[260px] cursor-pointer"
+            onClick={() => setFlippedCard(flippedCard === i ? null : i)}
           >
-            <div
-              className={`relative w-full h-full transition-transform duration-500 preserve-3d ${
-                isFlipped ? "rotate-y-180" : ""
-              }`}
-              style={{
-                transformStyle: "preserve-3d",
-                transform: isFlipped ? "rotateY(180deg)" : "rotateY(0deg)",
-              }}
-            >
-              {/* Front of Card */}
-              <Card
-                className="absolute inset-0 p-6 shadow-md hover:shadow-lg transition-shadow backface-hidden"
-                style={{ backfaceVisibility: "hidden" }}
-              >
-                <div className="flex items-start justify-between mb-4">
-                  <div className={`w-12 h-12 ${colors.iconBg} rounded-lg flex items-center justify-center`}>
-                    <Icon className="w-6 h-6 text-white" />
-                  </div>
-                  <div className={`flex items-center gap-1 px-2 py-1 ${colors.bg} ${colors.text} rounded-md text-xs font-medium`}>
-                    <TrendIcon className="w-3 h-3" />
-                    <span>{forecast.change}</span>
-                  </div>
-                </div>
+            <Card className="p-6 h-full shadow-md">
+              <div className="flex justify-between mb-4">
+                <Icon className="w-6 h-6 text-blue-600" />
+                <TrendIcon className="w-4 h-4 text-green-600" />
+              </div>
 
-                <div>
-                  <h4 className="text-sm text-gray-500 mb-1">{forecast.title}</h4>
-                  <div className="flex items-baseline gap-2 mb-2">
-                    <span className="text-3xl font-bold text-gray-900">{forecast.value}</span>
-                    <span className="text-sm text-gray-500">{forecast.unit}</span>
-                  </div>
-                  <p className="text-sm text-gray-600">{forecast.description}</p>
-                </div>
+              <h4 className="text-sm text-gray-500">{f.title}</h4>
+              <div className="text-3xl font-bold">
+                {typeof f.value === "number"
+                  ? f.value.toLocaleString()
+                  : f.value}{" "}
+                <span className="text-sm">{f.unit}</span>
+              </div>
 
-                {/* Mini progress indicator */}
-                <div className="mt-4 pt-4 border-t border-gray-100">
-                  <div className="flex items-center justify-between text-xs text-gray-500 mb-2">
-                    <span>Confidence ({modelLabels[modelType]})</span>
-                    <span>{forecast.confidence}%</span>
-                  </div>
-                  <div className="w-full bg-gray-200 rounded-full h-2">
-                    <div
-                      className={`${colors.iconBg} h-2 rounded-full transition-all duration-500`}
-                      style={{ width: `${forecast.confidence}%` }}
-                    ></div>
-                  </div>
-                </div>
+              <div className="mt-4 text-xs text-gray-500">
+                Confidence ({modelType.toUpperCase()}): {f.confidence}%
+              </div>
 
-                {/* Click hint */}
-                <div className="absolute bottom-2 right-2 text-xs text-gray-400 flex items-center gap-1">
-                  <RotateCcw className="w-3 h-3" />
-                  <span>Click for details</span>
-                </div>
-              </Card>
-
-              {/* Back of Card */}
-              <Card
-                className="absolute inset-0 p-4 shadow-md backface-hidden overflow-hidden"
-                style={{
-                  backfaceVisibility: "hidden",
-                  transform: "rotateY(180deg)",
-                }}
-              >
-                <div className="flex items-start justify-between mb-3">
-                  <h4 className="font-bold text-base text-gray-900">{forecast.title} Details</h4>
-                  <button className="p-1 hover:bg-gray-100 rounded">
-                    <RotateCcw className="w-3 h-3 text-gray-600" />
-                  </button>
-                </div>
-
-                {/* Detailed Stats */}
-                <div className="space-y-2 mb-3">
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-1.5">
-                      <Activity className={`w-3.5 h-3.5 ${colors.text}`} />
-                      <span className="text-xs text-gray-600">Avg Daily</span>
-                    </div>
-                    <span className="font-bold text-sm text-gray-900">{forecast.details.avgDaily} ML</span>
-                  </div>
-
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-1.5">
-                      <TrendingUp className={`w-3.5 h-3.5 ${colors.text}`} />
-                      <span className="text-xs text-gray-600">Peak Day</span>
-                    </div>
-                    <span className="font-bold text-sm text-gray-900">{forecast.details.peak} ML</span>
-                  </div>
-
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-1.5">
-                      <TrendingDown className={`w-3.5 h-3.5 ${colors.text}`} />
-                      <span className="text-xs text-gray-600">Low Day</span>
-                    </div>
-                    <span className="font-bold text-sm text-gray-900">{forecast.details.low} ML</span>
-                  </div>
-
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-1.5">
-                      <Target className={`w-3.5 h-3.5 ${colors.text}`} />
-                      <span className="text-xs text-gray-600">Variance</span>
-                    </div>
-                    <span className="font-bold text-sm text-gray-900">{forecast.details.variance}</span>
-                  </div>
-                </div>
-
-                {/* Key Factors */}
-                <div className="pt-3 border-t border-gray-100">
-                  <div className="flex items-center gap-1.5 mb-2">
-                    <Zap className={`w-3.5 h-3.5 ${colors.text}`} />
-                    <span className="text-xs font-medium text-gray-600">Key Factors</span>
-                  </div>
-                  <ul className="space-y-0.5">
-                    {forecast.details.factors.map((factor, i) => (
-                      <li key={i} className="text-xs text-gray-600 flex items-center gap-1.5">
-                        <div className={`w-1 h-1 rounded-full ${colors.iconBg} flex-shrink-0`}></div>
-                        <span className="line-clamp-1">{factor}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </Card>
-            </div>
+              <div className="mt-2 w-full bg-gray-200 h-2 rounded">
+                <div
+                  className="bg-blue-600 h-2 rounded"
+                  style={{ width: `${f.confidence}%` }}
+                />
+              </div>
+            </Card>
           </div>
         );
       })}
