@@ -6,6 +6,8 @@ import { RainfallChart } from "../app/components/RainfallChart";
 import { DroughtRiskIndicator } from "../app/components/DroughtRiskIndicator";
 import { ForecastCards } from "../app/components/ForecastCards";
 import { WaterDemandPage } from "../app/pages/WaterDemandPage";
+import { ForecastingPage } from "../app/pages/ForecastingPage";
+
 import { AdvancedAnalyticsPage } from "../app/pages/AdvancedAnalyticsPage";
 
 import { useState } from "react";
@@ -112,6 +114,10 @@ export default function App() {
                 modelType={modelType}
               />
             )}
+            {activeView === "forecasts" && (
+  <ForecastingPage modelType={modelType} />
+)}
+
 
             {/* ADVANCED ANALYTICS */}
             {activeView === "analytics" && (
@@ -122,15 +128,14 @@ export default function App() {
             )}
 
             {/* PLACEHOLDER FOR REMAINING VIEWS */}
-            {!["dashboard", "demand", "analytics"].includes(activeView) && (
-              <div className="bg-white rounded-lg shadow-md p-12 text-center">
-                <p className="text-gray-500 text-lg">
-                  {activeView.charAt(0).toUpperCase() +
-                    activeView.slice(1)}{" "}
-                  view content will be displayed here
-                </p>
-              </div>
-            )}
+            {!["dashboard", "demand", "analytics", "forecasts"].includes(activeView) && (
+  <div className="bg-white rounded-lg shadow-md p-12 text-center">
+    <p className="text-gray-500 text-lg">
+      {activeView.charAt(0).toUpperCase() + activeView.slice(1)} view content will be displayed here
+    </p>
+  </div>
+)}
+
           </div>
         </main>
       </div>
