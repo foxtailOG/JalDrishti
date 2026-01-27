@@ -6,14 +6,21 @@ import { RainfallChart } from "../app/components/RainfallChart";
 import { DroughtRiskIndicator } from "../app/components/DroughtRiskIndicator";
 import { ForecastCards } from "../app/components/ForecastCards";
 import { WaterDemandPage } from "../app/pages/WaterDemandPage";
+import { AdvancedAnalyticsPage } from "../app/pages/AdvancedAnalyticsPage";
 
 import { useState } from "react";
-
 
 type TimeRange = "7D" | "30D" | "90D";
 type ModelType = "rf" | "lstm" | "ensemble";
 type AreaType = "central" | "north" | "south" | "east" | "west";
-type ActiveView = "dashboard" | "demand" | "analytics" | "forecasts" | "alerts" | "reports" | "settings";
+type ActiveView =
+  | "dashboard"
+  | "demand"
+  | "analytics"
+  | "forecasts"
+  | "alerts"
+  | "reports"
+  | "settings";
 
 export default function App() {
   const [area, setArea] = useState<AreaType>("central");
@@ -27,12 +34,13 @@ export default function App() {
       {/* Sidebar */}
       <DashboardSidebar activeView={activeView} onViewChange={setActiveView} />
 
-      {/* Main Content Area */}
+      {/* Main Content */}
       <div className="ml-64">
-        {/* Header */}
-        <DashboardHeader searchQuery={searchQuery} onSearchChange={setSearchQuery} />
+        <DashboardHeader
+          searchQuery={searchQuery}
+          onSearchChange={setSearchQuery}
+        />
 
-        {/* Dashboard Content */}
         <main className="pt-16 p-8">
           <div className="max-w-[1600px] mx-auto space-y-6">
             {/* Page Title */}
@@ -46,65 +54,83 @@ export default function App() {
                 {activeView === "reports" && "Reports & Exports"}
                 {activeView === "settings" && "System Settings"}
               </h1>
+
               <p className="text-gray-600">
-                {activeView === "dashboard" && "Real-time monitoring and predictive analytics for water resource management"}
-                {activeView === "demand" && "Detailed water demand patterns and consumption analysis"}
-                {activeView === "analytics" && "Deep dive into historical trends and predictions"}
-                {activeView === "forecasts" && "Machine learning model performance and configurations"}
-                {activeView === "alerts" && "Critical notifications and system warnings"}
-                {activeView === "reports" && "Generate and download custom reports"}
-                {activeView === "settings" && "Configure system parameters and preferences"}
+                {activeView === "dashboard" &&
+                  "Real-time monitoring and predictive analytics for water resource management"}
+                {activeView === "demand" &&
+                  "Detailed water demand patterns and consumption analysis"}
+                {activeView === "analytics" &&
+                  "AI-driven weekly demand prediction and advanced insights"}
+                {activeView === "forecasts" &&
+                  "Machine learning model performance and configurations"}
+                {activeView === "alerts" &&
+                  "Critical notifications and system warnings"}
+                {activeView === "reports" &&
+                  "Generate and download custom reports"}
+                {activeView === "settings" &&
+                  "Configure system parameters and preferences"}
               </p>
             </div>
 
-            {/* Dashboard View */}
-{activeView === "dashboard" && (
-  <>
-    <DashboardFilters 
-      area={area}
-      timeRange={timeRange}
-      modelType={modelType}
-      onAreaChange={setArea}
-      onTimeRangeChange={setTimeRange}
-      onModelTypeChange={setModelType}
-    />
+            {/* DASHBOARD */}
+            {activeView === "dashboard" && (
+              <>
+                <DashboardFilters
+                  area={area}
+                  timeRange={timeRange}
+                  modelType={modelType}
+                  onAreaChange={setArea}
+                  onTimeRangeChange={setTimeRange}
+                  onModelTypeChange={setModelType}
+                />
 
-    <ForecastCards modelType={modelType} area={area} />
+                <ForecastCards modelType={modelType} area={area} />
 
-    <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-      <div className="lg:col-span-2">
-        <WaterConsumptionChart timeRange={timeRange} area={area} />
-      </div>
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                  <div className="lg:col-span-2">
+                    <WaterConsumptionChart
+                      timeRange={timeRange}
+                      area={area}
+                    />
+                  </div>
 
-      <div className="lg:col-span-1">
-        <DroughtRiskIndicator area={area} />
-      </div>
-    </div>
+                  <div className="lg:col-span-1">
+                    <DroughtRiskIndicator area={area} />
+                  </div>
+                </div>
 
-    <div className="grid grid-cols-1">
-      <RainfallChart timeRange={timeRange} area={area} />
-    </div>
-  </>
-)}
+                <RainfallChart timeRange={timeRange} area={area} />
+              </>
+            )}
 
-{/* Water Demand Analysis View */}
-{activeView === "demand" && (
-  <WaterDemandPage
-    area={area}
-    timeRange={timeRange}
-    modelType={modelType}
-  />
-)}
+            {/* WATER DEMAND ANALYSIS */}
+            {activeView === "demand" && (
+              <WaterDemandPage
+                area={area}
+                timeRange={timeRange}
+                modelType={modelType}
+              />
+            )}
 
-{/* Other Views Placeholder */}
-{activeView !== "dashboard" && activeView !== "demand" && (
-  <div className="bg-white rounded-lg shadow-md p-12 text-center">
-    <p className="text-gray-500 text-lg">
-      {activeView.charAt(0).toUpperCase() + activeView.slice(1)} view content will be displayed here
-    </p>
-  </div>
-)}
+            {/* ADVANCED ANALYTICS */}
+            {activeView === "analytics" && (
+              <AdvancedAnalyticsPage
+                area={area}
+                modelType={modelType}
+              />
+            )}
 
+            {/* PLACEHOLDER FOR REMAINING VIEWS */}
+            {!["dashboard", "demand", "analytics"].includes(activeView) && (
+              <div className="bg-white rounded-lg shadow-md p-12 text-center">
+                <p className="text-gray-500 text-lg">
+                  {activeView.charAt(0).toUpperCase() +
+                    activeView.slice(1)}{" "}
+                  view content will be displayed here
+                </p>
+              </div>
+            )}
           </div>
         </main>
       </div>
