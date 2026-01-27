@@ -1,0 +1,1769 @@
+Week,District,Weekly_Water_Consumption_MLD,Weekly_Rainfall_mm,Reservoir_Level_Percentage,Drought_Risk,State
+07-01-2024,Kamrup Metropolitan,388,203,18,Moderate,Assam
+07-01-2024,Kamrup,1402,288,52,Low,Assam
+07-01-2024,Nalbari,276,291,12,Low,Assam
+07-01-2024,Barpeta,1565,110,90,Moderate,Assam
+07-01-2024,Goalpara,254,283,45,Low,Assam
+07-01-2024,Dhubri,525,134,8,Moderate,Assam
+07-01-2024,Kokrajhar,1110,66,54,High,Assam
+07-01-2024,Chirang,1424,155,98,Moderate,Assam
+07-01-2024,Baksa,579,368,20,Low,Assam
+07-01-2024,Udalguri,1295,394,36,Low,Assam
+07-01-2024,Darrang,448,214,69,Moderate,Assam
+07-01-2024,Sonitpur,920,61,69,High,Assam
+07-01-2024,Biswanath,678,319,40,Low,Assam
+07-01-2024,Lakhimpur,1114,14,1,High,Assam
+07-01-2024,Dhemaji,1533,373,54,Low,Assam
+07-01-2024,Tinsukia,421,224,36,Low,Assam
+07-01-2024,Dibrugarh,816,153,80,Moderate,Assam
+07-01-2024,Sivasagar,496,161,36,Moderate,Assam
+07-01-2024,Charaideo,1644,64,51,High,Assam
+07-01-2024,Jorhat,1444,399,56,Low,Assam
+07-01-2024,Majuli,710,212,49,Moderate,Assam
+07-01-2024,Golaghat,598,56,75,High,Assam
+07-01-2024,Karbi Anglong,1103,97,44,High,Assam
+07-01-2024,West Karbi Anglong,822,444,55,Low,Assam
+07-01-2024,Hojai,1217,149,9,Moderate,Assam
+07-01-2024,Nagaon,761,434,17,Low,Assam
+07-01-2024,Morigaon,474,143,67,Moderate,Assam
+07-01-2024,Cachar,706,14,20,High,Assam
+07-01-2024,Hailakandi,1623,129,79,Moderate,Assam
+07-01-2024,Karimganj,642,369,12,Low,Assam
+07-01-2024,Dima Hasao,252,240,4,Low,Assam
+07-01-2024,South Salmara-Mankachar,1009,180,95,Moderate,Assam
+07-01-2024,Bajali,1291,9,72,High,Assam
+07-01-2024,Tamulpur,190,192,86,Moderate,Assam
+14-01-2024,Kamrup Metropolitan,372,58,28,High,Assam
+14-01-2024,Kamrup,1461,334,64,Low,Assam
+14-01-2024,Nalbari,590,341,78,Low,Assam
+14-01-2024,Barpeta,842,169,94,Moderate,Assam
+14-01-2024,Goalpara,473,0,2,High,Assam
+14-01-2024,Dhubri,768,430,52,Low,Assam
+14-01-2024,Kokrajhar,861,112,49,Moderate,Assam
+14-01-2024,Chirang,1081,187,84,Moderate,Assam
+14-01-2024,Baksa,1005,227,42,Low,Assam
+14-01-2024,Udalguri,1061,363,3,Low,Assam
+14-01-2024,Darrang,1327,296,67,Low,Assam
+14-01-2024,Sonitpur,1350,245,31,Low,Assam
+14-01-2024,Biswanath,1324,230,79,Low,Assam
+14-01-2024,Lakhimpur,871,351,28,Low,Assam
+14-01-2024,Dhemaji,1163,433,73,Low,Assam
+14-01-2024,Tinsukia,1172,63,64,High,Assam
+14-01-2024,Dibrugarh,566,34,85,High,Assam
+14-01-2024,Sivasagar,867,56,0,High,Assam
+14-01-2024,Charaideo,379,144,97,Moderate,Assam
+14-01-2024,Jorhat,1617,202,84,Moderate,Assam
+14-01-2024,Majuli,532,81,92,High,Assam
+14-01-2024,Golaghat,390,66,73,High,Assam
+14-01-2024,Karbi Anglong,1032,427,64,Low,Assam
+14-01-2024,West Karbi Anglong,615,107,51,Moderate,Assam
+14-01-2024,Hojai,697,239,19,Low,Assam
+14-01-2024,Nagaon,1083,322,6,Low,Assam
+14-01-2024,Morigaon,1397,417,68,Low,Assam
+14-01-2024,Cachar,1446,405,14,Low,Assam
+14-01-2024,Hailakandi,1401,371,80,Low,Assam
+14-01-2024,Karimganj,1490,281,7,Low,Assam
+14-01-2024,Dima Hasao,837,221,47,Low,Assam
+14-01-2024,South Salmara-Mankachar,1017,330,82,Low,Assam
+14-01-2024,Bajali,1212,399,21,Low,Assam
+14-01-2024,Tamulpur,679,158,6,Moderate,Assam
+21-01-2024,Kamrup Metropolitan,576,381,54,Low,Assam
+21-01-2024,Kamrup,1140,445,73,Low,Assam
+21-01-2024,Nalbari,474,165,94,Moderate,Assam
+21-01-2024,Barpeta,1317,422,61,Low,Assam
+21-01-2024,Goalpara,261,71,26,High,Assam
+21-01-2024,Dhubri,638,436,76,Low,Assam
+21-01-2024,Kokrajhar,786,89,5,High,Assam
+21-01-2024,Chirang,1628,10,35,High,Assam
+21-01-2024,Baksa,592,365,27,Low,Assam
+21-01-2024,Udalguri,1129,289,91,Low,Assam
+21-01-2024,Darrang,1448,181,36,Moderate,Assam
+21-01-2024,Sonitpur,835,222,10,Low,Assam
+21-01-2024,Biswanath,670,346,87,Low,Assam
+21-01-2024,Lakhimpur,1386,408,18,Low,Assam
+21-01-2024,Dhemaji,983,209,59,Moderate,Assam
+21-01-2024,Tinsukia,375,21,69,High,Assam
+21-01-2024,Dibrugarh,1273,144,41,Moderate,Assam
+21-01-2024,Sivasagar,1426,359,6,Low,Assam
+21-01-2024,Charaideo,563,224,22,Low,Assam
+21-01-2024,Jorhat,1303,75,65,High,Assam
+21-01-2024,Majuli,1316,86,83,High,Assam
+21-01-2024,Golaghat,464,4,48,High,Assam
+21-01-2024,Karbi Anglong,1274,15,4,High,Assam
+21-01-2024,West Karbi Anglong,1603,391,75,Low,Assam
+21-01-2024,Hojai,585,411,91,Low,Assam
+21-01-2024,Nagaon,994,373,13,Low,Assam
+21-01-2024,Morigaon,834,69,79,High,Assam
+21-01-2024,Cachar,452,250,2,Low,Assam
+21-01-2024,Hailakandi,1024,149,50,Moderate,Assam
+21-01-2024,Karimganj,1412,389,59,Low,Assam
+21-01-2024,Dima Hasao,730,210,18,Moderate,Assam
+21-01-2024,South Salmara-Mankachar,1258,117,87,Moderate,Assam
+21-01-2024,Bajali,1157,370,16,Low,Assam
+21-01-2024,Tamulpur,294,234,84,Low,Assam
+28-01-2024,Kamrup Metropolitan,1478,208,45,Moderate,Assam
+28-01-2024,Kamrup,1361,219,62,Moderate,Assam
+28-01-2024,Nalbari,946,360,25,Low,Assam
+28-01-2024,Barpeta,642,56,89,High,Assam
+28-01-2024,Goalpara,720,320,28,Low,Assam
+28-01-2024,Dhubri,314,21,99,High,Assam
+28-01-2024,Kokrajhar,1195,336,71,Low,Assam
+28-01-2024,Chirang,1306,318,90,Low,Assam
+28-01-2024,Baksa,981,138,95,Moderate,Assam
+28-01-2024,Udalguri,1658,352,0,Low,Assam
+28-01-2024,Darrang,1134,150,46,Moderate,Assam
+28-01-2024,Sonitpur,1567,337,66,Low,Assam
+28-01-2024,Biswanath,386,133,61,Moderate,Assam
+28-01-2024,Lakhimpur,1221,351,36,Low,Assam
+28-01-2024,Dhemaji,1636,11,32,High,Assam
+28-01-2024,Tinsukia,783,240,66,Low,Assam
+28-01-2024,Dibrugarh,1604,406,24,Low,Assam
+28-01-2024,Sivasagar,245,12,98,High,Assam
+28-01-2024,Charaideo,641,133,95,Moderate,Assam
+28-01-2024,Jorhat,255,4,9,High,Assam
+28-01-2024,Majuli,889,199,96,Moderate,Assam
+28-01-2024,Golaghat,394,336,28,Low,Assam
+28-01-2024,Karbi Anglong,1305,180,78,Moderate,Assam
+28-01-2024,West Karbi Anglong,577,256,13,Low,Assam
+28-01-2024,Hojai,309,59,46,High,Assam
+28-01-2024,Nagaon,724,296,45,Low,Assam
+28-01-2024,Morigaon,747,73,1,High,Assam
+28-01-2024,Cachar,845,77,71,High,Assam
+28-01-2024,Hailakandi,224,442,69,Low,Assam
+28-01-2024,Karimganj,880,289,1,Low,Assam
+28-01-2024,Dima Hasao,581,130,8,Moderate,Assam
+28-01-2024,South Salmara-Mankachar,232,40,80,High,Assam
+28-01-2024,Bajali,433,395,87,Low,Assam
+28-01-2024,Tamulpur,211,216,13,Moderate,Assam
+04-02-2024,Kamrup Metropolitan,1127,428,79,Low,Assam
+04-02-2024,Kamrup,892,127,99,Moderate,Assam
+04-02-2024,Nalbari,1486,159,56,Moderate,Assam
+04-02-2024,Barpeta,244,64,98,High,Assam
+04-02-2024,Goalpara,1526,261,68,Low,Assam
+04-02-2024,Dhubri,718,44,5,High,Assam
+04-02-2024,Kokrajhar,625,154,93,Moderate,Assam
+04-02-2024,Chirang,1153,37,8,High,Assam
+04-02-2024,Baksa,904,305,81,Low,Assam
+04-02-2024,Udalguri,1554,205,39,Moderate,Assam
+04-02-2024,Darrang,180,287,59,Low,Assam
+04-02-2024,Sonitpur,1077,100,10,High,Assam
+04-02-2024,Biswanath,862,78,46,High,Assam
+04-02-2024,Lakhimpur,924,408,47,Low,Assam
+04-02-2024,Dhemaji,1113,306,20,Low,Assam
+04-02-2024,Tinsukia,948,54,94,High,Assam
+04-02-2024,Dibrugarh,307,426,94,Low,Assam
+04-02-2024,Sivasagar,1433,206,52,Moderate,Assam
+04-02-2024,Charaideo,249,194,90,Moderate,Assam
+04-02-2024,Jorhat,470,354,76,Low,Assam
+04-02-2024,Majuli,558,440,5,Low,Assam
+04-02-2024,Golaghat,1201,341,89,Low,Assam
+04-02-2024,Karbi Anglong,776,140,27,Moderate,Assam
+04-02-2024,West Karbi Anglong,924,413,55,Low,Assam
+04-02-2024,Hojai,281,40,74,High,Assam
+04-02-2024,Nagaon,337,357,67,Low,Assam
+04-02-2024,Morigaon,1292,315,69,Low,Assam
+04-02-2024,Cachar,818,321,40,Low,Assam
+04-02-2024,Hailakandi,1107,157,32,Moderate,Assam
+04-02-2024,Karimganj,765,292,5,Low,Assam
+04-02-2024,Dima Hasao,1145,421,34,Low,Assam
+04-02-2024,South Salmara-Mankachar,191,440,94,Low,Assam
+04-02-2024,Bajali,759,62,87,High,Assam
+04-02-2024,Tamulpur,1665,135,64,Moderate,Assam
+11-02-2024,Kamrup Metropolitan,1181,32,67,High,Assam
+11-02-2024,Kamrup,1411,178,27,Moderate,Assam
+11-02-2024,Nalbari,1408,298,85,Low,Assam
+11-02-2024,Barpeta,1216,293,83,Low,Assam
+11-02-2024,Goalpara,1045,176,88,Moderate,Assam
+11-02-2024,Dhubri,241,123,86,Moderate,Assam
+11-02-2024,Kokrajhar,584,342,68,Low,Assam
+11-02-2024,Chirang,788,358,2,Low,Assam
+11-02-2024,Baksa,1341,437,94,Low,Assam
+11-02-2024,Udalguri,730,180,21,Moderate,Assam
+11-02-2024,Darrang,247,244,65,Low,Assam
+11-02-2024,Sonitpur,1429,78,52,High,Assam
+11-02-2024,Biswanath,801,347,96,Low,Assam
+11-02-2024,Lakhimpur,672,403,39,Low,Assam
+11-02-2024,Dhemaji,1242,149,52,Moderate,Assam
+11-02-2024,Tinsukia,474,206,94,Moderate,Assam
+11-02-2024,Dibrugarh,549,52,85,High,Assam
+11-02-2024,Sivasagar,501,439,69,Low,Assam
+11-02-2024,Charaideo,334,45,75,High,Assam
+11-02-2024,Jorhat,879,373,35,Low,Assam
+11-02-2024,Majuli,1075,182,88,Moderate,Assam
+11-02-2024,Golaghat,1016,338,9,Low,Assam
+11-02-2024,Karbi Anglong,1443,347,68,Low,Assam
+11-02-2024,West Karbi Anglong,241,329,46,Low,Assam
+11-02-2024,Hojai,575,208,87,Moderate,Assam
+11-02-2024,Nagaon,990,203,85,Moderate,Assam
+11-02-2024,Morigaon,1208,415,29,Low,Assam
+11-02-2024,Cachar,356,129,98,Moderate,Assam
+11-02-2024,Hailakandi,1450,253,71,Low,Assam
+11-02-2024,Karimganj,1465,387,54,Low,Assam
+11-02-2024,Dima Hasao,1443,88,80,High,Assam
+11-02-2024,South Salmara-Mankachar,1645,262,45,Low,Assam
+11-02-2024,Bajali,505,15,35,High,Assam
+11-02-2024,Tamulpur,184,86,17,High,Assam
+18-02-2024,Kamrup Metropolitan,873,391,94,Low,Assam
+18-02-2024,Kamrup,1252,401,63,Low,Assam
+18-02-2024,Nalbari,797,170,71,Moderate,Assam
+18-02-2024,Barpeta,783,11,13,High,Assam
+18-02-2024,Goalpara,1199,225,22,Low,Assam
+18-02-2024,Dhubri,402,12,77,High,Assam
+18-02-2024,Kokrajhar,461,91,49,High,Assam
+18-02-2024,Chirang,1495,275,78,Low,Assam
+18-02-2024,Baksa,1516,345,42,Low,Assam
+18-02-2024,Udalguri,901,14,53,High,Assam
+18-02-2024,Darrang,1318,46,30,High,Assam
+18-02-2024,Sonitpur,1298,71,88,High,Assam
+18-02-2024,Biswanath,1277,306,72,Low,Assam
+18-02-2024,Lakhimpur,1170,376,66,Low,Assam
+18-02-2024,Dhemaji,570,45,42,High,Assam
+18-02-2024,Tinsukia,945,360,87,Low,Assam
+18-02-2024,Dibrugarh,1125,433,96,Low,Assam
+18-02-2024,Sivasagar,424,275,62,Low,Assam
+18-02-2024,Charaideo,1387,167,89,Moderate,Assam
+18-02-2024,Jorhat,834,272,20,Low,Assam
+18-02-2024,Majuli,966,148,28,Moderate,Assam
+18-02-2024,Golaghat,350,39,29,High,Assam
+18-02-2024,Karbi Anglong,1134,61,48,High,Assam
+18-02-2024,West Karbi Anglong,1163,277,15,Low,Assam
+18-02-2024,Hojai,911,372,96,Low,Assam
+18-02-2024,Nagaon,302,419,75,Low,Assam
+18-02-2024,Morigaon,1609,270,85,Low,Assam
+18-02-2024,Cachar,1331,99,32,High,Assam
+18-02-2024,Hailakandi,407,438,84,Low,Assam
+18-02-2024,Karimganj,634,175,72,Moderate,Assam
+18-02-2024,Dima Hasao,453,329,19,Low,Assam
+18-02-2024,South Salmara-Mankachar,463,112,58,Moderate,Assam
+18-02-2024,Bajali,608,428,80,Low,Assam
+18-02-2024,Tamulpur,1364,41,96,High,Assam
+25-02-2024,Kamrup Metropolitan,982,129,92,Moderate,Assam
+25-02-2024,Kamrup,1385,103,16,Moderate,Assam
+25-02-2024,Nalbari,351,178,76,Moderate,Assam
+25-02-2024,Barpeta,483,267,28,Low,Assam
+25-02-2024,Goalpara,658,248,13,Low,Assam
+25-02-2024,Dhubri,1543,434,84,Low,Assam
+25-02-2024,Kokrajhar,378,378,12,Low,Assam
+25-02-2024,Chirang,268,333,29,Low,Assam
+25-02-2024,Baksa,1328,261,38,Low,Assam
+25-02-2024,Udalguri,1537,79,30,High,Assam
+25-02-2024,Darrang,950,76,80,High,Assam
+25-02-2024,Sonitpur,1164,363,86,Low,Assam
+25-02-2024,Biswanath,1552,362,28,Low,Assam
+25-02-2024,Lakhimpur,1323,231,26,Low,Assam
+25-02-2024,Dhemaji,635,58,93,High,Assam
+25-02-2024,Tinsukia,484,316,76,Low,Assam
+25-02-2024,Dibrugarh,776,256,19,Low,Assam
+25-02-2024,Sivasagar,181,248,43,Low,Assam
+25-02-2024,Charaideo,1317,301,6,Low,Assam
+25-02-2024,Jorhat,728,335,95,Low,Assam
+25-02-2024,Majuli,237,350,64,Low,Assam
+25-02-2024,Golaghat,1195,111,69,Moderate,Assam
+25-02-2024,Karbi Anglong,410,329,91,Low,Assam
+25-02-2024,West Karbi Anglong,434,187,36,Moderate,Assam
+25-02-2024,Hojai,447,433,92,Low,Assam
+25-02-2024,Nagaon,1584,105,24,Moderate,Assam
+25-02-2024,Morigaon,1511,393,41,Low,Assam
+25-02-2024,Cachar,1068,319,11,Low,Assam
+25-02-2024,Hailakandi,1172,116,64,Moderate,Assam
+25-02-2024,Karimganj,807,306,0,Low,Assam
+25-02-2024,Dima Hasao,1271,51,82,High,Assam
+25-02-2024,South Salmara-Mankachar,606,116,74,Moderate,Assam
+25-02-2024,Bajali,355,43,31,High,Assam
+25-02-2024,Tamulpur,557,221,47,Low,Assam
+03-03-2024,Kamrup Metropolitan,1209,448,65,Low,Assam
+03-03-2024,Kamrup,198,58,42,High,Assam
+03-03-2024,Nalbari,589,150,73,Moderate,Assam
+03-03-2024,Barpeta,994,101,19,Moderate,Assam
+03-03-2024,Goalpara,1508,62,10,High,Assam
+03-03-2024,Dhubri,616,407,80,Low,Assam
+03-03-2024,Kokrajhar,479,381,20,Low,Assam
+03-03-2024,Chirang,1212,386,40,Low,Assam
+03-03-2024,Baksa,1032,446,51,Low,Assam
+03-03-2024,Udalguri,981,107,61,Moderate,Assam
+03-03-2024,Darrang,1483,276,8,Low,Assam
+03-03-2024,Sonitpur,255,125,70,Moderate,Assam
+03-03-2024,Biswanath,372,308,21,Low,Assam
+03-03-2024,Lakhimpur,548,298,85,Low,Assam
+03-03-2024,Dhemaji,580,25,31,High,Assam
+03-03-2024,Tinsukia,646,268,56,Low,Assam
+03-03-2024,Dibrugarh,568,289,50,Low,Assam
+03-03-2024,Sivasagar,1511,86,23,High,Assam
+03-03-2024,Charaideo,761,266,34,Low,Assam
+03-03-2024,Jorhat,1171,136,36,Moderate,Assam
+03-03-2024,Majuli,1106,114,22,Moderate,Assam
+03-03-2024,Golaghat,812,309,77,Low,Assam
+03-03-2024,Karbi Anglong,648,401,64,Low,Assam
+03-03-2024,West Karbi Anglong,903,416,20,Low,Assam
+03-03-2024,Hojai,846,371,23,Low,Assam
+03-03-2024,Nagaon,1255,190,12,Moderate,Assam
+03-03-2024,Morigaon,1335,307,26,Low,Assam
+03-03-2024,Cachar,452,93,5,High,Assam
+03-03-2024,Hailakandi,1187,260,45,Low,Assam
+03-03-2024,Karimganj,1358,4,42,High,Assam
+03-03-2024,Dima Hasao,187,34,16,High,Assam
+03-03-2024,South Salmara-Mankachar,456,241,24,Low,Assam
+03-03-2024,Bajali,964,288,26,Low,Assam
+03-03-2024,Tamulpur,773,101,39,Moderate,Assam
+10-03-2024,Kamrup Metropolitan,533,63,81,High,Assam
+10-03-2024,Kamrup,245,175,76,Moderate,Assam
+10-03-2024,Nalbari,1003,443,95,Low,Assam
+10-03-2024,Barpeta,951,80,22,High,Assam
+10-03-2024,Goalpara,454,136,49,Moderate,Assam
+10-03-2024,Dhubri,203,420,6,Low,Assam
+10-03-2024,Kokrajhar,1496,17,83,High,Assam
+10-03-2024,Chirang,287,387,1,Low,Assam
+10-03-2024,Baksa,1327,228,81,Low,Assam
+10-03-2024,Udalguri,1068,25,21,High,Assam
+10-03-2024,Darrang,456,441,37,Low,Assam
+10-03-2024,Sonitpur,1179,264,49,Low,Assam
+10-03-2024,Biswanath,1649,12,19,High,Assam
+10-03-2024,Lakhimpur,864,210,61,Moderate,Assam
+10-03-2024,Dhemaji,764,289,3,Low,Assam
+10-03-2024,Tinsukia,692,168,82,Moderate,Assam
+10-03-2024,Dibrugarh,1333,421,61,Low,Assam
+10-03-2024,Sivasagar,1161,125,68,Moderate,Assam
+10-03-2024,Charaideo,1076,416,83,Low,Assam
+10-03-2024,Jorhat,813,25,31,High,Assam
+10-03-2024,Majuli,828,256,83,Low,Assam
+10-03-2024,Golaghat,1087,9,3,High,Assam
+10-03-2024,Karbi Anglong,1554,237,41,Low,Assam
+10-03-2024,West Karbi Anglong,473,181,51,Moderate,Assam
+10-03-2024,Hojai,1361,276,52,Low,Assam
+10-03-2024,Nagaon,522,183,75,Moderate,Assam
+10-03-2024,Morigaon,923,214,91,Moderate,Assam
+10-03-2024,Cachar,730,156,4,Moderate,Assam
+10-03-2024,Hailakandi,443,421,54,Low,Assam
+10-03-2024,Karimganj,878,218,46,Moderate,Assam
+10-03-2024,Dima Hasao,799,302,63,Low,Assam
+10-03-2024,South Salmara-Mankachar,886,155,23,Moderate,Assam
+10-03-2024,Bajali,379,292,0,Low,Assam
+10-03-2024,Tamulpur,1236,83,47,High,Assam
+17-03-2024,Kamrup Metropolitan,470,49,28,High,Assam
+17-03-2024,Kamrup,372,67,20,High,Assam
+17-03-2024,Nalbari,1322,4,9,High,Assam
+17-03-2024,Barpeta,230,62,47,High,Assam
+17-03-2024,Goalpara,462,94,19,High,Assam
+17-03-2024,Dhubri,228,344,79,Low,Assam
+17-03-2024,Kokrajhar,1309,335,20,Low,Assam
+17-03-2024,Chirang,746,266,88,Low,Assam
+17-03-2024,Baksa,890,433,78,Low,Assam
+17-03-2024,Udalguri,875,46,8,High,Assam
+17-03-2024,Darrang,748,217,80,Moderate,Assam
+17-03-2024,Sonitpur,918,22,91,High,Assam
+17-03-2024,Biswanath,790,427,87,Low,Assam
+17-03-2024,Lakhimpur,249,355,83,Low,Assam
+17-03-2024,Dhemaji,1599,285,15,Low,Assam
+17-03-2024,Tinsukia,1235,397,27,Low,Assam
+17-03-2024,Dibrugarh,1258,399,21,Low,Assam
+17-03-2024,Sivasagar,988,67,43,High,Assam
+17-03-2024,Charaideo,956,225,78,Low,Assam
+17-03-2024,Jorhat,848,373,23,Low,Assam
+17-03-2024,Majuli,333,158,46,Moderate,Assam
+17-03-2024,Golaghat,1001,168,69,Moderate,Assam
+17-03-2024,Karbi Anglong,1107,132,7,Moderate,Assam
+17-03-2024,West Karbi Anglong,731,237,99,Low,Assam
+17-03-2024,Hojai,655,163,85,Moderate,Assam
+17-03-2024,Nagaon,695,16,37,High,Assam
+17-03-2024,Morigaon,1162,236,58,Low,Assam
+17-03-2024,Cachar,506,320,20,Low,Assam
+17-03-2024,Hailakandi,1234,377,80,Low,Assam
+17-03-2024,Karimganj,931,75,55,High,Assam
+17-03-2024,Dima Hasao,702,58,11,High,Assam
+17-03-2024,South Salmara-Mankachar,224,295,30,Low,Assam
+17-03-2024,Bajali,1534,336,0,Low,Assam
+17-03-2024,Tamulpur,442,91,82,High,Assam
+24-03-2024,Kamrup Metropolitan,471,118,0,Moderate,Assam
+24-03-2024,Kamrup,1625,122,33,Moderate,Assam
+24-03-2024,Nalbari,1232,170,92,Moderate,Assam
+24-03-2024,Barpeta,274,281,61,Low,Assam
+24-03-2024,Goalpara,250,69,54,High,Assam
+24-03-2024,Dhubri,648,199,54,Moderate,Assam
+24-03-2024,Kokrajhar,642,92,42,High,Assam
+24-03-2024,Chirang,1546,285,18,Low,Assam
+24-03-2024,Baksa,427,427,45,Low,Assam
+24-03-2024,Udalguri,1315,438,47,Low,Assam
+24-03-2024,Darrang,916,56,20,High,Assam
+24-03-2024,Sonitpur,1444,237,79,Low,Assam
+24-03-2024,Biswanath,717,425,11,Low,Assam
+24-03-2024,Lakhimpur,469,342,23,Low,Assam
+24-03-2024,Dhemaji,1241,409,96,Low,Assam
+24-03-2024,Tinsukia,1223,41,39,High,Assam
+24-03-2024,Dibrugarh,628,227,92,Low,Assam
+24-03-2024,Sivasagar,745,380,1,Low,Assam
+24-03-2024,Charaideo,960,213,17,Moderate,Assam
+24-03-2024,Jorhat,787,23,19,High,Assam
+24-03-2024,Majuli,1333,286,83,Low,Assam
+24-03-2024,Golaghat,1578,410,86,Low,Assam
+24-03-2024,Karbi Anglong,455,359,85,Low,Assam
+24-03-2024,West Karbi Anglong,824,399,87,Low,Assam
+24-03-2024,Hojai,224,325,97,Low,Assam
+24-03-2024,Nagaon,1596,267,41,Low,Assam
+24-03-2024,Morigaon,1250,144,0,Moderate,Assam
+24-03-2024,Cachar,435,443,60,Low,Assam
+24-03-2024,Hailakandi,1580,171,20,Moderate,Assam
+24-03-2024,Karimganj,607,375,39,Low,Assam
+24-03-2024,Dima Hasao,1086,16,42,High,Assam
+24-03-2024,South Salmara-Mankachar,486,159,85,Moderate,Assam
+24-03-2024,Bajali,282,330,53,Low,Assam
+24-03-2024,Tamulpur,1630,91,96,High,Assam
+31-03-2024,Kamrup Metropolitan,1175,389,1,Low,Assam
+31-03-2024,Kamrup,591,363,90,Low,Assam
+31-03-2024,Nalbari,1314,217,20,Moderate,Assam
+31-03-2024,Barpeta,953,348,47,Low,Assam
+31-03-2024,Goalpara,514,396,17,Low,Assam
+31-03-2024,Dhubri,779,263,37,Low,Assam
+31-03-2024,Kokrajhar,1675,44,13,High,Assam
+31-03-2024,Chirang,691,268,69,Low,Assam
+31-03-2024,Baksa,793,28,43,High,Assam
+31-03-2024,Udalguri,756,350,12,Low,Assam
+31-03-2024,Darrang,673,200,93,Moderate,Assam
+31-03-2024,Sonitpur,421,9,47,High,Assam
+31-03-2024,Biswanath,854,383,37,Low,Assam
+31-03-2024,Lakhimpur,623,248,9,Low,Assam
+31-03-2024,Dhemaji,809,222,43,Low,Assam
+31-03-2024,Tinsukia,1525,241,28,Low,Assam
+31-03-2024,Dibrugarh,1164,308,99,Low,Assam
+31-03-2024,Sivasagar,1197,449,64,Low,Assam
+31-03-2024,Charaideo,706,11,85,High,Assam
+31-03-2024,Jorhat,638,190,63,Moderate,Assam
+31-03-2024,Majuli,482,310,63,Low,Assam
+31-03-2024,Golaghat,1113,398,38,Low,Assam
+31-03-2024,Karbi Anglong,1221,226,46,Low,Assam
+31-03-2024,West Karbi Anglong,290,166,35,Moderate,Assam
+31-03-2024,Hojai,1502,99,3,High,Assam
+31-03-2024,Nagaon,741,62,61,High,Assam
+31-03-2024,Morigaon,678,235,3,Low,Assam
+31-03-2024,Cachar,1087,97,21,High,Assam
+31-03-2024,Hailakandi,498,402,80,Low,Assam
+31-03-2024,Karimganj,1102,445,52,Low,Assam
+31-03-2024,Dima Hasao,1285,369,61,Low,Assam
+31-03-2024,South Salmara-Mankachar,960,169,85,Moderate,Assam
+31-03-2024,Bajali,1241,130,82,Moderate,Assam
+31-03-2024,Tamulpur,1409,117,18,Moderate,Assam
+07-04-2024,Kamrup Metropolitan,289,357,80,Low,Assam
+07-04-2024,Kamrup,1194,243,31,Low,Assam
+07-04-2024,Nalbari,1355,181,4,Moderate,Assam
+07-04-2024,Barpeta,1589,279,9,Low,Assam
+07-04-2024,Goalpara,808,304,82,Low,Assam
+07-04-2024,Dhubri,366,90,72,High,Assam
+07-04-2024,Kokrajhar,1364,1,55,High,Assam
+07-04-2024,Chirang,1007,349,96,Low,Assam
+07-04-2024,Baksa,1288,239,60,Low,Assam
+07-04-2024,Udalguri,1041,248,78,Low,Assam
+07-04-2024,Darrang,1305,416,99,Low,Assam
+07-04-2024,Sonitpur,688,370,94,Low,Assam
+07-04-2024,Biswanath,454,116,74,Moderate,Assam
+07-04-2024,Lakhimpur,844,232,69,Low,Assam
+07-04-2024,Dhemaji,274,158,31,Moderate,Assam
+07-04-2024,Tinsukia,1119,221,65,Low,Assam
+07-04-2024,Dibrugarh,446,273,59,Low,Assam
+07-04-2024,Sivasagar,1042,293,21,Low,Assam
+07-04-2024,Charaideo,208,308,65,Low,Assam
+07-04-2024,Jorhat,1487,64,10,High,Assam
+07-04-2024,Majuli,796,87,72,High,Assam
+07-04-2024,Golaghat,763,228,13,Low,Assam
+07-04-2024,Karbi Anglong,574,256,49,Low,Assam
+07-04-2024,West Karbi Anglong,661,319,41,Low,Assam
+07-04-2024,Hojai,1357,162,17,Moderate,Assam
+07-04-2024,Nagaon,641,17,56,High,Assam
+07-04-2024,Morigaon,205,415,55,Low,Assam
+07-04-2024,Cachar,1632,394,42,Low,Assam
+07-04-2024,Hailakandi,1029,199,7,Moderate,Assam
+07-04-2024,Karimganj,183,296,94,Low,Assam
+07-04-2024,Dima Hasao,1497,101,81,Moderate,Assam
+07-04-2024,South Salmara-Mankachar,573,325,95,Low,Assam
+07-04-2024,Bajali,918,416,51,Low,Assam
+07-04-2024,Tamulpur,765,390,72,Low,Assam
+14-04-2024,Kamrup Metropolitan,850,57,74,High,Assam
+14-04-2024,Kamrup,1060,309,59,Low,Assam
+14-04-2024,Nalbari,907,241,29,Low,Assam
+14-04-2024,Barpeta,1550,163,36,Moderate,Assam
+14-04-2024,Goalpara,432,97,66,High,Assam
+14-04-2024,Dhubri,986,184,54,Moderate,Assam
+14-04-2024,Kokrajhar,645,19,54,High,Assam
+14-04-2024,Chirang,864,428,69,Low,Assam
+14-04-2024,Baksa,1038,330,58,Low,Assam
+14-04-2024,Udalguri,1524,153,11,Moderate,Assam
+14-04-2024,Darrang,765,206,3,Moderate,Assam
+14-04-2024,Sonitpur,375,283,61,Low,Assam
+14-04-2024,Biswanath,448,61,91,High,Assam
+14-04-2024,Lakhimpur,1242,20,86,High,Assam
+14-04-2024,Dhemaji,1334,410,29,Low,Assam
+14-04-2024,Tinsukia,667,306,2,Low,Assam
+14-04-2024,Dibrugarh,265,217,82,Moderate,Assam
+14-04-2024,Sivasagar,1275,309,39,Low,Assam
+14-04-2024,Charaideo,468,445,16,Low,Assam
+14-04-2024,Jorhat,455,113,35,Moderate,Assam
+14-04-2024,Majuli,1045,181,72,Moderate,Assam
+14-04-2024,Golaghat,1172,141,95,Moderate,Assam
+14-04-2024,Karbi Anglong,800,136,66,Moderate,Assam
+14-04-2024,West Karbi Anglong,312,23,84,High,Assam
+14-04-2024,Hojai,788,125,65,Moderate,Assam
+14-04-2024,Nagaon,578,97,17,High,Assam
+14-04-2024,Morigaon,1411,255,46,Low,Assam
+14-04-2024,Cachar,1445,17,9,High,Assam
+14-04-2024,Hailakandi,1234,80,13,High,Assam
+14-04-2024,Karimganj,1601,211,22,Moderate,Assam
+14-04-2024,Dima Hasao,1492,41,38,High,Assam
+14-04-2024,South Salmara-Mankachar,1457,37,84,High,Assam
+14-04-2024,Bajali,1616,416,62,Low,Assam
+14-04-2024,Tamulpur,1547,14,48,High,Assam
+21-04-2024,Kamrup Metropolitan,931,96,30,High,Assam
+21-04-2024,Kamrup,1650,128,18,Moderate,Assam
+21-04-2024,Nalbari,475,109,49,Moderate,Assam
+21-04-2024,Barpeta,1437,204,43,Moderate,Assam
+21-04-2024,Goalpara,1074,308,78,Low,Assam
+21-04-2024,Dhubri,1370,46,46,High,Assam
+21-04-2024,Kokrajhar,1091,373,76,Low,Assam
+21-04-2024,Chirang,779,47,2,High,Assam
+21-04-2024,Baksa,915,308,8,Low,Assam
+21-04-2024,Udalguri,420,289,49,Low,Assam
+21-04-2024,Darrang,1588,7,21,High,Assam
+21-04-2024,Sonitpur,1514,392,76,Low,Assam
+21-04-2024,Biswanath,964,113,93,Moderate,Assam
+21-04-2024,Lakhimpur,541,169,72,Moderate,Assam
+21-04-2024,Dhemaji,1136,56,72,High,Assam
+21-04-2024,Tinsukia,1237,215,90,Moderate,Assam
+21-04-2024,Dibrugarh,1642,306,88,Low,Assam
+21-04-2024,Sivasagar,842,303,19,Low,Assam
+21-04-2024,Charaideo,1428,2,62,High,Assam
+21-04-2024,Jorhat,552,74,40,High,Assam
+21-04-2024,Majuli,1091,194,92,Moderate,Assam
+21-04-2024,Golaghat,1531,317,0,Low,Assam
+21-04-2024,Karbi Anglong,602,108,15,Moderate,Assam
+21-04-2024,West Karbi Anglong,632,431,42,Low,Assam
+21-04-2024,Hojai,752,401,33,Low,Assam
+21-04-2024,Nagaon,741,301,53,Low,Assam
+21-04-2024,Morigaon,486,140,78,Moderate,Assam
+21-04-2024,Cachar,1179,67,7,High,Assam
+21-04-2024,Hailakandi,838,332,43,Low,Assam
+21-04-2024,Karimganj,1509,388,98,Low,Assam
+21-04-2024,Dima Hasao,1164,87,87,High,Assam
+21-04-2024,South Salmara-Mankachar,734,84,38,High,Assam
+21-04-2024,Bajali,661,66,8,High,Assam
+21-04-2024,Tamulpur,1006,73,2,High,Assam
+28-04-2024,Kamrup Metropolitan,353,119,23,Moderate,Assam
+28-04-2024,Kamrup,1216,49,9,High,Assam
+28-04-2024,Nalbari,1228,88,72,High,Assam
+28-04-2024,Barpeta,1036,307,81,Low,Assam
+28-04-2024,Goalpara,754,157,96,Moderate,Assam
+28-04-2024,Dhubri,976,379,71,Low,Assam
+28-04-2024,Kokrajhar,1354,181,26,Moderate,Assam
+28-04-2024,Chirang,829,171,1,Moderate,Assam
+28-04-2024,Baksa,904,347,49,Low,Assam
+28-04-2024,Udalguri,297,53,10,High,Assam
+28-04-2024,Darrang,972,280,2,Low,Assam
+28-04-2024,Sonitpur,1241,334,59,Low,Assam
+28-04-2024,Biswanath,484,305,9,Low,Assam
+28-04-2024,Lakhimpur,1306,115,26,Moderate,Assam
+28-04-2024,Dhemaji,846,118,75,Moderate,Assam
+28-04-2024,Tinsukia,1398,213,89,Moderate,Assam
+28-04-2024,Dibrugarh,974,419,5,Low,Assam
+28-04-2024,Sivasagar,1548,410,17,Low,Assam
+28-04-2024,Charaideo,373,27,65,High,Assam
+28-04-2024,Jorhat,603,226,81,Low,Assam
+28-04-2024,Majuli,900,265,49,Low,Assam
+28-04-2024,Golaghat,1367,240,13,Low,Assam
+28-04-2024,Karbi Anglong,438,170,42,Moderate,Assam
+28-04-2024,West Karbi Anglong,1319,439,24,Low,Assam
+28-04-2024,Hojai,531,301,76,Low,Assam
+28-04-2024,Nagaon,188,201,31,Moderate,Assam
+28-04-2024,Morigaon,523,265,37,Low,Assam
+28-04-2024,Cachar,665,256,97,Low,Assam
+28-04-2024,Hailakandi,496,268,78,Low,Assam
+28-04-2024,Karimganj,1251,239,64,Low,Assam
+28-04-2024,Dima Hasao,263,426,17,Low,Assam
+28-04-2024,South Salmara-Mankachar,1523,420,75,Low,Assam
+28-04-2024,Bajali,381,74,26,High,Assam
+28-04-2024,Tamulpur,1610,370,16,Low,Assam
+05-05-2024,Kamrup Metropolitan,688,206,17,Moderate,Assam
+05-05-2024,Kamrup,1561,324,57,Low,Assam
+05-05-2024,Nalbari,490,55,93,High,Assam
+05-05-2024,Barpeta,589,43,18,High,Assam
+05-05-2024,Goalpara,1240,443,15,Low,Assam
+05-05-2024,Dhubri,1044,202,91,Moderate,Assam
+05-05-2024,Kokrajhar,376,338,58,Low,Assam
+05-05-2024,Chirang,736,117,64,Moderate,Assam
+05-05-2024,Baksa,358,323,55,Low,Assam
+05-05-2024,Udalguri,649,262,99,Low,Assam
+05-05-2024,Darrang,601,29,33,High,Assam
+05-05-2024,Sonitpur,858,294,61,Low,Assam
+05-05-2024,Biswanath,787,420,9,Low,Assam
+05-05-2024,Lakhimpur,271,302,55,Low,Assam
+05-05-2024,Dhemaji,1226,230,67,Low,Assam
+05-05-2024,Tinsukia,490,152,79,Moderate,Assam
+05-05-2024,Dibrugarh,576,229,56,Low,Assam
+05-05-2024,Sivasagar,810,46,23,High,Assam
+05-05-2024,Charaideo,1067,213,95,Moderate,Assam
+05-05-2024,Jorhat,1346,120,55,Moderate,Assam
+05-05-2024,Majuli,844,77,48,High,Assam
+05-05-2024,Golaghat,1307,83,4,High,Assam
+05-05-2024,Karbi Anglong,187,245,37,Low,Assam
+05-05-2024,West Karbi Anglong,343,262,17,Low,Assam
+05-05-2024,Hojai,1492,226,70,Low,Assam
+05-05-2024,Nagaon,520,252,65,Low,Assam
+05-05-2024,Morigaon,790,410,71,Low,Assam
+05-05-2024,Cachar,1385,426,43,Low,Assam
+05-05-2024,Hailakandi,1361,423,4,Low,Assam
+05-05-2024,Karimganj,315,142,84,Moderate,Assam
+05-05-2024,Dima Hasao,334,390,2,Low,Assam
+05-05-2024,South Salmara-Mankachar,670,98,74,High,Assam
+05-05-2024,Bajali,1646,342,23,Low,Assam
+05-05-2024,Tamulpur,1326,99,98,High,Assam
+12-05-2024,Kamrup Metropolitan,1073,49,5,High,Assam
+12-05-2024,Kamrup,205,197,4,Moderate,Assam
+12-05-2024,Nalbari,719,356,20,Low,Assam
+12-05-2024,Barpeta,656,409,63,Low,Assam
+12-05-2024,Goalpara,1150,221,51,Low,Assam
+12-05-2024,Dhubri,1292,343,11,Low,Assam
+12-05-2024,Kokrajhar,416,393,61,Low,Assam
+12-05-2024,Chirang,1187,263,68,Low,Assam
+12-05-2024,Baksa,441,47,10,High,Assam
+12-05-2024,Udalguri,1581,79,85,High,Assam
+12-05-2024,Darrang,850,309,32,Low,Assam
+12-05-2024,Sonitpur,984,69,72,High,Assam
+12-05-2024,Biswanath,358,447,87,Low,Assam
+12-05-2024,Lakhimpur,1311,87,16,High,Assam
+12-05-2024,Dhemaji,432,431,95,Low,Assam
+12-05-2024,Tinsukia,1243,420,93,Low,Assam
+12-05-2024,Dibrugarh,384,11,45,High,Assam
+12-05-2024,Sivasagar,1272,151,40,Moderate,Assam
+12-05-2024,Charaideo,539,257,81,Low,Assam
+12-05-2024,Jorhat,1662,44,50,High,Assam
+12-05-2024,Majuli,1460,161,42,Moderate,Assam
+12-05-2024,Golaghat,1325,321,49,Low,Assam
+12-05-2024,Karbi Anglong,1411,402,9,Low,Assam
+12-05-2024,West Karbi Anglong,724,260,61,Low,Assam
+12-05-2024,Hojai,506,319,5,Low,Assam
+12-05-2024,Nagaon,976,296,21,Low,Assam
+12-05-2024,Morigaon,529,346,30,Low,Assam
+12-05-2024,Cachar,1313,115,91,Moderate,Assam
+12-05-2024,Hailakandi,266,21,53,High,Assam
+12-05-2024,Karimganj,589,92,33,High,Assam
+12-05-2024,Dima Hasao,549,111,64,Moderate,Assam
+12-05-2024,South Salmara-Mankachar,1114,55,13,High,Assam
+12-05-2024,Bajali,1277,141,59,Moderate,Assam
+12-05-2024,Tamulpur,815,409,55,Low,Assam
+19-05-2024,Kamrup Metropolitan,1351,333,77,Low,Assam
+19-05-2024,Kamrup,603,233,30,Low,Assam
+19-05-2024,Nalbari,582,92,78,High,Assam
+19-05-2024,Barpeta,1405,292,1,Low,Assam
+19-05-2024,Goalpara,1538,317,0,Low,Assam
+19-05-2024,Dhubri,1237,207,93,Moderate,Assam
+19-05-2024,Kokrajhar,1106,216,64,Moderate,Assam
+19-05-2024,Chirang,425,132,59,Moderate,Assam
+19-05-2024,Baksa,832,25,26,High,Assam
+19-05-2024,Udalguri,262,246,35,Low,Assam
+19-05-2024,Darrang,793,443,54,Low,Assam
+19-05-2024,Sonitpur,750,74,62,High,Assam
+19-05-2024,Biswanath,318,242,99,Low,Assam
+19-05-2024,Lakhimpur,1331,294,84,Low,Assam
+19-05-2024,Dhemaji,590,52,79,High,Assam
+19-05-2024,Tinsukia,1164,377,75,Low,Assam
+19-05-2024,Dibrugarh,1025,360,92,Low,Assam
+19-05-2024,Sivasagar,423,134,46,Moderate,Assam
+19-05-2024,Charaideo,1648,346,83,Low,Assam
+19-05-2024,Jorhat,1097,76,72,High,Assam
+19-05-2024,Majuli,1177,212,85,Moderate,Assam
+19-05-2024,Golaghat,848,249,92,Low,Assam
+19-05-2024,Karbi Anglong,1442,40,85,High,Assam
+19-05-2024,West Karbi Anglong,796,183,83,Moderate,Assam
+19-05-2024,Hojai,563,61,85,High,Assam
+19-05-2024,Nagaon,1067,367,33,Low,Assam
+19-05-2024,Morigaon,544,86,18,High,Assam
+19-05-2024,Cachar,270,230,70,Low,Assam
+19-05-2024,Hailakandi,670,317,20,Low,Assam
+19-05-2024,Karimganj,1205,218,78,Moderate,Assam
+19-05-2024,Dima Hasao,1544,249,60,Low,Assam
+19-05-2024,South Salmara-Mankachar,537,88,33,High,Assam
+19-05-2024,Bajali,1327,244,28,Low,Assam
+19-05-2024,Tamulpur,1388,119,76,Moderate,Assam
+26-05-2024,Kamrup Metropolitan,861,153,49,Moderate,Assam
+26-05-2024,Kamrup,848,178,93,Moderate,Assam
+26-05-2024,Nalbari,519,28,47,High,Assam
+26-05-2024,Barpeta,267,192,63,Moderate,Assam
+26-05-2024,Goalpara,669,131,3,Moderate,Assam
+26-05-2024,Dhubri,1087,234,68,Low,Assam
+26-05-2024,Kokrajhar,540,29,81,High,Assam
+26-05-2024,Chirang,1255,269,19,Low,Assam
+26-05-2024,Baksa,392,114,73,Moderate,Assam
+26-05-2024,Udalguri,1292,177,24,Moderate,Assam
+26-05-2024,Darrang,623,116,8,Moderate,Assam
+26-05-2024,Sonitpur,417,246,95,Low,Assam
+26-05-2024,Biswanath,513,296,93,Low,Assam
+26-05-2024,Lakhimpur,1364,36,37,High,Assam
+26-05-2024,Dhemaji,1178,398,35,Low,Assam
+26-05-2024,Tinsukia,1483,60,93,High,Assam
+26-05-2024,Dibrugarh,1202,178,18,Moderate,Assam
+26-05-2024,Sivasagar,454,253,9,Low,Assam
+26-05-2024,Charaideo,609,336,50,Low,Assam
+26-05-2024,Jorhat,691,201,89,Moderate,Assam
+26-05-2024,Majuli,535,20,82,High,Assam
+26-05-2024,Golaghat,1444,446,58,Low,Assam
+26-05-2024,Karbi Anglong,1114,302,41,Low,Assam
+26-05-2024,West Karbi Anglong,1230,449,57,Low,Assam
+26-05-2024,Hojai,1248,22,92,High,Assam
+26-05-2024,Nagaon,1539,7,95,High,Assam
+26-05-2024,Morigaon,1220,259,0,Low,Assam
+26-05-2024,Cachar,1352,305,46,Low,Assam
+26-05-2024,Hailakandi,994,132,72,Moderate,Assam
+26-05-2024,Karimganj,1214,304,99,Low,Assam
+26-05-2024,Dima Hasao,1022,141,5,Moderate,Assam
+26-05-2024,South Salmara-Mankachar,1387,349,77,Low,Assam
+26-05-2024,Bajali,449,129,83,Moderate,Assam
+26-05-2024,Tamulpur,1349,188,65,Moderate,Assam
+02-06-2024,Kamrup Metropolitan,433,46,7,High,Assam
+02-06-2024,Kamrup,251,259,17,Low,Assam
+02-06-2024,Nalbari,1306,70,82,High,Assam
+02-06-2024,Barpeta,209,45,25,High,Assam
+02-06-2024,Goalpara,1049,248,27,Low,Assam
+02-06-2024,Dhubri,537,302,25,Low,Assam
+02-06-2024,Kokrajhar,462,430,8,Low,Assam
+02-06-2024,Chirang,1660,32,87,High,Assam
+02-06-2024,Baksa,1053,375,7,Low,Assam
+02-06-2024,Udalguri,315,38,94,High,Assam
+02-06-2024,Darrang,1310,156,72,Moderate,Assam
+02-06-2024,Sonitpur,401,273,20,Low,Assam
+02-06-2024,Biswanath,1421,312,49,Low,Assam
+02-06-2024,Lakhimpur,182,188,16,Moderate,Assam
+02-06-2024,Dhemaji,520,211,84,Moderate,Assam
+02-06-2024,Tinsukia,1508,319,0,Low,Assam
+02-06-2024,Dibrugarh,1048,58,58,High,Assam
+02-06-2024,Sivasagar,449,374,58,Low,Assam
+02-06-2024,Charaideo,905,272,41,Low,Assam
+02-06-2024,Jorhat,421,161,33,Moderate,Assam
+02-06-2024,Majuli,332,249,43,Low,Assam
+02-06-2024,Golaghat,920,439,97,Low,Assam
+02-06-2024,Karbi Anglong,745,215,81,Moderate,Assam
+02-06-2024,West Karbi Anglong,266,110,34,Moderate,Assam
+02-06-2024,Hojai,990,137,55,Moderate,Assam
+02-06-2024,Nagaon,944,244,60,Low,Assam
+02-06-2024,Morigaon,1137,182,56,Moderate,Assam
+02-06-2024,Cachar,1138,213,58,Moderate,Assam
+02-06-2024,Hailakandi,583,11,20,High,Assam
+02-06-2024,Karimganj,1228,219,34,Moderate,Assam
+02-06-2024,Dima Hasao,503,132,60,Moderate,Assam
+02-06-2024,South Salmara-Mankachar,527,215,54,Moderate,Assam
+02-06-2024,Bajali,1401,1,56,High,Assam
+02-06-2024,Tamulpur,1347,133,14,Moderate,Assam
+09-06-2024,Kamrup Metropolitan,612,79,92,High,Assam
+09-06-2024,Kamrup,1410,183,48,Moderate,Assam
+09-06-2024,Nalbari,1340,333,66,Low,Assam
+09-06-2024,Barpeta,1015,422,23,Low,Assam
+09-06-2024,Goalpara,1188,220,12,Moderate,Assam
+09-06-2024,Dhubri,1342,139,22,Moderate,Assam
+09-06-2024,Kokrajhar,463,146,77,Moderate,Assam
+09-06-2024,Chirang,231,189,48,Moderate,Assam
+09-06-2024,Baksa,303,11,16,High,Assam
+09-06-2024,Udalguri,504,262,91,Low,Assam
+09-06-2024,Darrang,1172,73,37,High,Assam
+09-06-2024,Sonitpur,1611,333,60,Low,Assam
+09-06-2024,Biswanath,1193,432,72,Low,Assam
+09-06-2024,Lakhimpur,614,400,95,Low,Assam
+09-06-2024,Dhemaji,896,55,6,High,Assam
+09-06-2024,Tinsukia,450,325,33,Low,Assam
+09-06-2024,Dibrugarh,532,311,89,Low,Assam
+09-06-2024,Sivasagar,193,71,37,High,Assam
+09-06-2024,Charaideo,560,305,47,Low,Assam
+09-06-2024,Jorhat,1024,97,27,High,Assam
+09-06-2024,Majuli,518,321,77,Low,Assam
+09-06-2024,Golaghat,1382,60,3,High,Assam
+09-06-2024,Karbi Anglong,1114,100,76,High,Assam
+09-06-2024,West Karbi Anglong,232,164,55,Moderate,Assam
+09-06-2024,Hojai,534,409,44,Low,Assam
+09-06-2024,Nagaon,1606,9,47,High,Assam
+09-06-2024,Morigaon,1548,279,19,Low,Assam
+09-06-2024,Cachar,663,230,6,Low,Assam
+09-06-2024,Hailakandi,374,369,2,Low,Assam
+09-06-2024,Karimganj,658,433,65,Low,Assam
+09-06-2024,Dima Hasao,570,244,60,Low,Assam
+09-06-2024,South Salmara-Mankachar,1271,386,17,Low,Assam
+09-06-2024,Bajali,971,244,17,Low,Assam
+09-06-2024,Tamulpur,1217,377,14,Low,Assam
+16-06-2024,Kamrup Metropolitan,553,65,28,High,Assam
+16-06-2024,Kamrup,1206,36,71,High,Assam
+16-06-2024,Nalbari,916,272,25,Low,Assam
+16-06-2024,Barpeta,911,324,58,Low,Assam
+16-06-2024,Goalpara,376,382,66,Low,Assam
+16-06-2024,Dhubri,1485,312,90,Low,Assam
+16-06-2024,Kokrajhar,419,222,77,Low,Assam
+16-06-2024,Chirang,736,46,86,High,Assam
+16-06-2024,Baksa,700,34,80,High,Assam
+16-06-2024,Udalguri,445,291,12,Low,Assam
+16-06-2024,Darrang,1154,88,60,High,Assam
+16-06-2024,Sonitpur,247,304,63,Low,Assam
+16-06-2024,Biswanath,905,397,20,Low,Assam
+16-06-2024,Lakhimpur,1230,96,36,High,Assam
+16-06-2024,Dhemaji,631,318,45,Low,Assam
+16-06-2024,Tinsukia,369,378,70,Low,Assam
+16-06-2024,Dibrugarh,1201,39,3,High,Assam
+16-06-2024,Sivasagar,1346,64,85,High,Assam
+16-06-2024,Charaideo,591,79,91,High,Assam
+16-06-2024,Jorhat,1250,247,86,Low,Assam
+16-06-2024,Majuli,203,124,82,Moderate,Assam
+16-06-2024,Golaghat,1367,218,22,Moderate,Assam
+16-06-2024,Karbi Anglong,924,130,94,Moderate,Assam
+16-06-2024,West Karbi Anglong,594,94,79,High,Assam
+16-06-2024,Hojai,820,405,7,Low,Assam
+16-06-2024,Nagaon,1259,53,51,High,Assam
+16-06-2024,Morigaon,500,307,4,Low,Assam
+16-06-2024,Cachar,1389,361,96,Low,Assam
+16-06-2024,Hailakandi,1445,374,76,Low,Assam
+16-06-2024,Karimganj,370,54,89,High,Assam
+16-06-2024,Dima Hasao,1519,284,2,Low,Assam
+16-06-2024,South Salmara-Mankachar,498,27,27,High,Assam
+16-06-2024,Bajali,1529,393,87,Low,Assam
+16-06-2024,Tamulpur,441,202,2,Moderate,Assam
+23-06-2024,Kamrup Metropolitan,1322,416,98,Low,Assam
+23-06-2024,Kamrup,1465,130,52,Moderate,Assam
+23-06-2024,Nalbari,1293,338,49,Low,Assam
+23-06-2024,Barpeta,885,346,61,Low,Assam
+23-06-2024,Goalpara,285,277,94,Low,Assam
+23-06-2024,Dhubri,916,323,68,Low,Assam
+23-06-2024,Kokrajhar,310,214,35,Moderate,Assam
+23-06-2024,Chirang,412,314,90,Low,Assam
+23-06-2024,Baksa,1564,118,73,Moderate,Assam
+23-06-2024,Udalguri,480,116,11,Moderate,Assam
+23-06-2024,Darrang,526,126,90,Moderate,Assam
+23-06-2024,Sonitpur,354,57,65,High,Assam
+23-06-2024,Biswanath,1452,387,66,Low,Assam
+23-06-2024,Lakhimpur,253,56,71,High,Assam
+23-06-2024,Dhemaji,461,357,11,Low,Assam
+23-06-2024,Tinsukia,1592,27,73,High,Assam
+23-06-2024,Dibrugarh,922,321,78,Low,Assam
+23-06-2024,Sivasagar,1226,170,1,Moderate,Assam
+23-06-2024,Charaideo,378,352,93,Low,Assam
+23-06-2024,Jorhat,1304,231,43,Low,Assam
+23-06-2024,Majuli,245,43,9,High,Assam
+23-06-2024,Golaghat,913,374,23,Low,Assam
+23-06-2024,Karbi Anglong,693,194,77,Moderate,Assam
+23-06-2024,West Karbi Anglong,825,344,3,Low,Assam
+23-06-2024,Hojai,653,236,97,Low,Assam
+23-06-2024,Nagaon,981,178,85,Moderate,Assam
+23-06-2024,Morigaon,802,393,65,Low,Assam
+23-06-2024,Cachar,1255,28,51,High,Assam
+23-06-2024,Hailakandi,358,290,47,Low,Assam
+23-06-2024,Karimganj,287,187,63,Moderate,Assam
+23-06-2024,Dima Hasao,532,59,2,High,Assam
+23-06-2024,South Salmara-Mankachar,195,184,36,Moderate,Assam
+23-06-2024,Bajali,1513,375,41,Low,Assam
+23-06-2024,Tamulpur,1595,254,43,Low,Assam
+30-06-2024,Kamrup Metropolitan,897,145,50,Moderate,Assam
+30-06-2024,Kamrup,755,75,77,High,Assam
+30-06-2024,Nalbari,510,230,94,Low,Assam
+30-06-2024,Barpeta,334,31,96,High,Assam
+30-06-2024,Goalpara,1480,195,27,Moderate,Assam
+30-06-2024,Dhubri,192,223,8,Low,Assam
+30-06-2024,Kokrajhar,1436,321,14,Low,Assam
+30-06-2024,Chirang,516,109,6,Moderate,Assam
+30-06-2024,Baksa,379,446,52,Low,Assam
+30-06-2024,Udalguri,1096,77,81,High,Assam
+30-06-2024,Darrang,1049,119,73,Moderate,Assam
+30-06-2024,Sonitpur,693,272,0,Low,Assam
+30-06-2024,Biswanath,970,289,91,Low,Assam
+30-06-2024,Lakhimpur,871,299,1,Low,Assam
+30-06-2024,Dhemaji,373,444,18,Low,Assam
+30-06-2024,Tinsukia,746,234,85,Low,Assam
+30-06-2024,Dibrugarh,1313,258,59,Low,Assam
+30-06-2024,Sivasagar,782,357,68,Low,Assam
+30-06-2024,Charaideo,1091,16,53,High,Assam
+30-06-2024,Jorhat,677,395,62,Low,Assam
+30-06-2024,Majuli,709,159,36,Moderate,Assam
+30-06-2024,Golaghat,1090,161,36,Moderate,Assam
+30-06-2024,Karbi Anglong,597,124,56,Moderate,Assam
+30-06-2024,West Karbi Anglong,977,346,3,Low,Assam
+30-06-2024,Hojai,227,360,81,Low,Assam
+30-06-2024,Nagaon,920,308,85,Low,Assam
+30-06-2024,Morigaon,1622,358,73,Low,Assam
+30-06-2024,Cachar,788,170,73,Moderate,Assam
+30-06-2024,Hailakandi,996,196,15,Moderate,Assam
+30-06-2024,Karimganj,574,126,36,Moderate,Assam
+30-06-2024,Dima Hasao,1564,222,50,Low,Assam
+30-06-2024,South Salmara-Mankachar,625,116,0,Moderate,Assam
+30-06-2024,Bajali,990,58,10,High,Assam
+30-06-2024,Tamulpur,1204,43,33,High,Assam
+07-07-2024,Kamrup Metropolitan,626,151,95,Moderate,Assam
+07-07-2024,Kamrup,1103,274,17,Low,Assam
+07-07-2024,Nalbari,1098,151,81,Moderate,Assam
+07-07-2024,Barpeta,1175,306,66,Low,Assam
+07-07-2024,Goalpara,1183,409,31,Low,Assam
+07-07-2024,Dhubri,276,37,6,High,Assam
+07-07-2024,Kokrajhar,1123,192,6,Moderate,Assam
+07-07-2024,Chirang,1163,18,51,High,Assam
+07-07-2024,Baksa,830,378,92,Low,Assam
+07-07-2024,Udalguri,594,101,35,Moderate,Assam
+07-07-2024,Darrang,423,330,93,Low,Assam
+07-07-2024,Sonitpur,854,427,98,Low,Assam
+07-07-2024,Biswanath,722,272,38,Low,Assam
+07-07-2024,Lakhimpur,492,126,31,Moderate,Assam
+07-07-2024,Dhemaji,1672,28,68,High,Assam
+07-07-2024,Tinsukia,550,167,92,Moderate,Assam
+07-07-2024,Dibrugarh,1153,333,29,Low,Assam
+07-07-2024,Sivasagar,339,267,35,Low,Assam
+07-07-2024,Charaideo,1167,386,77,Low,Assam
+07-07-2024,Jorhat,215,240,5,Low,Assam
+07-07-2024,Majuli,1670,154,26,Moderate,Assam
+07-07-2024,Golaghat,697,36,87,High,Assam
+07-07-2024,Karbi Anglong,1635,220,17,Moderate,Assam
+07-07-2024,West Karbi Anglong,788,143,16,Moderate,Assam
+07-07-2024,Hojai,1086,242,24,Low,Assam
+07-07-2024,Nagaon,281,69,69,High,Assam
+07-07-2024,Morigaon,1613,271,98,Low,Assam
+07-07-2024,Cachar,374,201,60,Moderate,Assam
+07-07-2024,Hailakandi,1088,102,79,Moderate,Assam
+07-07-2024,Karimganj,1422,391,72,Low,Assam
+07-07-2024,Dima Hasao,854,115,33,Moderate,Assam
+07-07-2024,South Salmara-Mankachar,229,14,57,High,Assam
+07-07-2024,Bajali,1118,400,72,Low,Assam
+07-07-2024,Tamulpur,1155,257,56,Low,Assam
+14-07-2024,Kamrup Metropolitan,901,104,7,Moderate,Assam
+14-07-2024,Kamrup,1250,126,84,Moderate,Assam
+14-07-2024,Nalbari,855,261,51,Low,Assam
+14-07-2024,Barpeta,942,236,20,Low,Assam
+14-07-2024,Goalpara,1238,186,52,Moderate,Assam
+14-07-2024,Dhubri,1470,222,25,Low,Assam
+14-07-2024,Kokrajhar,263,420,64,Low,Assam
+14-07-2024,Chirang,956,51,56,High,Assam
+14-07-2024,Baksa,594,435,19,Low,Assam
+14-07-2024,Udalguri,1586,340,13,Low,Assam
+14-07-2024,Darrang,423,425,40,Low,Assam
+14-07-2024,Sonitpur,644,131,91,Moderate,Assam
+14-07-2024,Biswanath,951,112,2,Moderate,Assam
+14-07-2024,Lakhimpur,1478,34,93,High,Assam
+14-07-2024,Dhemaji,979,289,46,Low,Assam
+14-07-2024,Tinsukia,325,253,83,Low,Assam
+14-07-2024,Dibrugarh,1198,72,10,High,Assam
+14-07-2024,Sivasagar,1660,141,74,Moderate,Assam
+14-07-2024,Charaideo,912,430,57,Low,Assam
+14-07-2024,Jorhat,912,439,82,Low,Assam
+14-07-2024,Majuli,1286,208,82,Moderate,Assam
+14-07-2024,Golaghat,1533,296,51,Low,Assam
+14-07-2024,Karbi Anglong,1527,441,39,Low,Assam
+14-07-2024,West Karbi Anglong,406,17,57,High,Assam
+14-07-2024,Hojai,1360,235,99,Low,Assam
+14-07-2024,Nagaon,738,242,22,Low,Assam
+14-07-2024,Morigaon,395,178,94,Moderate,Assam
+14-07-2024,Cachar,829,381,96,Low,Assam
+14-07-2024,Hailakandi,1607,361,43,Low,Assam
+14-07-2024,Karimganj,900,65,4,High,Assam
+14-07-2024,Dima Hasao,594,258,33,Low,Assam
+14-07-2024,South Salmara-Mankachar,340,6,9,High,Assam
+14-07-2024,Bajali,446,240,6,Low,Assam
+14-07-2024,Tamulpur,1361,68,46,High,Assam
+21-07-2024,Kamrup Metropolitan,850,449,42,Low,Assam
+21-07-2024,Kamrup,1306,95,31,High,Assam
+21-07-2024,Nalbari,332,263,49,Low,Assam
+21-07-2024,Barpeta,909,132,53,Moderate,Assam
+21-07-2024,Goalpara,921,161,8,Moderate,Assam
+21-07-2024,Dhubri,831,170,13,Moderate,Assam
+21-07-2024,Kokrajhar,731,394,44,Low,Assam
+21-07-2024,Chirang,527,102,81,Moderate,Assam
+21-07-2024,Baksa,1523,340,46,Low,Assam
+21-07-2024,Udalguri,1279,10,93,High,Assam
+21-07-2024,Darrang,1453,265,0,Low,Assam
+21-07-2024,Sonitpur,1598,64,75,High,Assam
+21-07-2024,Biswanath,1069,422,82,Low,Assam
+21-07-2024,Lakhimpur,297,357,45,Low,Assam
+21-07-2024,Dhemaji,346,144,35,Moderate,Assam
+21-07-2024,Tinsukia,1339,237,67,Low,Assam
+21-07-2024,Dibrugarh,843,349,39,Low,Assam
+21-07-2024,Sivasagar,1197,417,34,Low,Assam
+21-07-2024,Charaideo,828,429,57,Low,Assam
+21-07-2024,Jorhat,1489,2,46,High,Assam
+21-07-2024,Majuli,967,432,89,Low,Assam
+21-07-2024,Golaghat,1465,77,4,High,Assam
+21-07-2024,Karbi Anglong,724,402,11,Low,Assam
+21-07-2024,West Karbi Anglong,695,35,65,High,Assam
+21-07-2024,Hojai,811,401,24,Low,Assam
+21-07-2024,Nagaon,1475,135,80,Moderate,Assam
+21-07-2024,Morigaon,1484,266,34,Low,Assam
+21-07-2024,Cachar,1473,88,59,High,Assam
+21-07-2024,Hailakandi,292,72,98,High,Assam
+21-07-2024,Karimganj,1643,362,68,Low,Assam
+21-07-2024,Dima Hasao,564,406,8,Low,Assam
+21-07-2024,South Salmara-Mankachar,740,112,68,Moderate,Assam
+21-07-2024,Bajali,1371,97,15,High,Assam
+21-07-2024,Tamulpur,1167,425,31,Low,Assam
+28-07-2024,Kamrup Metropolitan,1155,149,98,Moderate,Assam
+28-07-2024,Kamrup,1149,301,94,Low,Assam
+28-07-2024,Nalbari,610,141,40,Moderate,Assam
+28-07-2024,Barpeta,1540,410,61,Low,Assam
+28-07-2024,Goalpara,478,201,2,Moderate,Assam
+28-07-2024,Dhubri,443,210,72,Moderate,Assam
+28-07-2024,Kokrajhar,212,40,3,High,Assam
+28-07-2024,Chirang,1249,131,28,Moderate,Assam
+28-07-2024,Baksa,953,241,96,Low,Assam
+28-07-2024,Udalguri,576,426,18,Low,Assam
+28-07-2024,Darrang,297,14,28,High,Assam
+28-07-2024,Sonitpur,1197,413,75,Low,Assam
+28-07-2024,Biswanath,681,2,34,High,Assam
+28-07-2024,Lakhimpur,628,128,5,Moderate,Assam
+28-07-2024,Dhemaji,289,407,91,Low,Assam
+28-07-2024,Tinsukia,386,321,20,Low,Assam
+28-07-2024,Dibrugarh,1548,342,68,Low,Assam
+28-07-2024,Sivasagar,444,253,69,Low,Assam
+28-07-2024,Charaideo,1579,221,89,Low,Assam
+28-07-2024,Jorhat,1148,121,44,Moderate,Assam
+28-07-2024,Majuli,1214,48,26,High,Assam
+28-07-2024,Golaghat,1605,248,30,Low,Assam
+28-07-2024,Karbi Anglong,1366,199,77,Moderate,Assam
+28-07-2024,West Karbi Anglong,1668,372,98,Low,Assam
+28-07-2024,Hojai,1543,202,92,Moderate,Assam
+28-07-2024,Nagaon,1451,79,29,High,Assam
+28-07-2024,Morigaon,411,101,19,Moderate,Assam
+28-07-2024,Cachar,934,436,37,Low,Assam
+28-07-2024,Hailakandi,974,296,66,Low,Assam
+28-07-2024,Karimganj,814,10,83,High,Assam
+28-07-2024,Dima Hasao,1119,377,64,Low,Assam
+28-07-2024,South Salmara-Mankachar,1664,161,35,Moderate,Assam
+28-07-2024,Bajali,1622,221,31,Low,Assam
+28-07-2024,Tamulpur,1324,216,14,Moderate,Assam
+04-08-2024,Kamrup Metropolitan,574,357,69,Low,Assam
+04-08-2024,Kamrup,1463,388,55,Low,Assam
+04-08-2024,Nalbari,638,141,57,Moderate,Assam
+04-08-2024,Barpeta,783,444,84,Low,Assam
+04-08-2024,Goalpara,1329,24,41,High,Assam
+04-08-2024,Dhubri,1330,275,2,Low,Assam
+04-08-2024,Kokrajhar,395,164,61,Moderate,Assam
+04-08-2024,Chirang,864,358,17,Low,Assam
+04-08-2024,Baksa,1295,63,10,High,Assam
+04-08-2024,Udalguri,787,370,75,Low,Assam
+04-08-2024,Darrang,452,27,88,High,Assam
+04-08-2024,Sonitpur,1365,378,97,Low,Assam
+04-08-2024,Biswanath,292,229,48,Low,Assam
+04-08-2024,Lakhimpur,572,395,33,Low,Assam
+04-08-2024,Dhemaji,654,7,21,High,Assam
+04-08-2024,Tinsukia,1023,343,37,Low,Assam
+04-08-2024,Dibrugarh,928,168,32,Moderate,Assam
+04-08-2024,Sivasagar,1133,365,25,Low,Assam
+04-08-2024,Charaideo,530,314,2,Low,Assam
+04-08-2024,Jorhat,987,416,28,Low,Assam
+04-08-2024,Majuli,576,310,2,Low,Assam
+04-08-2024,Golaghat,1038,428,96,Low,Assam
+04-08-2024,Karbi Anglong,1570,307,44,Low,Assam
+04-08-2024,West Karbi Anglong,1586,343,69,Low,Assam
+04-08-2024,Hojai,1059,442,10,Low,Assam
+04-08-2024,Nagaon,847,92,91,High,Assam
+04-08-2024,Morigaon,1638,144,38,Moderate,Assam
+04-08-2024,Cachar,1579,119,40,Moderate,Assam
+04-08-2024,Hailakandi,1237,85,13,High,Assam
+04-08-2024,Karimganj,756,196,97,Moderate,Assam
+04-08-2024,Dima Hasao,672,357,57,Low,Assam
+04-08-2024,South Salmara-Mankachar,748,73,15,High,Assam
+04-08-2024,Bajali,1125,270,7,Low,Assam
+04-08-2024,Tamulpur,1557,258,15,Low,Assam
+11-08-2024,Kamrup Metropolitan,1269,96,62,High,Assam
+11-08-2024,Kamrup,702,172,5,Moderate,Assam
+11-08-2024,Nalbari,747,303,48,Low,Assam
+11-08-2024,Barpeta,1141,253,73,Low,Assam
+11-08-2024,Goalpara,1224,256,52,Low,Assam
+11-08-2024,Dhubri,899,214,91,Moderate,Assam
+11-08-2024,Kokrajhar,556,443,49,Low,Assam
+11-08-2024,Chirang,304,79,5,High,Assam
+11-08-2024,Baksa,1361,112,32,Moderate,Assam
+11-08-2024,Udalguri,1138,172,20,Moderate,Assam
+11-08-2024,Darrang,1392,325,81,Low,Assam
+11-08-2024,Sonitpur,1465,57,79,High,Assam
+11-08-2024,Biswanath,357,8,95,High,Assam
+11-08-2024,Lakhimpur,638,247,32,Low,Assam
+11-08-2024,Dhemaji,551,173,66,Moderate,Assam
+11-08-2024,Tinsukia,1665,409,36,Low,Assam
+11-08-2024,Dibrugarh,201,312,4,Low,Assam
+11-08-2024,Sivasagar,587,190,20,Moderate,Assam
+11-08-2024,Charaideo,251,234,52,Low,Assam
+11-08-2024,Jorhat,949,349,51,Low,Assam
+11-08-2024,Majuli,1620,80,72,High,Assam
+11-08-2024,Golaghat,1547,432,86,Low,Assam
+11-08-2024,Karbi Anglong,1114,102,76,Moderate,Assam
+11-08-2024,West Karbi Anglong,1410,354,24,Low,Assam
+11-08-2024,Hojai,822,59,92,High,Assam
+11-08-2024,Nagaon,1028,47,44,High,Assam
+11-08-2024,Morigaon,1655,339,84,Low,Assam
+11-08-2024,Cachar,1553,46,27,High,Assam
+11-08-2024,Hailakandi,1663,120,76,Moderate,Assam
+11-08-2024,Karimganj,1170,180,11,Moderate,Assam
+11-08-2024,Dima Hasao,296,108,47,Moderate,Assam
+11-08-2024,South Salmara-Mankachar,271,79,84,High,Assam
+11-08-2024,Bajali,1429,94,89,High,Assam
+11-08-2024,Tamulpur,1042,194,84,Moderate,Assam
+18-08-2024,Kamrup Metropolitan,1169,417,27,Low,Assam
+18-08-2024,Kamrup,1611,390,84,Low,Assam
+18-08-2024,Nalbari,1517,279,11,Low,Assam
+18-08-2024,Barpeta,1335,174,12,Moderate,Assam
+18-08-2024,Goalpara,531,26,69,High,Assam
+18-08-2024,Dhubri,1068,187,73,Moderate,Assam
+18-08-2024,Kokrajhar,1281,273,18,Low,Assam
+18-08-2024,Chirang,1642,430,7,Low,Assam
+18-08-2024,Baksa,560,348,87,Low,Assam
+18-08-2024,Udalguri,775,160,2,Moderate,Assam
+18-08-2024,Darrang,660,266,71,Low,Assam
+18-08-2024,Sonitpur,1410,240,68,Low,Assam
+18-08-2024,Biswanath,1620,189,80,Moderate,Assam
+18-08-2024,Lakhimpur,290,248,39,Low,Assam
+18-08-2024,Dhemaji,1320,271,13,Low,Assam
+18-08-2024,Tinsukia,657,27,67,High,Assam
+18-08-2024,Dibrugarh,935,41,76,High,Assam
+18-08-2024,Sivasagar,479,261,11,Low,Assam
+18-08-2024,Charaideo,989,18,15,High,Assam
+18-08-2024,Jorhat,829,153,75,Moderate,Assam
+18-08-2024,Majuli,1602,258,4,Low,Assam
+18-08-2024,Golaghat,1475,124,35,Moderate,Assam
+18-08-2024,Karbi Anglong,1623,442,84,Low,Assam
+18-08-2024,West Karbi Anglong,652,242,91,Low,Assam
+18-08-2024,Hojai,998,39,70,High,Assam
+18-08-2024,Nagaon,1453,19,40,High,Assam
+18-08-2024,Morigaon,834,12,97,High,Assam
+18-08-2024,Cachar,509,279,10,Low,Assam
+18-08-2024,Hailakandi,671,46,9,High,Assam
+18-08-2024,Karimganj,1352,448,0,Low,Assam
+18-08-2024,Dima Hasao,1150,364,31,Low,Assam
+18-08-2024,South Salmara-Mankachar,1116,25,98,High,Assam
+18-08-2024,Bajali,1344,435,46,Low,Assam
+18-08-2024,Tamulpur,1367,97,44,High,Assam
+25-08-2024,Kamrup Metropolitan,767,359,98,Low,Assam
+25-08-2024,Kamrup,1401,54,52,High,Assam
+25-08-2024,Nalbari,1309,369,84,Low,Assam
+25-08-2024,Barpeta,535,157,60,Moderate,Assam
+25-08-2024,Goalpara,1635,420,90,Low,Assam
+25-08-2024,Dhubri,348,409,12,Low,Assam
+25-08-2024,Kokrajhar,941,310,7,Low,Assam
+25-08-2024,Chirang,930,332,97,Low,Assam
+25-08-2024,Baksa,1370,422,12,Low,Assam
+25-08-2024,Udalguri,368,433,4,Low,Assam
+25-08-2024,Darrang,302,117,59,Moderate,Assam
+25-08-2024,Sonitpur,1439,178,13,Moderate,Assam
+25-08-2024,Biswanath,1235,347,19,Low,Assam
+25-08-2024,Lakhimpur,824,53,1,High,Assam
+25-08-2024,Dhemaji,641,280,1,Low,Assam
+25-08-2024,Tinsukia,896,265,38,Low,Assam
+25-08-2024,Dibrugarh,356,348,34,Low,Assam
+25-08-2024,Sivasagar,1444,207,74,Moderate,Assam
+25-08-2024,Charaideo,1385,267,51,Low,Assam
+25-08-2024,Jorhat,1519,398,66,Low,Assam
+25-08-2024,Majuli,1445,194,37,Moderate,Assam
+25-08-2024,Golaghat,465,341,82,Low,Assam
+25-08-2024,Karbi Anglong,659,363,48,Low,Assam
+25-08-2024,West Karbi Anglong,1564,253,13,Low,Assam
+25-08-2024,Hojai,291,417,86,Low,Assam
+25-08-2024,Nagaon,1584,379,90,Low,Assam
+25-08-2024,Morigaon,603,175,42,Moderate,Assam
+25-08-2024,Cachar,1043,287,0,Low,Assam
+25-08-2024,Hailakandi,726,236,88,Low,Assam
+25-08-2024,Karimganj,1656,60,4,High,Assam
+25-08-2024,Dima Hasao,1522,305,33,Low,Assam
+25-08-2024,South Salmara-Mankachar,1154,9,5,High,Assam
+25-08-2024,Bajali,821,325,72,Low,Assam
+25-08-2024,Tamulpur,1321,442,8,Low,Assam
+01-09-2024,Kamrup Metropolitan,1211,67,56,High,Assam
+01-09-2024,Kamrup,1466,183,52,Moderate,Assam
+01-09-2024,Nalbari,332,245,31,Low,Assam
+01-09-2024,Barpeta,1185,398,75,Low,Assam
+01-09-2024,Goalpara,1317,312,58,Low,Assam
+01-09-2024,Dhubri,503,350,8,Low,Assam
+01-09-2024,Kokrajhar,1057,94,30,High,Assam
+01-09-2024,Chirang,328,54,94,High,Assam
+01-09-2024,Baksa,541,119,60,Moderate,Assam
+01-09-2024,Udalguri,650,27,65,High,Assam
+01-09-2024,Darrang,404,329,66,Low,Assam
+01-09-2024,Sonitpur,638,115,51,Moderate,Assam
+01-09-2024,Biswanath,611,294,75,Low,Assam
+01-09-2024,Lakhimpur,321,135,2,Moderate,Assam
+01-09-2024,Dhemaji,622,135,8,Moderate,Assam
+01-09-2024,Tinsukia,1617,179,74,Moderate,Assam
+01-09-2024,Dibrugarh,187,206,3,Moderate,Assam
+01-09-2024,Sivasagar,1324,363,58,Low,Assam
+01-09-2024,Charaideo,498,223,19,Low,Assam
+01-09-2024,Jorhat,1492,318,66,Low,Assam
+01-09-2024,Majuli,1160,237,66,Low,Assam
+01-09-2024,Golaghat,1190,30,57,High,Assam
+01-09-2024,Karbi Anglong,1129,240,64,Low,Assam
+01-09-2024,West Karbi Anglong,1643,184,82,Moderate,Assam
+01-09-2024,Hojai,1607,37,94,High,Assam
+01-09-2024,Nagaon,208,180,83,Moderate,Assam
+01-09-2024,Morigaon,390,185,17,Moderate,Assam
+01-09-2024,Cachar,1115,152,40,Moderate,Assam
+01-09-2024,Hailakandi,457,212,87,Moderate,Assam
+01-09-2024,Karimganj,1461,207,92,Moderate,Assam
+01-09-2024,Dima Hasao,565,106,67,Moderate,Assam
+01-09-2024,South Salmara-Mankachar,412,288,88,Low,Assam
+01-09-2024,Bajali,1319,332,5,Low,Assam
+01-09-2024,Tamulpur,1579,378,42,Low,Assam
+08-09-2024,Kamrup Metropolitan,1045,280,75,Low,Assam
+08-09-2024,Kamrup,1341,71,15,High,Assam
+08-09-2024,Nalbari,903,32,8,High,Assam
+08-09-2024,Barpeta,1524,251,28,Low,Assam
+08-09-2024,Goalpara,676,3,3,High,Assam
+08-09-2024,Dhubri,1437,436,70,Low,Assam
+08-09-2024,Kokrajhar,434,121,6,Moderate,Assam
+08-09-2024,Chirang,574,447,24,Low,Assam
+08-09-2024,Baksa,454,240,50,Low,Assam
+08-09-2024,Udalguri,380,37,24,High,Assam
+08-09-2024,Darrang,1040,23,38,High,Assam
+08-09-2024,Sonitpur,334,60,49,High,Assam
+08-09-2024,Biswanath,1332,317,30,Low,Assam
+08-09-2024,Lakhimpur,1103,355,55,Low,Assam
+08-09-2024,Dhemaji,726,56,46,High,Assam
+08-09-2024,Tinsukia,585,158,7,Moderate,Assam
+08-09-2024,Dibrugarh,974,345,8,Low,Assam
+08-09-2024,Sivasagar,432,261,46,Low,Assam
+08-09-2024,Charaideo,446,130,29,Moderate,Assam
+08-09-2024,Jorhat,306,436,47,Low,Assam
+08-09-2024,Majuli,779,302,99,Low,Assam
+08-09-2024,Golaghat,1527,237,54,Low,Assam
+08-09-2024,Karbi Anglong,671,204,42,Moderate,Assam
+08-09-2024,West Karbi Anglong,904,382,11,Low,Assam
+08-09-2024,Hojai,1520,6,90,High,Assam
+08-09-2024,Nagaon,751,440,30,Low,Assam
+08-09-2024,Morigaon,868,373,17,Low,Assam
+08-09-2024,Cachar,1480,2,79,High,Assam
+08-09-2024,Hailakandi,535,191,41,Moderate,Assam
+08-09-2024,Karimganj,1260,447,26,Low,Assam
+08-09-2024,Dima Hasao,216,55,58,High,Assam
+08-09-2024,South Salmara-Mankachar,1534,3,5,High,Assam
+08-09-2024,Bajali,307,35,2,High,Assam
+08-09-2024,Tamulpur,282,437,87,Low,Assam
+15-09-2024,Kamrup Metropolitan,1473,322,75,Low,Assam
+15-09-2024,Kamrup,1160,55,58,High,Assam
+15-09-2024,Nalbari,400,424,53,Low,Assam
+15-09-2024,Barpeta,691,244,22,Low,Assam
+15-09-2024,Goalpara,336,76,39,High,Assam
+15-09-2024,Dhubri,814,311,38,Low,Assam
+15-09-2024,Kokrajhar,1415,279,80,Low,Assam
+15-09-2024,Chirang,361,55,56,High,Assam
+15-09-2024,Baksa,817,130,27,Moderate,Assam
+15-09-2024,Udalguri,710,212,62,Moderate,Assam
+15-09-2024,Darrang,558,441,4,Low,Assam
+15-09-2024,Sonitpur,1331,17,31,High,Assam
+15-09-2024,Biswanath,702,272,61,Low,Assam
+15-09-2024,Lakhimpur,1657,234,17,Low,Assam
+15-09-2024,Dhemaji,1431,148,97,Moderate,Assam
+15-09-2024,Tinsukia,1224,229,74,Low,Assam
+15-09-2024,Dibrugarh,1182,290,91,Low,Assam
+15-09-2024,Sivasagar,772,181,93,Moderate,Assam
+15-09-2024,Charaideo,1668,261,40,Low,Assam
+15-09-2024,Jorhat,1470,96,81,High,Assam
+15-09-2024,Majuli,1323,67,74,High,Assam
+15-09-2024,Golaghat,507,40,42,High,Assam
+15-09-2024,Karbi Anglong,1405,297,59,Low,Assam
+15-09-2024,West Karbi Anglong,995,247,33,Low,Assam
+15-09-2024,Hojai,1260,200,92,Moderate,Assam
+15-09-2024,Nagaon,1121,43,80,High,Assam
+15-09-2024,Morigaon,1176,64,82,High,Assam
+15-09-2024,Cachar,466,78,82,High,Assam
+15-09-2024,Hailakandi,1131,12,69,High,Assam
+15-09-2024,Karimganj,1671,375,95,Low,Assam
+15-09-2024,Dima Hasao,1417,284,47,Low,Assam
+15-09-2024,South Salmara-Mankachar,1361,331,56,Low,Assam
+15-09-2024,Bajali,1542,371,64,Low,Assam
+15-09-2024,Tamulpur,1124,337,65,Low,Assam
+22-09-2024,Kamrup Metropolitan,1336,342,72,Low,Assam
+22-09-2024,Kamrup,1118,139,49,Moderate,Assam
+22-09-2024,Nalbari,352,418,19,Low,Assam
+22-09-2024,Barpeta,1238,128,50,Moderate,Assam
+22-09-2024,Goalpara,1338,331,41,Low,Assam
+22-09-2024,Dhubri,1631,127,63,Moderate,Assam
+22-09-2024,Kokrajhar,488,430,72,Low,Assam
+22-09-2024,Chirang,331,122,13,Moderate,Assam
+22-09-2024,Baksa,247,427,30,Low,Assam
+22-09-2024,Udalguri,1570,423,75,Low,Assam
+22-09-2024,Darrang,1214,341,72,Low,Assam
+22-09-2024,Sonitpur,888,291,51,Low,Assam
+22-09-2024,Biswanath,1342,337,26,Low,Assam
+22-09-2024,Lakhimpur,336,134,88,Moderate,Assam
+22-09-2024,Dhemaji,696,400,40,Low,Assam
+22-09-2024,Tinsukia,414,71,43,High,Assam
+22-09-2024,Dibrugarh,831,113,71,Moderate,Assam
+22-09-2024,Sivasagar,1628,54,39,High,Assam
+22-09-2024,Charaideo,907,300,12,Low,Assam
+22-09-2024,Jorhat,209,84,55,High,Assam
+22-09-2024,Majuli,267,141,50,Moderate,Assam
+22-09-2024,Golaghat,198,10,92,High,Assam
+22-09-2024,Karbi Anglong,1057,354,30,Low,Assam
+22-09-2024,West Karbi Anglong,1482,420,14,Low,Assam
+22-09-2024,Hojai,1526,271,0,Low,Assam
+22-09-2024,Nagaon,1183,287,11,Low,Assam
+22-09-2024,Morigaon,1149,312,19,Low,Assam
+22-09-2024,Cachar,663,428,65,Low,Assam
+22-09-2024,Hailakandi,625,437,41,Low,Assam
+22-09-2024,Karimganj,1427,108,90,Moderate,Assam
+22-09-2024,Dima Hasao,438,171,95,Moderate,Assam
+22-09-2024,South Salmara-Mankachar,1299,150,71,Moderate,Assam
+22-09-2024,Bajali,1290,80,67,High,Assam
+22-09-2024,Tamulpur,1469,188,44,Moderate,Assam
+29-09-2024,Kamrup Metropolitan,1138,230,88,Low,Assam
+29-09-2024,Kamrup,1144,81,25,High,Assam
+29-09-2024,Nalbari,793,185,88,Moderate,Assam
+29-09-2024,Barpeta,255,175,51,Moderate,Assam
+29-09-2024,Goalpara,1588,427,93,Low,Assam
+29-09-2024,Dhubri,1122,290,84,Low,Assam
+29-09-2024,Kokrajhar,836,141,47,Moderate,Assam
+29-09-2024,Chirang,1279,141,72,Moderate,Assam
+29-09-2024,Baksa,627,188,50,Moderate,Assam
+29-09-2024,Udalguri,753,145,91,Moderate,Assam
+29-09-2024,Darrang,1293,448,68,Low,Assam
+29-09-2024,Sonitpur,519,193,17,Moderate,Assam
+29-09-2024,Biswanath,1454,200,16,Moderate,Assam
+29-09-2024,Lakhimpur,1592,355,93,Low,Assam
+29-09-2024,Dhemaji,1678,48,46,High,Assam
+29-09-2024,Tinsukia,1120,268,28,Low,Assam
+29-09-2024,Dibrugarh,1559,196,95,Moderate,Assam
+29-09-2024,Sivasagar,1529,377,47,Low,Assam
+29-09-2024,Charaideo,242,232,32,Low,Assam
+29-09-2024,Jorhat,1107,157,29,Moderate,Assam
+29-09-2024,Majuli,1256,443,64,Low,Assam
+29-09-2024,Golaghat,756,303,51,Low,Assam
+29-09-2024,Karbi Anglong,1654,247,91,Low,Assam
+29-09-2024,West Karbi Anglong,1507,406,65,Low,Assam
+29-09-2024,Hojai,1054,30,6,High,Assam
+29-09-2024,Nagaon,550,368,26,Low,Assam
+29-09-2024,Morigaon,1454,2,83,High,Assam
+29-09-2024,Cachar,729,235,21,Low,Assam
+29-09-2024,Hailakandi,260,305,93,Low,Assam
+29-09-2024,Karimganj,1470,127,32,Moderate,Assam
+29-09-2024,Dima Hasao,1573,177,85,Moderate,Assam
+29-09-2024,South Salmara-Mankachar,499,171,44,Moderate,Assam
+29-09-2024,Bajali,667,353,67,Low,Assam
+29-09-2024,Tamulpur,437,442,91,Low,Assam
+06-10-2024,Kamrup Metropolitan,719,189,57,Moderate,Assam
+06-10-2024,Kamrup,1386,334,77,Low,Assam
+06-10-2024,Nalbari,447,435,27,Low,Assam
+06-10-2024,Barpeta,233,353,92,Low,Assam
+06-10-2024,Goalpara,962,243,1,Low,Assam
+06-10-2024,Dhubri,666,39,90,High,Assam
+06-10-2024,Kokrajhar,1045,400,78,Low,Assam
+06-10-2024,Chirang,468,274,24,Low,Assam
+06-10-2024,Baksa,1500,273,24,Low,Assam
+06-10-2024,Udalguri,1146,356,29,Low,Assam
+06-10-2024,Darrang,232,332,30,Low,Assam
+06-10-2024,Sonitpur,627,407,74,Low,Assam
+06-10-2024,Biswanath,1392,40,34,High,Assam
+06-10-2024,Lakhimpur,1396,362,55,Low,Assam
+06-10-2024,Dhemaji,789,352,62,Low,Assam
+06-10-2024,Tinsukia,1123,248,27,Low,Assam
+06-10-2024,Dibrugarh,1160,49,53,High,Assam
+06-10-2024,Sivasagar,1445,116,85,Moderate,Assam
+06-10-2024,Charaideo,487,161,35,Moderate,Assam
+06-10-2024,Jorhat,1638,49,26,High,Assam
+06-10-2024,Majuli,388,289,61,Low,Assam
+06-10-2024,Golaghat,700,103,72,Moderate,Assam
+06-10-2024,Karbi Anglong,349,84,33,High,Assam
+06-10-2024,West Karbi Anglong,1204,342,36,Low,Assam
+06-10-2024,Hojai,900,88,10,High,Assam
+06-10-2024,Nagaon,355,263,29,Low,Assam
+06-10-2024,Morigaon,642,199,78,Moderate,Assam
+06-10-2024,Cachar,1643,98,92,High,Assam
+06-10-2024,Hailakandi,1242,99,53,High,Assam
+06-10-2024,Karimganj,1301,407,39,Low,Assam
+06-10-2024,Dima Hasao,1411,340,0,Low,Assam
+06-10-2024,South Salmara-Mankachar,1375,304,90,Low,Assam
+06-10-2024,Bajali,1281,424,9,Low,Assam
+06-10-2024,Tamulpur,1007,191,79,Moderate,Assam
+13-10-2024,Kamrup Metropolitan,685,80,32,High,Assam
+13-10-2024,Kamrup,191,97,39,High,Assam
+13-10-2024,Nalbari,426,128,6,Moderate,Assam
+13-10-2024,Barpeta,907,438,54,Low,Assam
+13-10-2024,Goalpara,513,316,57,Low,Assam
+13-10-2024,Dhubri,1583,21,31,High,Assam
+13-10-2024,Kokrajhar,1521,241,39,Low,Assam
+13-10-2024,Chirang,933,327,97,Low,Assam
+13-10-2024,Baksa,207,292,36,Low,Assam
+13-10-2024,Udalguri,1649,328,56,Low,Assam
+13-10-2024,Darrang,315,141,78,Moderate,Assam
+13-10-2024,Sonitpur,357,110,42,Moderate,Assam
+13-10-2024,Biswanath,610,298,65,Low,Assam
+13-10-2024,Lakhimpur,409,213,23,Moderate,Assam
+13-10-2024,Dhemaji,483,44,19,High,Assam
+13-10-2024,Tinsukia,426,446,85,Low,Assam
+13-10-2024,Dibrugarh,558,225,97,Low,Assam
+13-10-2024,Sivasagar,527,61,35,High,Assam
+13-10-2024,Charaideo,847,89,33,High,Assam
+13-10-2024,Jorhat,248,434,16,Low,Assam
+13-10-2024,Majuli,288,302,97,Low,Assam
+13-10-2024,Golaghat,1398,416,27,Low,Assam
+13-10-2024,Karbi Anglong,1615,122,12,Moderate,Assam
+13-10-2024,West Karbi Anglong,1130,388,39,Low,Assam
+13-10-2024,Hojai,276,425,13,Low,Assam
+13-10-2024,Nagaon,769,206,42,Moderate,Assam
+13-10-2024,Morigaon,724,144,56,Moderate,Assam
+13-10-2024,Cachar,192,289,40,Low,Assam
+13-10-2024,Hailakandi,244,51,30,High,Assam
+13-10-2024,Karimganj,386,194,21,Moderate,Assam
+13-10-2024,Dima Hasao,931,436,72,Low,Assam
+13-10-2024,South Salmara-Mankachar,307,447,4,Low,Assam
+13-10-2024,Bajali,1087,438,84,Low,Assam
+13-10-2024,Tamulpur,1637,243,50,Low,Assam
+20-10-2024,Kamrup Metropolitan,298,7,9,High,Assam
+20-10-2024,Kamrup,501,412,2,Low,Assam
+20-10-2024,Nalbari,1347,168,34,Moderate,Assam
+20-10-2024,Barpeta,1022,24,43,High,Assam
+20-10-2024,Goalpara,679,152,83,Moderate,Assam
+20-10-2024,Dhubri,1247,198,15,Moderate,Assam
+20-10-2024,Kokrajhar,1000,345,7,Low,Assam
+20-10-2024,Chirang,589,296,17,Low,Assam
+20-10-2024,Baksa,777,121,41,Moderate,Assam
+20-10-2024,Udalguri,1659,159,99,Moderate,Assam
+20-10-2024,Darrang,1187,19,92,High,Assam
+20-10-2024,Sonitpur,1079,257,74,Low,Assam
+20-10-2024,Biswanath,560,401,77,Low,Assam
+20-10-2024,Lakhimpur,707,303,21,Low,Assam
+20-10-2024,Dhemaji,501,385,14,Low,Assam
+20-10-2024,Tinsukia,1079,114,52,Moderate,Assam
+20-10-2024,Dibrugarh,1293,361,19,Low,Assam
+20-10-2024,Sivasagar,741,169,83,Moderate,Assam
+20-10-2024,Charaideo,1526,393,83,Low,Assam
+20-10-2024,Jorhat,1570,449,8,Low,Assam
+20-10-2024,Majuli,1534,397,7,Low,Assam
+20-10-2024,Golaghat,1583,197,62,Moderate,Assam
+20-10-2024,Karbi Anglong,872,322,56,Low,Assam
+20-10-2024,West Karbi Anglong,995,161,23,Moderate,Assam
+20-10-2024,Hojai,1482,250,15,Low,Assam
+20-10-2024,Nagaon,1193,163,33,Moderate,Assam
+20-10-2024,Morigaon,1311,205,97,Moderate,Assam
+20-10-2024,Cachar,198,152,66,Moderate,Assam
+20-10-2024,Hailakandi,1059,122,48,Moderate,Assam
+20-10-2024,Karimganj,1296,195,56,Moderate,Assam
+20-10-2024,Dima Hasao,1184,267,52,Low,Assam
+20-10-2024,South Salmara-Mankachar,1433,16,63,High,Assam
+20-10-2024,Bajali,1286,387,57,Low,Assam
+20-10-2024,Tamulpur,1208,223,27,Low,Assam
+27-10-2024,Kamrup Metropolitan,1443,429,25,Low,Assam
+27-10-2024,Kamrup,1553,165,27,Moderate,Assam
+27-10-2024,Nalbari,1565,19,91,High,Assam
+27-10-2024,Barpeta,1650,258,56,Low,Assam
+27-10-2024,Goalpara,448,223,71,Low,Assam
+27-10-2024,Dhubri,581,418,9,Low,Assam
+27-10-2024,Kokrajhar,709,376,5,Low,Assam
+27-10-2024,Chirang,275,45,3,High,Assam
+27-10-2024,Baksa,939,186,45,Moderate,Assam
+27-10-2024,Udalguri,1553,47,24,High,Assam
+27-10-2024,Darrang,1645,202,0,Moderate,Assam
+27-10-2024,Sonitpur,1387,376,97,Low,Assam
+27-10-2024,Biswanath,1389,332,87,Low,Assam
+27-10-2024,Lakhimpur,1087,314,77,Low,Assam
+27-10-2024,Dhemaji,1000,416,20,Low,Assam
+27-10-2024,Tinsukia,710,144,83,Moderate,Assam
+27-10-2024,Dibrugarh,1407,113,6,Moderate,Assam
+27-10-2024,Sivasagar,1468,429,98,Low,Assam
+27-10-2024,Charaideo,711,140,3,Moderate,Assam
+27-10-2024,Jorhat,354,159,42,Moderate,Assam
+27-10-2024,Majuli,927,332,29,Low,Assam
+27-10-2024,Golaghat,654,319,5,Low,Assam
+27-10-2024,Karbi Anglong,657,103,2,Moderate,Assam
+27-10-2024,West Karbi Anglong,1227,399,12,Low,Assam
+27-10-2024,Hojai,390,272,23,Low,Assam
+27-10-2024,Nagaon,1631,229,96,Low,Assam
+27-10-2024,Morigaon,1382,141,91,Moderate,Assam
+27-10-2024,Cachar,294,129,81,Moderate,Assam
+27-10-2024,Hailakandi,493,431,60,Low,Assam
+27-10-2024,Karimganj,516,402,40,Low,Assam
+27-10-2024,Dima Hasao,1185,269,51,Low,Assam
+27-10-2024,South Salmara-Mankachar,1048,55,12,High,Assam
+27-10-2024,Bajali,586,0,16,High,Assam
+27-10-2024,Tamulpur,1266,144,9,Moderate,Assam
+03-11-2024,Kamrup Metropolitan,1361,376,41,Low,Assam
+03-11-2024,Kamrup,1212,245,19,Low,Assam
+03-11-2024,Nalbari,1617,18,35,High,Assam
+03-11-2024,Barpeta,658,5,25,High,Assam
+03-11-2024,Goalpara,1073,191,14,Moderate,Assam
+03-11-2024,Dhubri,850,246,78,Low,Assam
+03-11-2024,Kokrajhar,445,224,88,Low,Assam
+03-11-2024,Chirang,1609,46,9,High,Assam
+03-11-2024,Baksa,1342,44,13,High,Assam
+03-11-2024,Udalguri,1610,205,88,Moderate,Assam
+03-11-2024,Darrang,896,381,11,Low,Assam
+03-11-2024,Sonitpur,322,423,33,Low,Assam
+03-11-2024,Biswanath,240,394,84,Low,Assam
+03-11-2024,Lakhimpur,895,297,37,Low,Assam
+03-11-2024,Dhemaji,1594,324,80,Low,Assam
+03-11-2024,Tinsukia,790,372,79,Low,Assam
+03-11-2024,Dibrugarh,222,272,97,Low,Assam
+03-11-2024,Sivasagar,715,229,73,Low,Assam
+03-11-2024,Charaideo,708,208,18,Moderate,Assam
+03-11-2024,Jorhat,869,187,8,Moderate,Assam
+03-11-2024,Majuli,890,277,44,Low,Assam
+03-11-2024,Golaghat,346,415,69,Low,Assam
+03-11-2024,Karbi Anglong,422,370,42,Low,Assam
+03-11-2024,West Karbi Anglong,383,202,42,Moderate,Assam
+03-11-2024,Hojai,778,63,65,High,Assam
+03-11-2024,Nagaon,1042,213,27,Moderate,Assam
+03-11-2024,Morigaon,576,249,20,Low,Assam
+03-11-2024,Cachar,430,389,3,Low,Assam
+03-11-2024,Hailakandi,1455,220,57,Moderate,Assam
+03-11-2024,Karimganj,445,368,7,Low,Assam
+03-11-2024,Dima Hasao,479,238,86,Low,Assam
+03-11-2024,South Salmara-Mankachar,238,267,73,Low,Assam
+03-11-2024,Bajali,1387,431,80,Low,Assam
+03-11-2024,Tamulpur,298,260,13,Low,Assam
+10-11-2024,Kamrup Metropolitan,980,90,52,High,Assam
+10-11-2024,Kamrup,1376,229,47,Low,Assam
+10-11-2024,Nalbari,730,396,62,Low,Assam
+10-11-2024,Barpeta,463,81,37,High,Assam
+10-11-2024,Goalpara,1256,223,12,Low,Assam
+10-11-2024,Dhubri,555,243,61,Low,Assam
+10-11-2024,Kokrajhar,417,229,29,Low,Assam
+10-11-2024,Chirang,1603,29,7,High,Assam
+10-11-2024,Baksa,1253,121,72,Moderate,Assam
+10-11-2024,Udalguri,276,448,94,Low,Assam
+10-11-2024,Darrang,1042,127,95,Moderate,Assam
+10-11-2024,Sonitpur,1507,134,77,Moderate,Assam
+10-11-2024,Biswanath,394,399,6,Low,Assam
+10-11-2024,Lakhimpur,606,444,79,Low,Assam
+10-11-2024,Dhemaji,561,60,91,High,Assam
+10-11-2024,Tinsukia,1490,261,24,Low,Assam
+10-11-2024,Dibrugarh,707,255,83,Low,Assam
+10-11-2024,Sivasagar,731,360,67,Low,Assam
+10-11-2024,Charaideo,445,6,38,High,Assam
+10-11-2024,Jorhat,327,151,44,Moderate,Assam
+10-11-2024,Majuli,618,297,87,Low,Assam
+10-11-2024,Golaghat,572,418,20,Low,Assam
+10-11-2024,Karbi Anglong,1043,290,94,Low,Assam
+10-11-2024,West Karbi Anglong,1045,83,40,High,Assam
+10-11-2024,Hojai,750,380,48,Low,Assam
+10-11-2024,Nagaon,289,305,25,Low,Assam
+10-11-2024,Morigaon,1032,167,16,Moderate,Assam
+10-11-2024,Cachar,555,155,6,Moderate,Assam
+10-11-2024,Hailakandi,1136,48,4,High,Assam
+10-11-2024,Karimganj,1200,382,15,Low,Assam
+10-11-2024,Dima Hasao,820,63,64,High,Assam
+10-11-2024,South Salmara-Mankachar,351,306,53,Low,Assam
+10-11-2024,Bajali,746,164,67,Moderate,Assam
+10-11-2024,Tamulpur,361,291,20,Low,Assam
+17-11-2024,Kamrup Metropolitan,1357,122,67,Moderate,Assam
+17-11-2024,Kamrup,1613,174,0,Moderate,Assam
+17-11-2024,Nalbari,1068,424,9,Low,Assam
+17-11-2024,Barpeta,460,200,9,Moderate,Assam
+17-11-2024,Goalpara,187,215,60,Moderate,Assam
+17-11-2024,Dhubri,1021,122,29,Moderate,Assam
+17-11-2024,Kokrajhar,1294,8,61,High,Assam
+17-11-2024,Chirang,1164,241,58,Low,Assam
+17-11-2024,Baksa,1522,291,36,Low,Assam
+17-11-2024,Udalguri,431,74,45,High,Assam
+17-11-2024,Darrang,1226,82,3,High,Assam
+17-11-2024,Sonitpur,841,132,32,Moderate,Assam
+17-11-2024,Biswanath,578,213,61,Moderate,Assam
+17-11-2024,Lakhimpur,704,172,64,Moderate,Assam
+17-11-2024,Dhemaji,1561,230,92,Low,Assam
+17-11-2024,Tinsukia,312,249,14,Low,Assam
+17-11-2024,Dibrugarh,1250,15,24,High,Assam
+17-11-2024,Sivasagar,206,286,75,Low,Assam
+17-11-2024,Charaideo,403,213,29,Moderate,Assam
+17-11-2024,Jorhat,533,195,15,Moderate,Assam
+17-11-2024,Majuli,610,342,45,Low,Assam
+17-11-2024,Golaghat,1438,338,83,Low,Assam
+17-11-2024,Karbi Anglong,1339,144,0,Moderate,Assam
+17-11-2024,West Karbi Anglong,540,169,95,Moderate,Assam
+17-11-2024,Hojai,1042,298,92,Low,Assam
+17-11-2024,Nagaon,506,211,54,Moderate,Assam
+17-11-2024,Morigaon,983,121,77,Moderate,Assam
+17-11-2024,Cachar,276,258,91,Low,Assam
+17-11-2024,Hailakandi,1051,445,69,Low,Assam
+17-11-2024,Karimganj,529,34,99,High,Assam
+17-11-2024,Dima Hasao,942,155,97,Moderate,Assam
+17-11-2024,South Salmara-Mankachar,1514,175,86,Moderate,Assam
+17-11-2024,Bajali,291,369,34,Low,Assam
+17-11-2024,Tamulpur,1026,70,49,High,Assam
+24-11-2024,Kamrup Metropolitan,1023,266,58,Low,Assam
+24-11-2024,Kamrup,225,177,37,Moderate,Assam
+24-11-2024,Nalbari,548,103,24,Moderate,Assam
+24-11-2024,Barpeta,1334,133,33,Moderate,Assam
+24-11-2024,Goalpara,715,308,54,Low,Assam
+24-11-2024,Dhubri,1129,124,66,Moderate,Assam
+24-11-2024,Kokrajhar,1135,262,3,Low,Assam
+24-11-2024,Chirang,1051,175,21,Moderate,Assam
+24-11-2024,Baksa,198,248,85,Low,Assam
+24-11-2024,Udalguri,471,196,44,Moderate,Assam
+24-11-2024,Darrang,781,145,84,Moderate,Assam
+24-11-2024,Sonitpur,430,387,81,Low,Assam
+24-11-2024,Biswanath,1067,149,65,Moderate,Assam
+24-11-2024,Lakhimpur,892,83,41,High,Assam
+24-11-2024,Dhemaji,1194,421,12,Low,Assam
+24-11-2024,Tinsukia,1222,82,89,High,Assam
+24-11-2024,Dibrugarh,219,3,83,High,Assam
+24-11-2024,Sivasagar,1237,255,26,Low,Assam
+24-11-2024,Charaideo,748,180,16,Moderate,Assam
+24-11-2024,Jorhat,288,93,20,High,Assam
+24-11-2024,Majuli,426,35,56,High,Assam
+24-11-2024,Golaghat,1227,334,71,Low,Assam
+24-11-2024,Karbi Anglong,866,418,11,Low,Assam
+24-11-2024,West Karbi Anglong,316,126,55,Moderate,Assam
+24-11-2024,Hojai,186,311,67,Low,Assam
+24-11-2024,Nagaon,1493,34,76,High,Assam
+24-11-2024,Morigaon,1056,378,28,Low,Assam
+24-11-2024,Cachar,1390,168,39,Moderate,Assam
+24-11-2024,Hailakandi,1543,324,49,Low,Assam
+24-11-2024,Karimganj,458,203,93,Moderate,Assam
+24-11-2024,Dima Hasao,997,151,77,Moderate,Assam
+24-11-2024,South Salmara-Mankachar,475,30,11,High,Assam
+24-11-2024,Bajali,1102,303,72,Low,Assam
+24-11-2024,Tamulpur,524,83,5,High,Assam
+01-12-2024,Kamrup Metropolitan,191,324,85,Low,Assam
+01-12-2024,Kamrup,1012,129,25,Moderate,Assam
+01-12-2024,Nalbari,981,317,70,Low,Assam
+01-12-2024,Barpeta,798,275,18,Low,Assam
+01-12-2024,Goalpara,1403,62,59,High,Assam
+01-12-2024,Dhubri,635,133,98,Moderate,Assam
+01-12-2024,Kokrajhar,795,371,19,Low,Assam
+01-12-2024,Chirang,421,167,24,Moderate,Assam
+01-12-2024,Baksa,1028,391,22,Low,Assam
+01-12-2024,Udalguri,1391,3,83,High,Assam
+01-12-2024,Darrang,1250,130,5,Moderate,Assam
+01-12-2024,Sonitpur,1240,313,39,Low,Assam
+01-12-2024,Biswanath,935,48,55,High,Assam
+01-12-2024,Lakhimpur,702,29,75,High,Assam
+01-12-2024,Dhemaji,397,446,13,Low,Assam
+01-12-2024,Tinsukia,503,26,31,High,Assam
+01-12-2024,Dibrugarh,534,286,94,Low,Assam
+01-12-2024,Sivasagar,500,152,80,Moderate,Assam
+01-12-2024,Charaideo,1179,274,20,Low,Assam
+01-12-2024,Jorhat,1011,391,41,Low,Assam
+01-12-2024,Majuli,686,139,59,Moderate,Assam
+01-12-2024,Golaghat,938,346,28,Low,Assam
+01-12-2024,Karbi Anglong,1608,379,79,Low,Assam
+01-12-2024,West Karbi Anglong,1614,59,76,High,Assam
+01-12-2024,Hojai,347,353,27,Low,Assam
+01-12-2024,Nagaon,241,395,77,Low,Assam
+01-12-2024,Morigaon,1348,157,44,Moderate,Assam
+01-12-2024,Cachar,1402,17,39,High,Assam
+01-12-2024,Hailakandi,985,413,47,Low,Assam
+01-12-2024,Karimganj,589,406,45,Low,Assam
+01-12-2024,Dima Hasao,1669,418,36,Low,Assam
+01-12-2024,South Salmara-Mankachar,182,93,65,High,Assam
+01-12-2024,Bajali,264,50,5,High,Assam
+01-12-2024,Tamulpur,1007,260,29,Low,Assam
+08-12-2024,Kamrup Metropolitan,1615,448,34,Low,Assam
+08-12-2024,Kamrup,1093,114,71,Moderate,Assam
+08-12-2024,Nalbari,181,130,52,Moderate,Assam
+08-12-2024,Barpeta,1572,14,63,High,Assam
+08-12-2024,Goalpara,1579,278,62,Low,Assam
+08-12-2024,Dhubri,1094,347,21,Low,Assam
+08-12-2024,Kokrajhar,1422,284,15,Low,Assam
+08-12-2024,Chirang,675,390,17,Low,Assam
+08-12-2024,Baksa,1618,29,78,High,Assam
+08-12-2024,Udalguri,1373,297,97,Low,Assam
+08-12-2024,Darrang,1351,267,63,Low,Assam
+08-12-2024,Sonitpur,561,397,33,Low,Assam
+08-12-2024,Biswanath,1312,190,68,Moderate,Assam
+08-12-2024,Lakhimpur,265,434,37,Low,Assam
+08-12-2024,Dhemaji,1664,271,15,Low,Assam
+08-12-2024,Tinsukia,493,442,63,Low,Assam
+08-12-2024,Dibrugarh,877,413,2,Low,Assam
+08-12-2024,Sivasagar,232,53,28,High,Assam
+08-12-2024,Charaideo,1042,448,31,Low,Assam
+08-12-2024,Jorhat,283,72,39,High,Assam
+08-12-2024,Majuli,437,213,90,Moderate,Assam
+08-12-2024,Golaghat,465,107,4,Moderate,Assam
+08-12-2024,Karbi Anglong,299,141,48,Moderate,Assam
+08-12-2024,West Karbi Anglong,1658,114,2,Moderate,Assam
+08-12-2024,Hojai,778,411,90,Low,Assam
+08-12-2024,Nagaon,1216,335,28,Low,Assam
+08-12-2024,Morigaon,438,6,46,High,Assam
+08-12-2024,Cachar,943,25,93,High,Assam
+08-12-2024,Hailakandi,1021,118,25,Moderate,Assam
+08-12-2024,Karimganj,372,86,22,High,Assam
+08-12-2024,Dima Hasao,1516,143,11,Moderate,Assam
+08-12-2024,South Salmara-Mankachar,1400,14,36,High,Assam
+08-12-2024,Bajali,758,316,29,Low,Assam
+08-12-2024,Tamulpur,515,19,70,High,Assam
+15-12-2024,Kamrup Metropolitan,232,160,38,Moderate,Assam
+15-12-2024,Kamrup,409,377,5,Low,Assam
+15-12-2024,Nalbari,558,47,17,High,Assam
+15-12-2024,Barpeta,287,345,92,Low,Assam
+15-12-2024,Goalpara,701,181,28,Moderate,Assam
+15-12-2024,Dhubri,1373,195,82,Moderate,Assam
+15-12-2024,Kokrajhar,922,322,30,Low,Assam
+15-12-2024,Chirang,757,304,54,Low,Assam
+15-12-2024,Baksa,617,204,24,Moderate,Assam
+15-12-2024,Udalguri,764,130,66,Moderate,Assam
+15-12-2024,Darrang,802,428,53,Low,Assam
+15-12-2024,Sonitpur,398,285,15,Low,Assam
+15-12-2024,Biswanath,1278,360,7,Low,Assam
+15-12-2024,Lakhimpur,1153,191,93,Moderate,Assam
+15-12-2024,Dhemaji,704,39,43,High,Assam
+15-12-2024,Tinsukia,1471,197,84,Moderate,Assam
+15-12-2024,Dibrugarh,770,272,13,Low,Assam
+15-12-2024,Sivasagar,383,385,38,Low,Assam
+15-12-2024,Charaideo,306,108,64,Moderate,Assam
+15-12-2024,Jorhat,352,318,59,Low,Assam
+15-12-2024,Majuli,903,111,71,Moderate,Assam
+15-12-2024,Golaghat,361,233,31,Low,Assam
+15-12-2024,Karbi Anglong,516,406,78,Low,Assam
+15-12-2024,West Karbi Anglong,1632,166,88,Moderate,Assam
+15-12-2024,Hojai,298,421,30,Low,Assam
+15-12-2024,Nagaon,381,74,91,High,Assam
+15-12-2024,Morigaon,666,419,34,Low,Assam
+15-12-2024,Cachar,372,237,61,Low,Assam
+15-12-2024,Hailakandi,1640,296,56,Low,Assam
+15-12-2024,Karimganj,1663,132,93,Moderate,Assam
+15-12-2024,Dima Hasao,285,97,84,High,Assam
+15-12-2024,South Salmara-Mankachar,1439,11,16,High,Assam
+15-12-2024,Bajali,1137,445,60,Low,Assam
+15-12-2024,Tamulpur,737,10,7,High,Assam
+22-12-2024,Kamrup Metropolitan,1671,365,76,Low,Assam
+22-12-2024,Kamrup,1308,234,13,Low,Assam
+22-12-2024,Nalbari,382,13,86,High,Assam
+22-12-2024,Barpeta,815,400,6,Low,Assam
+22-12-2024,Goalpara,380,17,50,High,Assam
+22-12-2024,Dhubri,451,402,90,Low,Assam
+22-12-2024,Kokrajhar,1186,176,18,Moderate,Assam
+22-12-2024,Chirang,854,378,49,Low,Assam
+22-12-2024,Baksa,1608,228,83,Low,Assam
+22-12-2024,Udalguri,1137,372,49,Low,Assam
+22-12-2024,Darrang,1015,1,8,High,Assam
+22-12-2024,Sonitpur,1063,22,3,High,Assam
+22-12-2024,Biswanath,1436,336,64,Low,Assam
+22-12-2024,Lakhimpur,794,227,27,Low,Assam
+22-12-2024,Dhemaji,879,281,51,Low,Assam
+22-12-2024,Tinsukia,267,360,75,Low,Assam
+22-12-2024,Dibrugarh,598,149,51,Moderate,Assam
+22-12-2024,Sivasagar,929,77,81,High,Assam
+22-12-2024,Charaideo,894,110,47,Moderate,Assam
+22-12-2024,Jorhat,1064,82,46,High,Assam
+22-12-2024,Majuli,791,65,64,High,Assam
+22-12-2024,Golaghat,350,276,0,Low,Assam
+22-12-2024,Karbi Anglong,719,265,81,Low,Assam
+22-12-2024,West Karbi Anglong,811,111,98,Moderate,Assam
+22-12-2024,Hojai,1287,248,13,Low,Assam
+22-12-2024,Nagaon,1039,320,23,Low,Assam
+22-12-2024,Morigaon,1484,204,32,Moderate,Assam
+22-12-2024,Cachar,1129,360,15,Low,Assam
+22-12-2024,Hailakandi,445,275,61,Low,Assam
+22-12-2024,Karimganj,323,319,52,Low,Assam
+22-12-2024,Dima Hasao,1641,116,11,Moderate,Assam
+22-12-2024,South Salmara-Mankachar,1386,268,25,Low,Assam
+22-12-2024,Bajali,426,236,72,Low,Assam
+22-12-2024,Tamulpur,732,220,0,Moderate,Assam
+29-12-2024,Kamrup Metropolitan,947,331,23,Low,Assam
+29-12-2024,Kamrup,854,175,4,Moderate,Assam
+29-12-2024,Nalbari,1250,365,10,Low,Assam
+29-12-2024,Barpeta,634,350,52,Low,Assam
+29-12-2024,Goalpara,430,91,16,High,Assam
+29-12-2024,Dhubri,976,403,26,Low,Assam
+29-12-2024,Kokrajhar,979,143,80,Moderate,Assam
+29-12-2024,Chirang,801,167,64,Moderate,Assam
+29-12-2024,Baksa,1199,297,88,Low,Assam
+29-12-2024,Udalguri,1150,206,31,Moderate,Assam
+29-12-2024,Darrang,698,385,51,Low,Assam
+29-12-2024,Sonitpur,770,248,29,Low,Assam
+29-12-2024,Biswanath,765,255,67,Low,Assam
+29-12-2024,Lakhimpur,228,29,62,High,Assam
+29-12-2024,Dhemaji,677,19,15,High,Assam
+29-12-2024,Tinsukia,524,216,80,Moderate,Assam
+29-12-2024,Dibrugarh,1141,151,49,Moderate,Assam
+29-12-2024,Sivasagar,1098,247,45,Low,Assam
+29-12-2024,Charaideo,1293,244,0,Low,Assam
+29-12-2024,Jorhat,388,423,79,Low,Assam
+29-12-2024,Majuli,494,326,1,Low,Assam
+29-12-2024,Golaghat,1632,234,34,Low,Assam
+29-12-2024,Karbi Anglong,358,195,90,Moderate,Assam
+29-12-2024,West Karbi Anglong,1531,445,5,Low,Assam
+29-12-2024,Hojai,605,186,40,Moderate,Assam
+29-12-2024,Nagaon,817,338,49,Low,Assam
+29-12-2024,Morigaon,265,54,74,High,Assam
+29-12-2024,Cachar,1187,39,13,High,Assam
+29-12-2024,Hailakandi,1622,403,79,Low,Assam
+29-12-2024,Karimganj,505,322,80,Low,Assam
+29-12-2024,Dima Hasao,1504,438,53,Low,Assam
+29-12-2024,South Salmara-Mankachar,1469,100,73,High,Assam
+29-12-2024,Bajali,930,142,84,Moderate,Assam
+29-12-2024,Tamulpur,1660,279,8,Low,Assam

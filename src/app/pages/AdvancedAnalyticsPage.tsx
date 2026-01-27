@@ -1,35 +1,40 @@
-import { WeeklyPredictionCards } from "../components/ui/WeeklyPredictionCards";
-import { WeeklyDemandTable } from "../components/ui/WeeklyDemandTable";
-import { AnalyticsInsights } from "../components/ui/AnalyticsInsights";
+import { UsageDistributionPie } from "../components/UsageDistributionPie";
+import { WaterDemandBySectorPie } from "../components/WaterDemandBySectorPie";
+import { ConsumptionRainfallDualChart } from "../components/ConsumptionRainfallDualChart";
+import { AreaWiseConsumptionBar } from "../components/AreaWiseConsumptionBar";
+import { SeasonalDemandBar } from "../components/SeasonalDemandBar";
+import { UsageComparisonBar } from "../components/UsageComparisonBar";
 
-interface Props {
+interface AdvancedAnalyticsPageProps {
   area: string;
   modelType: string;
 }
 
-export function AdvancedAnalyticsPage({ area, modelType }: Props) {
+export function AdvancedAnalyticsPage({ area, modelType }: AdvancedAnalyticsPageProps) {
   return (
     <div className="space-y-8">
-      {/* AI Prediction Header */}
+      {/* Analytics Header */}
       <div className="bg-white rounded-lg shadow p-6">
-        <h2 className="text-2xl font-bold text-gray-900">
-          AI-Based Weekly Demand Prediction
+        <h2 className="text-xl font-bold text-gray-900">
+          Advanced Analytics - {area} Region ({modelType.toUpperCase()} Model)
         </h2>
-        <p className="text-gray-600 mt-1">
-          Predicted weekly water demand using{" "}
-          <span className="font-semibold uppercase">{modelType}</span> model for{" "}
-          <span className="capitalize">{area}</span> region.
-        </p>
       </div>
 
-      {/* Weekly Prediction Summary */}
-      <WeeklyPredictionCards />
+      {/* Pie Charts */}
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <UsageDistributionPie />
+        <WaterDemandBySectorPie />
+      </div>
 
-      {/* Detailed Prediction Table */}
-      <WeeklyDemandTable />
+      {/* Dual Axis */}
+      <ConsumptionRainfallDualChart />
 
-      {/* Model Insights */}
-      <AnalyticsInsights />
+      {/* Bar Charts */}
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <AreaWiseConsumptionBar />
+        <SeasonalDemandBar />
+        <UsageComparisonBar />
+      </div>
     </div>
   );
 }

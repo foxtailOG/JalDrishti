@@ -14,7 +14,7 @@ export function DashboardSidebar({ activeView, onViewChange }: DashboardSidebarP
     { icon: BarChart3, label: "Analytics", view: "analytics" as ActiveView },
     { icon: Calendar, label: "Forecasts", view: "forecasts" as ActiveView },
     { icon: Bell, label: "Alerts", view: "alerts" as ActiveView },
-    { icon: FileText, label: "Reports", view: "reports" as ActiveView },
+    // { icon: FileText, label: "Reports", view: "reports" as ActiveView },
     { icon: Settings, label: "Settings", view: "settings" as ActiveView },
   ];
 

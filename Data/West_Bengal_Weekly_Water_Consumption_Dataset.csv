@@ -1,0 +1,1197 @@
+Week,District,Weekly_Water_Consumption_MLD,Weekly_Rainfall_mm,Reservoir_Level_Percentage,Drought_Risk,State
+07-01-2024,Kolkata,1484,130,34,Moderate,Bengal
+07-01-2024,Howrah,1814,33,5,High,Bengal
+07-01-2024,Hooghly,1756,378,43,Low,Bengal
+07-01-2024,North 24 Parganas,272,221,79,Low,Bengal
+07-01-2024,South 24 Parganas,417,231,2,Low,Bengal
+07-01-2024,Nadia,537,56,25,High,Bengal
+07-01-2024,Murshidabad,1100,60,99,High,Bengal
+07-01-2024,Birbhum,376,254,41,Low,Bengal
+07-01-2024,Burdwan East,711,166,54,Moderate,Bengal
+07-01-2024,Burdwan West,1265,276,83,Low,Bengal
+07-01-2024,Bankura,1093,273,80,Low,Bengal
+07-01-2024,Purulia,314,294,57,Low,Bengal
+07-01-2024,Cooch Behar,1907,244,49,Low,Bengal
+07-01-2024,Alipurduar,1036,158,70,Moderate,Bengal
+07-01-2024,Jalpaiguri,1662,42,98,High,Bengal
+07-01-2024,Darjeeling,1522,68,69,High,Bengal
+07-01-2024,Kalimpong,1101,242,58,Low,Bengal
+07-01-2024,Malda,1503,338,91,Low,Bengal
+07-01-2024,Uttar Dinajpur,1029,150,61,Moderate,Bengal
+07-01-2024,Dakshin Dinajpur,1583,258,42,Low,Bengal
+07-01-2024,Jhargram,843,41,45,High,Bengal
+07-01-2024,Paschim Medinipur,1228,60,52,High,Bengal
+07-01-2024,Purba Medinipur,771,371,37,Low,Bengal
+14-01-2024,Kolkata,575,89,28,Moderate,Bengal
+14-01-2024,Howrah,358,311,90,Low,Bengal
+14-01-2024,Hooghly,1675,251,5,Low,Bengal
+14-01-2024,North 24 Parganas,1284,200,91,Low,Bengal
+14-01-2024,South 24 Parganas,908,228,89,Low,Bengal
+14-01-2024,Nadia,1660,73,53,High,Bengal
+14-01-2024,Murshidabad,1734,288,81,Low,Bengal
+14-01-2024,Birbhum,1887,96,61,Moderate,Bengal
+14-01-2024,Burdwan East,730,349,99,Low,Bengal
+14-01-2024,Burdwan West,580,299,89,Low,Bengal
+14-01-2024,Bankura,1220,52,8,High,Bengal
+14-01-2024,Purulia,1804,327,80,Low,Bengal
+14-01-2024,Cooch Behar,1713,253,35,Low,Bengal
+14-01-2024,Alipurduar,1202,321,13,Low,Bengal
+14-01-2024,Jalpaiguri,1085,275,99,Low,Bengal
+14-01-2024,Darjeeling,1663,284,11,Low,Bengal
+14-01-2024,Kalimpong,1417,223,54,Low,Bengal
+14-01-2024,Malda,1383,213,11,Low,Bengal
+14-01-2024,Uttar Dinajpur,818,297,1,Low,Bengal
+14-01-2024,Dakshin Dinajpur,1480,267,0,Low,Bengal
+14-01-2024,Jhargram,1131,290,88,Low,Bengal
+14-01-2024,Paschim Medinipur,997,217,10,Low,Bengal
+14-01-2024,Purba Medinipur,809,327,38,Low,Bengal
+21-01-2024,Kolkata,1478,295,6,Low,Bengal
+21-01-2024,Howrah,364,185,56,Moderate,Bengal
+21-01-2024,Hooghly,1785,252,36,Low,Bengal
+21-01-2024,North 24 Parganas,1902,141,54,Moderate,Bengal
+21-01-2024,South 24 Parganas,1806,104,14,Moderate,Bengal
+21-01-2024,Nadia,1161,29,81,High,Bengal
+21-01-2024,Murshidabad,955,258,54,Low,Bengal
+21-01-2024,Birbhum,487,37,29,High,Bengal
+21-01-2024,Burdwan East,330,278,71,Low,Bengal
+21-01-2024,Burdwan West,364,175,91,Moderate,Bengal
+21-01-2024,Bankura,371,11,74,High,Bengal
+21-01-2024,Purulia,837,334,71,Low,Bengal
+21-01-2024,Cooch Behar,1560,32,52,High,Bengal
+21-01-2024,Alipurduar,1662,244,87,Low,Bengal
+21-01-2024,Jalpaiguri,1462,23,51,High,Bengal
+21-01-2024,Darjeeling,445,329,76,Low,Bengal
+21-01-2024,Kalimpong,1289,339,37,Low,Bengal
+21-01-2024,Malda,513,244,85,Low,Bengal
+21-01-2024,Uttar Dinajpur,1338,371,79,Low,Bengal
+21-01-2024,Dakshin Dinajpur,1894,326,77,Low,Bengal
+21-01-2024,Jhargram,1838,179,52,Moderate,Bengal
+21-01-2024,Paschim Medinipur,641,14,11,High,Bengal
+21-01-2024,Purba Medinipur,966,365,27,Low,Bengal
+28-01-2024,Kolkata,1718,332,8,Low,Bengal
+28-01-2024,Howrah,1711,81,37,High,Bengal
+28-01-2024,Hooghly,738,109,66,Moderate,Bengal
+28-01-2024,North 24 Parganas,1064,53,25,High,Bengal
+28-01-2024,South 24 Parganas,1262,112,17,Moderate,Bengal
+28-01-2024,Nadia,389,85,1,High,Bengal
+28-01-2024,Murshidabad,1145,143,61,Moderate,Bengal
+28-01-2024,Birbhum,1111,184,31,Moderate,Bengal
+28-01-2024,Burdwan East,1424,264,26,Low,Bengal
+28-01-2024,Burdwan West,1675,267,88,Low,Bengal
+28-01-2024,Bankura,1023,289,17,Low,Bengal
+28-01-2024,Purulia,267,332,54,Low,Bengal
+28-01-2024,Cooch Behar,1785,4,65,High,Bengal
+28-01-2024,Alipurduar,916,149,61,Moderate,Bengal
+28-01-2024,Jalpaiguri,1882,291,74,Low,Bengal
+28-01-2024,Darjeeling,953,3,4,High,Bengal
+28-01-2024,Kalimpong,349,350,81,Low,Bengal
+28-01-2024,Malda,634,224,60,Low,Bengal
+28-01-2024,Uttar Dinajpur,1502,150,14,Moderate,Bengal
+28-01-2024,Dakshin Dinajpur,1917,24,84,High,Bengal
+28-01-2024,Jhargram,1851,237,24,Low,Bengal
+28-01-2024,Paschim Medinipur,1351,219,2,Low,Bengal
+28-01-2024,Purba Medinipur,665,213,54,Low,Bengal
+04-02-2024,Kolkata,1896,121,64,Moderate,Bengal
+04-02-2024,Howrah,644,61,43,High,Bengal
+04-02-2024,Hooghly,1578,46,7,High,Bengal
+04-02-2024,North 24 Parganas,1639,121,89,Moderate,Bengal
+04-02-2024,South 24 Parganas,1420,358,31,Low,Bengal
+04-02-2024,Nadia,389,311,4,Low,Bengal
+04-02-2024,Murshidabad,942,343,69,Low,Bengal
+04-02-2024,Birbhum,1652,342,67,Low,Bengal
+04-02-2024,Burdwan East,482,61,66,High,Bengal
+04-02-2024,Burdwan West,547,169,38,Moderate,Bengal
+04-02-2024,Bankura,1146,102,74,Moderate,Bengal
+04-02-2024,Purulia,1052,108,48,Moderate,Bengal
+04-02-2024,Cooch Behar,1047,314,1,Low,Bengal
+04-02-2024,Alipurduar,413,48,58,High,Bengal
+04-02-2024,Jalpaiguri,1294,71,13,High,Bengal
+04-02-2024,Darjeeling,682,362,72,Low,Bengal
+04-02-2024,Kalimpong,377,172,39,Moderate,Bengal
+04-02-2024,Malda,1500,194,74,Low,Bengal
+04-02-2024,Uttar Dinajpur,800,32,45,High,Bengal
+04-02-2024,Dakshin Dinajpur,298,33,39,High,Bengal
+04-02-2024,Jhargram,1139,63,61,High,Bengal
+04-02-2024,Paschim Medinipur,981,16,68,High,Bengal
+04-02-2024,Purba Medinipur,1445,204,79,Low,Bengal
+11-02-2024,Kolkata,759,363,1,Low,Bengal
+11-02-2024,Howrah,1533,189,85,Moderate,Bengal
+11-02-2024,Hooghly,1059,243,78,Low,Bengal
+11-02-2024,North 24 Parganas,1316,327,84,Low,Bengal
+11-02-2024,South 24 Parganas,1030,271,98,Low,Bengal
+11-02-2024,Nadia,1192,348,71,Low,Bengal
+11-02-2024,Murshidabad,1784,170,63,Moderate,Bengal
+11-02-2024,Birbhum,1624,171,23,Moderate,Bengal
+11-02-2024,Burdwan East,1500,77,87,High,Bengal
+11-02-2024,Burdwan West,325,81,81,High,Bengal
+11-02-2024,Bankura,613,92,75,Moderate,Bengal
+11-02-2024,Purulia,1572,363,45,Low,Bengal
+11-02-2024,Cooch Behar,830,228,89,Low,Bengal
+11-02-2024,Alipurduar,1631,108,23,Moderate,Bengal
+11-02-2024,Jalpaiguri,499,292,59,Low,Bengal
+11-02-2024,Darjeeling,1791,322,50,Low,Bengal
+11-02-2024,Kalimpong,922,239,45,Low,Bengal
+11-02-2024,Malda,463,362,23,Low,Bengal
+11-02-2024,Uttar Dinajpur,819,21,59,High,Bengal
+11-02-2024,Dakshin Dinajpur,1757,367,91,Low,Bengal
+11-02-2024,Jhargram,414,32,93,High,Bengal
+11-02-2024,Paschim Medinipur,1912,368,69,Low,Bengal
+11-02-2024,Purba Medinipur,531,371,53,Low,Bengal
+18-02-2024,Kolkata,1189,126,14,Moderate,Bengal
+18-02-2024,Howrah,356,95,37,Moderate,Bengal
+18-02-2024,Hooghly,841,54,52,High,Bengal
+18-02-2024,North 24 Parganas,1158,34,89,High,Bengal
+18-02-2024,South 24 Parganas,802,322,16,Low,Bengal
+18-02-2024,Nadia,1178,159,37,Moderate,Bengal
+18-02-2024,Murshidabad,328,297,54,Low,Bengal
+18-02-2024,Birbhum,339,260,91,Low,Bengal
+18-02-2024,Burdwan East,1152,247,83,Low,Bengal
+18-02-2024,Burdwan West,1477,159,87,Moderate,Bengal
+18-02-2024,Bankura,914,357,95,Low,Bengal
+18-02-2024,Purulia,816,63,17,High,Bengal
+18-02-2024,Cooch Behar,1450,223,33,Low,Bengal
+18-02-2024,Alipurduar,1454,79,1,High,Bengal
+18-02-2024,Jalpaiguri,1202,350,48,Low,Bengal
+18-02-2024,Darjeeling,1067,139,60,Moderate,Bengal
+18-02-2024,Kalimpong,1153,220,52,Low,Bengal
+18-02-2024,Malda,1100,120,88,Moderate,Bengal
+18-02-2024,Uttar Dinajpur,272,315,42,Low,Bengal
+18-02-2024,Dakshin Dinajpur,235,376,15,Low,Bengal
+18-02-2024,Jhargram,1860,299,19,Low,Bengal
+18-02-2024,Paschim Medinipur,404,355,58,Low,Bengal
+18-02-2024,Purba Medinipur,1145,137,46,Moderate,Bengal
+25-02-2024,Kolkata,812,78,93,High,Bengal
+25-02-2024,Howrah,1641,64,9,High,Bengal
+25-02-2024,Hooghly,1567,290,85,Low,Bengal
+25-02-2024,North 24 Parganas,309,369,49,Low,Bengal
+25-02-2024,South 24 Parganas,1767,287,16,Low,Bengal
+25-02-2024,Nadia,400,29,73,High,Bengal
+25-02-2024,Murshidabad,1870,344,21,Low,Bengal
+25-02-2024,Birbhum,260,302,69,Low,Bengal
+25-02-2024,Burdwan East,1422,143,3,Moderate,Bengal
+25-02-2024,Burdwan West,567,115,17,Moderate,Bengal
+25-02-2024,Bankura,597,231,88,Low,Bengal
+25-02-2024,Purulia,1397,366,14,Low,Bengal
+25-02-2024,Cooch Behar,1796,25,63,High,Bengal
+25-02-2024,Alipurduar,1425,305,47,Low,Bengal
+25-02-2024,Jalpaiguri,1275,185,58,Moderate,Bengal
+25-02-2024,Darjeeling,1285,201,55,Low,Bengal
+25-02-2024,Kalimpong,365,15,47,High,Bengal
+25-02-2024,Malda,975,368,86,Low,Bengal
+25-02-2024,Uttar Dinajpur,1188,312,19,Low,Bengal
+25-02-2024,Dakshin Dinajpur,1246,191,36,Low,Bengal
+25-02-2024,Jhargram,608,76,80,High,Bengal
+25-02-2024,Paschim Medinipur,1835,48,0,High,Bengal
+25-02-2024,Purba Medinipur,1687,75,61,High,Bengal
+03-03-2024,Kolkata,396,41,72,High,Bengal
+03-03-2024,Howrah,1059,2,57,High,Bengal
+03-03-2024,Hooghly,1464,174,10,Moderate,Bengal
+03-03-2024,North 24 Parganas,1464,201,12,Low,Bengal
+03-03-2024,South 24 Parganas,1873,228,93,Low,Bengal
+03-03-2024,Nadia,1742,195,92,Low,Bengal
+03-03-2024,Murshidabad,1567,116,1,Moderate,Bengal
+03-03-2024,Birbhum,1760,354,74,Low,Bengal
+03-03-2024,Burdwan East,224,356,49,Low,Bengal
+03-03-2024,Burdwan West,1769,102,32,Moderate,Bengal
+03-03-2024,Bankura,1163,349,58,Low,Bengal
+03-03-2024,Purulia,1827,331,70,Low,Bengal
+03-03-2024,Cooch Behar,1744,121,2,Moderate,Bengal
+03-03-2024,Alipurduar,429,120,61,Moderate,Bengal
+03-03-2024,Jalpaiguri,223,163,12,Moderate,Bengal
+03-03-2024,Darjeeling,1794,271,49,Low,Bengal
+03-03-2024,Kalimpong,1358,304,56,Low,Bengal
+03-03-2024,Malda,458,192,88,Low,Bengal
+03-03-2024,Uttar Dinajpur,991,112,32,Moderate,Bengal
+03-03-2024,Dakshin Dinajpur,634,257,39,Low,Bengal
+03-03-2024,Jhargram,1011,227,66,Low,Bengal
+03-03-2024,Paschim Medinipur,963,74,31,High,Bengal
+03-03-2024,Purba Medinipur,552,288,45,Low,Bengal
+10-03-2024,Kolkata,1674,205,60,Low,Bengal
+10-03-2024,Howrah,569,303,77,Low,Bengal
+10-03-2024,Hooghly,1889,244,75,Low,Bengal
+10-03-2024,North 24 Parganas,356,78,10,High,Bengal
+10-03-2024,South 24 Parganas,1150,93,69,Moderate,Bengal
+10-03-2024,Nadia,758,1,60,High,Bengal
+10-03-2024,Murshidabad,1687,331,1,Low,Bengal
+10-03-2024,Birbhum,868,118,82,Moderate,Bengal
+10-03-2024,Burdwan East,1587,222,90,Low,Bengal
+10-03-2024,Burdwan West,425,377,5,Low,Bengal
+10-03-2024,Bankura,863,182,50,Moderate,Bengal
+10-03-2024,Purulia,1689,101,1,Moderate,Bengal
+10-03-2024,Cooch Behar,1839,157,14,Moderate,Bengal
+10-03-2024,Alipurduar,906,354,5,Low,Bengal
+10-03-2024,Jalpaiguri,419,90,37,Moderate,Bengal
+10-03-2024,Darjeeling,867,63,14,High,Bengal
+10-03-2024,Kalimpong,784,181,1,Moderate,Bengal
+10-03-2024,Malda,418,61,52,High,Bengal
+10-03-2024,Uttar Dinajpur,1666,214,83,Low,Bengal
+10-03-2024,Dakshin Dinajpur,330,313,83,Low,Bengal
+10-03-2024,Jhargram,1243,234,91,Low,Bengal
+10-03-2024,Paschim Medinipur,432,154,96,Moderate,Bengal
+10-03-2024,Purba Medinipur,1764,58,35,High,Bengal
+17-03-2024,Kolkata,1304,49,74,High,Bengal
+17-03-2024,Howrah,1426,352,80,Low,Bengal
+17-03-2024,Hooghly,757,61,0,High,Bengal
+17-03-2024,North 24 Parganas,1752,1,16,High,Bengal
+17-03-2024,South 24 Parganas,404,103,3,Moderate,Bengal
+17-03-2024,Nadia,1350,16,99,High,Bengal
+17-03-2024,Murshidabad,463,41,26,High,Bengal
+17-03-2024,Birbhum,731,108,86,Moderate,Bengal
+17-03-2024,Burdwan East,1178,101,57,Moderate,Bengal
+17-03-2024,Burdwan West,1400,247,74,Low,Bengal
+17-03-2024,Bankura,321,127,77,Moderate,Bengal
+17-03-2024,Purulia,1229,44,66,High,Bengal
+17-03-2024,Cooch Behar,1585,113,76,Moderate,Bengal
+17-03-2024,Alipurduar,361,49,23,High,Bengal
+17-03-2024,Jalpaiguri,239,125,79,Moderate,Bengal
+17-03-2024,Darjeeling,1037,78,41,High,Bengal
+17-03-2024,Kalimpong,1882,127,39,Moderate,Bengal
+17-03-2024,Malda,1086,193,33,Low,Bengal
+17-03-2024,Uttar Dinajpur,1635,326,66,Low,Bengal
+17-03-2024,Dakshin Dinajpur,1709,210,35,Low,Bengal
+17-03-2024,Jhargram,618,346,19,Low,Bengal
+17-03-2024,Paschim Medinipur,912,329,12,Low,Bengal
+17-03-2024,Purba Medinipur,572,335,23,Low,Bengal
+24-03-2024,Kolkata,1565,12,56,High,Bengal
+24-03-2024,Howrah,1099,18,40,High,Bengal
+24-03-2024,Hooghly,1093,171,68,Moderate,Bengal
+24-03-2024,North 24 Parganas,633,227,1,Low,Bengal
+24-03-2024,South 24 Parganas,1140,37,65,High,Bengal
+24-03-2024,Nadia,353,228,87,Low,Bengal
+24-03-2024,Murshidabad,1369,299,18,Low,Bengal
+24-03-2024,Birbhum,1493,74,53,High,Bengal
+24-03-2024,Burdwan East,729,191,20,Low,Bengal
+24-03-2024,Burdwan West,1097,222,34,Low,Bengal
+24-03-2024,Bankura,1048,278,68,Low,Bengal
+24-03-2024,Purulia,550,87,11,Moderate,Bengal
+24-03-2024,Cooch Behar,1716,340,29,Low,Bengal
+24-03-2024,Alipurduar,1917,147,17,Moderate,Bengal
+24-03-2024,Jalpaiguri,1358,226,47,Low,Bengal
+24-03-2024,Darjeeling,987,352,7,Low,Bengal
+24-03-2024,Kalimpong,933,211,94,Low,Bengal
+24-03-2024,Malda,1137,376,30,Low,Bengal
+24-03-2024,Uttar Dinajpur,480,147,17,Moderate,Bengal
+24-03-2024,Dakshin Dinajpur,1646,218,32,Low,Bengal
+24-03-2024,Jhargram,1109,346,76,Low,Bengal
+24-03-2024,Paschim Medinipur,774,282,30,Low,Bengal
+24-03-2024,Purba Medinipur,883,213,47,Low,Bengal
+31-03-2024,Kolkata,340,107,18,Moderate,Bengal
+31-03-2024,Howrah,1908,7,26,High,Bengal
+31-03-2024,Hooghly,240,146,10,Moderate,Bengal
+31-03-2024,North 24 Parganas,1818,247,60,Low,Bengal
+31-03-2024,South 24 Parganas,1677,363,57,Low,Bengal
+31-03-2024,Nadia,1211,193,39,Low,Bengal
+31-03-2024,Murshidabad,942,172,45,Moderate,Bengal
+31-03-2024,Birbhum,1715,111,90,Moderate,Bengal
+31-03-2024,Burdwan East,1714,145,44,Moderate,Bengal
+31-03-2024,Burdwan West,1270,170,98,Moderate,Bengal
+31-03-2024,Bankura,1146,177,61,Moderate,Bengal
+31-03-2024,Purulia,1462,242,33,Low,Bengal
+31-03-2024,Cooch Behar,1123,108,96,Moderate,Bengal
+31-03-2024,Alipurduar,1168,197,90,Low,Bengal
+31-03-2024,Jalpaiguri,1830,150,21,Moderate,Bengal
+31-03-2024,Darjeeling,775,148,43,Moderate,Bengal
+31-03-2024,Kalimpong,547,363,19,Low,Bengal
+31-03-2024,Malda,414,378,52,Low,Bengal
+31-03-2024,Uttar Dinajpur,1854,16,66,High,Bengal
+31-03-2024,Dakshin Dinajpur,542,331,9,Low,Bengal
+31-03-2024,Jhargram,336,61,9,High,Bengal
+31-03-2024,Paschim Medinipur,290,78,36,High,Bengal
+31-03-2024,Purba Medinipur,1240,303,74,Low,Bengal
+07-04-2024,Kolkata,1114,213,81,Low,Bengal
+07-04-2024,Howrah,1863,258,60,Low,Bengal
+07-04-2024,Hooghly,775,369,57,Low,Bengal
+07-04-2024,North 24 Parganas,270,364,96,Low,Bengal
+07-04-2024,South 24 Parganas,1517,63,29,High,Bengal
+07-04-2024,Nadia,516,4,54,High,Bengal
+07-04-2024,Murshidabad,858,65,61,High,Bengal
+07-04-2024,Birbhum,1130,99,43,Moderate,Bengal
+07-04-2024,Burdwan East,1276,158,59,Moderate,Bengal
+07-04-2024,Burdwan West,1839,300,7,Low,Bengal
+07-04-2024,Bankura,359,257,74,Low,Bengal
+07-04-2024,Purulia,429,57,75,High,Bengal
+07-04-2024,Cooch Behar,502,199,76,Low,Bengal
+07-04-2024,Alipurduar,1131,173,96,Moderate,Bengal
+07-04-2024,Jalpaiguri,1289,218,64,Low,Bengal
+07-04-2024,Darjeeling,418,21,50,High,Bengal
+07-04-2024,Kalimpong,1832,61,29,High,Bengal
+07-04-2024,Malda,606,20,39,High,Bengal
+07-04-2024,Uttar Dinajpur,273,210,52,Low,Bengal
+07-04-2024,Dakshin Dinajpur,616,343,95,Low,Bengal
+07-04-2024,Jhargram,964,178,23,Moderate,Bengal
+07-04-2024,Paschim Medinipur,1277,161,93,Moderate,Bengal
+07-04-2024,Purba Medinipur,226,248,42,Low,Bengal
+14-04-2024,Kolkata,446,186,10,Moderate,Bengal
+14-04-2024,Howrah,1636,240,5,Low,Bengal
+14-04-2024,Hooghly,1471,120,59,Moderate,Bengal
+14-04-2024,North 24 Parganas,505,7,38,High,Bengal
+14-04-2024,South 24 Parganas,1084,91,9,Moderate,Bengal
+14-04-2024,Nadia,1278,65,58,High,Bengal
+14-04-2024,Murshidabad,852,216,25,Low,Bengal
+14-04-2024,Birbhum,1779,42,10,High,Bengal
+14-04-2024,Burdwan East,1303,267,15,Low,Bengal
+14-04-2024,Burdwan West,1028,254,14,Low,Bengal
+14-04-2024,Bankura,309,270,51,Low,Bengal
+14-04-2024,Purulia,633,310,19,Low,Bengal
+14-04-2024,Cooch Behar,482,327,21,Low,Bengal
+14-04-2024,Alipurduar,525,28,9,High,Bengal
+14-04-2024,Jalpaiguri,1576,284,81,Low,Bengal
+14-04-2024,Darjeeling,1146,344,78,Low,Bengal
+14-04-2024,Kalimpong,1901,215,49,Low,Bengal
+14-04-2024,Malda,1825,371,2,Low,Bengal
+14-04-2024,Uttar Dinajpur,1702,144,12,Moderate,Bengal
+14-04-2024,Dakshin Dinajpur,925,17,36,High,Bengal
+14-04-2024,Jhargram,556,107,16,Moderate,Bengal
+14-04-2024,Paschim Medinipur,299,259,48,Low,Bengal
+14-04-2024,Purba Medinipur,591,117,61,Moderate,Bengal
+21-04-2024,Kolkata,1378,62,9,High,Bengal
+21-04-2024,Howrah,1524,57,95,High,Bengal
+21-04-2024,Hooghly,1114,172,50,Moderate,Bengal
+21-04-2024,North 24 Parganas,644,178,98,Moderate,Bengal
+21-04-2024,South 24 Parganas,1216,48,58,High,Bengal
+21-04-2024,Nadia,823,199,20,Low,Bengal
+21-04-2024,Murshidabad,1900,119,62,Moderate,Bengal
+21-04-2024,Birbhum,1506,206,12,Low,Bengal
+21-04-2024,Burdwan East,1692,24,2,High,Bengal
+21-04-2024,Burdwan West,1831,108,7,Moderate,Bengal
+21-04-2024,Bankura,951,90,45,Moderate,Bengal
+21-04-2024,Purulia,1091,297,38,Low,Bengal
+21-04-2024,Cooch Behar,321,194,38,Low,Bengal
+21-04-2024,Alipurduar,1064,262,6,Low,Bengal
+21-04-2024,Jalpaiguri,542,130,75,Moderate,Bengal
+21-04-2024,Darjeeling,521,343,83,Low,Bengal
+21-04-2024,Kalimpong,724,184,75,Moderate,Bengal
+21-04-2024,Malda,721,352,85,Low,Bengal
+21-04-2024,Uttar Dinajpur,1588,176,13,Moderate,Bengal
+21-04-2024,Dakshin Dinajpur,693,35,98,High,Bengal
+21-04-2024,Jhargram,1905,378,26,Low,Bengal
+21-04-2024,Paschim Medinipur,1656,203,8,Low,Bengal
+21-04-2024,Purba Medinipur,521,121,67,Moderate,Bengal
+28-04-2024,Kolkata,397,318,19,Low,Bengal
+28-04-2024,Howrah,1410,147,86,Moderate,Bengal
+28-04-2024,Hooghly,1199,103,88,Moderate,Bengal
+28-04-2024,North 24 Parganas,981,367,84,Low,Bengal
+28-04-2024,South 24 Parganas,903,114,55,Moderate,Bengal
+28-04-2024,Nadia,1509,302,3,Low,Bengal
+28-04-2024,Murshidabad,337,46,63,High,Bengal
+28-04-2024,Birbhum,533,44,7,High,Bengal
+28-04-2024,Burdwan East,769,86,17,Moderate,Bengal
+28-04-2024,Burdwan West,1693,15,44,High,Bengal
+28-04-2024,Bankura,1794,229,34,Low,Bengal
+28-04-2024,Purulia,881,282,37,Low,Bengal
+28-04-2024,Cooch Behar,1802,77,98,High,Bengal
+28-04-2024,Alipurduar,1163,8,98,High,Bengal
+28-04-2024,Jalpaiguri,537,277,62,Low,Bengal
+28-04-2024,Darjeeling,1600,94,86,Moderate,Bengal
+28-04-2024,Kalimpong,755,283,71,Low,Bengal
+28-04-2024,Malda,1284,36,8,High,Bengal
+28-04-2024,Uttar Dinajpur,360,249,14,Low,Bengal
+28-04-2024,Dakshin Dinajpur,1766,277,24,Low,Bengal
+28-04-2024,Jhargram,991,322,7,Low,Bengal
+28-04-2024,Paschim Medinipur,751,199,52,Low,Bengal
+28-04-2024,Purba Medinipur,1881,233,55,Low,Bengal
+05-05-2024,Kolkata,954,199,75,Low,Bengal
+05-05-2024,Howrah,1756,170,45,Moderate,Bengal
+05-05-2024,Hooghly,1773,329,12,Low,Bengal
+05-05-2024,North 24 Parganas,480,240,26,Low,Bengal
+05-05-2024,South 24 Parganas,1190,49,39,High,Bengal
+05-05-2024,Nadia,321,21,71,High,Bengal
+05-05-2024,Murshidabad,260,271,4,Low,Bengal
+05-05-2024,Birbhum,688,36,68,High,Bengal
+05-05-2024,Burdwan East,1068,65,26,High,Bengal
+05-05-2024,Burdwan West,882,278,87,Low,Bengal
+05-05-2024,Bankura,1598,183,24,Moderate,Bengal
+05-05-2024,Purulia,223,24,84,High,Bengal
+05-05-2024,Cooch Behar,1650,37,32,High,Bengal
+05-05-2024,Alipurduar,790,170,59,Moderate,Bengal
+05-05-2024,Jalpaiguri,543,359,46,Low,Bengal
+05-05-2024,Darjeeling,1148,107,88,Moderate,Bengal
+05-05-2024,Kalimpong,666,208,20,Low,Bengal
+05-05-2024,Malda,546,179,94,Moderate,Bengal
+05-05-2024,Uttar Dinajpur,645,241,11,Low,Bengal
+05-05-2024,Dakshin Dinajpur,782,341,8,Low,Bengal
+05-05-2024,Jhargram,621,25,21,High,Bengal
+05-05-2024,Paschim Medinipur,1313,306,40,Low,Bengal
+05-05-2024,Purba Medinipur,1685,324,50,Low,Bengal
+12-05-2024,Kolkata,609,315,11,Low,Bengal
+12-05-2024,Howrah,1838,234,8,Low,Bengal
+12-05-2024,Hooghly,727,308,92,Low,Bengal
+12-05-2024,North 24 Parganas,1476,188,28,Moderate,Bengal
+12-05-2024,South 24 Parganas,726,351,21,Low,Bengal
+12-05-2024,Nadia,924,15,25,High,Bengal
+12-05-2024,Murshidabad,1796,156,17,Moderate,Bengal
+12-05-2024,Birbhum,1333,212,6,Low,Bengal
+12-05-2024,Burdwan East,1846,71,6,High,Bengal
+12-05-2024,Burdwan West,635,140,20,Moderate,Bengal
+12-05-2024,Bankura,349,204,0,Low,Bengal
+12-05-2024,Purulia,1430,84,46,High,Bengal
+12-05-2024,Cooch Behar,324,213,58,Low,Bengal
+12-05-2024,Alipurduar,1192,57,82,High,Bengal
+12-05-2024,Jalpaiguri,1718,160,20,Moderate,Bengal
+12-05-2024,Darjeeling,267,75,72,High,Bengal
+12-05-2024,Kalimpong,1232,160,67,Moderate,Bengal
+12-05-2024,Malda,1356,197,83,Low,Bengal
+12-05-2024,Uttar Dinajpur,1271,211,98,Low,Bengal
+12-05-2024,Dakshin Dinajpur,221,138,60,Moderate,Bengal
+12-05-2024,Jhargram,1531,96,67,Moderate,Bengal
+12-05-2024,Paschim Medinipur,417,308,85,Low,Bengal
+12-05-2024,Purba Medinipur,1486,126,4,Moderate,Bengal
+19-05-2024,Kolkata,1239,4,77,High,Bengal
+19-05-2024,Howrah,1468,217,58,Low,Bengal
+19-05-2024,Hooghly,1676,167,49,Moderate,Bengal
+19-05-2024,North 24 Parganas,769,230,83,Low,Bengal
+19-05-2024,South 24 Parganas,1600,184,77,Moderate,Bengal
+19-05-2024,Nadia,1152,280,83,Low,Bengal
+19-05-2024,Murshidabad,608,107,41,Moderate,Bengal
+19-05-2024,Birbhum,776,130,45,Moderate,Bengal
+19-05-2024,Burdwan East,1632,79,98,High,Bengal
+19-05-2024,Burdwan West,1834,157,7,Moderate,Bengal
+19-05-2024,Bankura,1371,135,90,Moderate,Bengal
+19-05-2024,Purulia,647,169,51,Moderate,Bengal
+19-05-2024,Cooch Behar,241,42,80,High,Bengal
+19-05-2024,Alipurduar,1078,245,79,Low,Bengal
+19-05-2024,Jalpaiguri,298,354,90,Low,Bengal
+19-05-2024,Darjeeling,663,248,1,Low,Bengal
+19-05-2024,Kalimpong,780,92,76,Moderate,Bengal
+19-05-2024,Malda,1450,175,91,Moderate,Bengal
+19-05-2024,Uttar Dinajpur,1054,261,94,Low,Bengal
+19-05-2024,Dakshin Dinajpur,296,29,63,High,Bengal
+19-05-2024,Jhargram,257,262,40,Low,Bengal
+19-05-2024,Paschim Medinipur,1834,302,97,Low,Bengal
+19-05-2024,Purba Medinipur,1288,366,42,Low,Bengal
+26-05-2024,Kolkata,973,221,34,Low,Bengal
+26-05-2024,Howrah,1009,165,67,Moderate,Bengal
+26-05-2024,Hooghly,1465,119,85,Moderate,Bengal
+26-05-2024,North 24 Parganas,1419,83,24,High,Bengal
+26-05-2024,South 24 Parganas,1845,152,51,Moderate,Bengal
+26-05-2024,Nadia,233,361,33,Low,Bengal
+26-05-2024,Murshidabad,637,63,9,High,Bengal
+26-05-2024,Birbhum,1595,83,5,High,Bengal
+26-05-2024,Burdwan East,742,161,48,Moderate,Bengal
+26-05-2024,Burdwan West,1639,323,38,Low,Bengal
+26-05-2024,Bankura,1287,141,45,Moderate,Bengal
+26-05-2024,Purulia,701,61,5,High,Bengal
+26-05-2024,Cooch Behar,490,362,39,Low,Bengal
+26-05-2024,Alipurduar,774,106,53,Moderate,Bengal
+26-05-2024,Jalpaiguri,1093,24,10,High,Bengal
+26-05-2024,Darjeeling,1311,219,18,Low,Bengal
+26-05-2024,Kalimpong,1326,122,64,Moderate,Bengal
+26-05-2024,Malda,869,240,11,Low,Bengal
+26-05-2024,Uttar Dinajpur,979,198,66,Low,Bengal
+26-05-2024,Dakshin Dinajpur,276,233,68,Low,Bengal
+26-05-2024,Jhargram,1665,308,37,Low,Bengal
+26-05-2024,Paschim Medinipur,1565,351,90,Low,Bengal
+26-05-2024,Purba Medinipur,1242,304,46,Low,Bengal
+02-06-2024,Kolkata,270,351,19,Low,Bengal
+02-06-2024,Howrah,320,24,88,High,Bengal
+02-06-2024,Hooghly,1510,112,52,Moderate,Bengal
+02-06-2024,North 24 Parganas,1200,222,7,Low,Bengal
+02-06-2024,South 24 Parganas,1764,129,31,Moderate,Bengal
+02-06-2024,Nadia,508,276,11,Low,Bengal
+02-06-2024,Murshidabad,570,319,14,Low,Bengal
+02-06-2024,Birbhum,1682,304,42,Low,Bengal
+02-06-2024,Burdwan East,316,152,84,Moderate,Bengal
+02-06-2024,Burdwan West,1787,235,34,Low,Bengal
+02-06-2024,Bankura,1918,107,52,Moderate,Bengal
+02-06-2024,Purulia,649,19,71,High,Bengal
+02-06-2024,Cooch Behar,1340,355,25,Low,Bengal
+02-06-2024,Alipurduar,1781,258,75,Low,Bengal
+02-06-2024,Jalpaiguri,1726,108,97,Moderate,Bengal
+02-06-2024,Darjeeling,1525,340,15,Low,Bengal
+02-06-2024,Kalimpong,1147,115,93,Moderate,Bengal
+02-06-2024,Malda,1504,41,91,High,Bengal
+02-06-2024,Uttar Dinajpur,1248,64,59,High,Bengal
+02-06-2024,Dakshin Dinajpur,1713,107,26,Moderate,Bengal
+02-06-2024,Jhargram,1576,16,99,High,Bengal
+02-06-2024,Paschim Medinipur,331,334,39,Low,Bengal
+02-06-2024,Purba Medinipur,981,194,81,Low,Bengal
+09-06-2024,Kolkata,1822,324,51,Low,Bengal
+09-06-2024,Howrah,837,291,28,Low,Bengal
+09-06-2024,Hooghly,327,242,25,Low,Bengal
+09-06-2024,North 24 Parganas,1030,130,19,Moderate,Bengal
+09-06-2024,South 24 Parganas,1386,239,14,Low,Bengal
+09-06-2024,Nadia,708,249,54,Low,Bengal
+09-06-2024,Murshidabad,554,133,47,Moderate,Bengal
+09-06-2024,Birbhum,320,133,11,Moderate,Bengal
+09-06-2024,Burdwan East,1644,278,43,Low,Bengal
+09-06-2024,Burdwan West,1912,148,96,Moderate,Bengal
+09-06-2024,Bankura,398,256,93,Low,Bengal
+09-06-2024,Purulia,768,220,80,Low,Bengal
+09-06-2024,Cooch Behar,696,254,37,Low,Bengal
+09-06-2024,Alipurduar,841,250,52,Low,Bengal
+09-06-2024,Jalpaiguri,354,104,69,Moderate,Bengal
+09-06-2024,Darjeeling,1710,188,38,Moderate,Bengal
+09-06-2024,Kalimpong,617,368,15,Low,Bengal
+09-06-2024,Malda,617,188,75,Moderate,Bengal
+09-06-2024,Uttar Dinajpur,1662,15,49,High,Bengal
+09-06-2024,Dakshin Dinajpur,1267,115,84,Moderate,Bengal
+09-06-2024,Jhargram,1045,145,7,Moderate,Bengal
+09-06-2024,Paschim Medinipur,500,324,25,Low,Bengal
+09-06-2024,Purba Medinipur,1090,64,1,High,Bengal
+16-06-2024,Kolkata,1498,3,97,High,Bengal
+16-06-2024,Howrah,1820,141,87,Moderate,Bengal
+16-06-2024,Hooghly,1479,282,84,Low,Bengal
+16-06-2024,North 24 Parganas,1113,218,74,Low,Bengal
+16-06-2024,South 24 Parganas,1780,1,43,High,Bengal
+16-06-2024,Nadia,1198,32,68,High,Bengal
+16-06-2024,Murshidabad,425,176,60,Moderate,Bengal
+16-06-2024,Birbhum,383,271,66,Low,Bengal
+16-06-2024,Burdwan East,712,283,30,Low,Bengal
+16-06-2024,Burdwan West,372,61,22,High,Bengal
+16-06-2024,Bankura,506,60,13,High,Bengal
+16-06-2024,Purulia,1151,228,87,Low,Bengal
+16-06-2024,Cooch Behar,1389,375,49,Low,Bengal
+16-06-2024,Alipurduar,674,3,26,High,Bengal
+16-06-2024,Jalpaiguri,951,303,19,Low,Bengal
+16-06-2024,Darjeeling,1666,46,59,High,Bengal
+16-06-2024,Kalimpong,1400,112,17,Moderate,Bengal
+16-06-2024,Malda,985,111,36,Moderate,Bengal
+16-06-2024,Uttar Dinajpur,493,206,71,Low,Bengal
+16-06-2024,Dakshin Dinajpur,1817,233,62,Low,Bengal
+16-06-2024,Jhargram,453,197,41,Low,Bengal
+16-06-2024,Paschim Medinipur,1168,166,28,Moderate,Bengal
+16-06-2024,Purba Medinipur,1680,211,86,Low,Bengal
+23-06-2024,Kolkata,1151,227,23,Low,Bengal
+23-06-2024,Howrah,1586,12,43,High,Bengal
+23-06-2024,Hooghly,1267,252,20,Low,Bengal
+23-06-2024,North 24 Parganas,932,246,95,Low,Bengal
+23-06-2024,South 24 Parganas,1831,136,38,Moderate,Bengal
+23-06-2024,Nadia,1091,49,58,High,Bengal
+23-06-2024,Murshidabad,332,309,12,Low,Bengal
+23-06-2024,Birbhum,573,196,75,Low,Bengal
+23-06-2024,Burdwan East,1518,154,18,Moderate,Bengal
+23-06-2024,Burdwan West,758,305,63,Low,Bengal
+23-06-2024,Bankura,1628,304,71,Low,Bengal
+23-06-2024,Purulia,870,356,24,Low,Bengal
+23-06-2024,Cooch Behar,1322,209,3,Low,Bengal
+23-06-2024,Alipurduar,684,370,36,Low,Bengal
+23-06-2024,Jalpaiguri,745,48,71,High,Bengal
+23-06-2024,Darjeeling,676,330,11,Low,Bengal
+23-06-2024,Kalimpong,1557,281,17,Low,Bengal
+23-06-2024,Malda,1885,221,70,Low,Bengal
+23-06-2024,Uttar Dinajpur,1538,70,29,High,Bengal
+23-06-2024,Dakshin Dinajpur,840,45,69,High,Bengal
+23-06-2024,Jhargram,1909,11,87,High,Bengal
+23-06-2024,Paschim Medinipur,1822,271,92,Low,Bengal
+23-06-2024,Purba Medinipur,1462,52,15,High,Bengal
+30-06-2024,Kolkata,233,219,70,Low,Bengal
+30-06-2024,Howrah,830,45,8,High,Bengal
+30-06-2024,Hooghly,868,273,8,Low,Bengal
+30-06-2024,North 24 Parganas,580,251,13,Low,Bengal
+30-06-2024,South 24 Parganas,1615,171,65,Moderate,Bengal
+30-06-2024,Nadia,1235,90,92,Moderate,Bengal
+30-06-2024,Murshidabad,1545,11,46,High,Bengal
+30-06-2024,Birbhum,751,170,85,Moderate,Bengal
+30-06-2024,Burdwan East,1035,48,13,High,Bengal
+30-06-2024,Burdwan West,939,161,87,Moderate,Bengal
+30-06-2024,Bankura,1633,355,3,Low,Bengal
+30-06-2024,Purulia,1865,291,72,Low,Bengal
+30-06-2024,Cooch Behar,1349,379,9,Low,Bengal
+30-06-2024,Alipurduar,1553,291,12,Low,Bengal
+30-06-2024,Jalpaiguri,1694,342,28,Low,Bengal
+30-06-2024,Darjeeling,305,351,75,Low,Bengal
+30-06-2024,Kalimpong,960,87,97,Moderate,Bengal
+30-06-2024,Malda,452,24,2,High,Bengal
+30-06-2024,Uttar Dinajpur,1619,190,6,Moderate,Bengal
+30-06-2024,Dakshin Dinajpur,1759,24,26,High,Bengal
+30-06-2024,Jhargram,293,15,91,High,Bengal
+30-06-2024,Paschim Medinipur,1607,260,90,Low,Bengal
+30-06-2024,Purba Medinipur,530,369,73,Low,Bengal
+07-07-2024,Kolkata,991,186,60,Moderate,Bengal
+07-07-2024,Howrah,714,188,30,Moderate,Bengal
+07-07-2024,Hooghly,465,271,24,Low,Bengal
+07-07-2024,North 24 Parganas,1338,355,88,Low,Bengal
+07-07-2024,South 24 Parganas,883,246,8,Low,Bengal
+07-07-2024,Nadia,1666,86,57,Moderate,Bengal
+07-07-2024,Murshidabad,1598,280,73,Low,Bengal
+07-07-2024,Birbhum,582,97,42,Moderate,Bengal
+07-07-2024,Burdwan East,1083,43,20,High,Bengal
+07-07-2024,Burdwan West,310,11,68,High,Bengal
+07-07-2024,Bankura,1194,68,15,High,Bengal
+07-07-2024,Purulia,572,248,81,Low,Bengal
+07-07-2024,Cooch Behar,463,148,63,Moderate,Bengal
+07-07-2024,Alipurduar,1658,288,83,Low,Bengal
+07-07-2024,Jalpaiguri,1733,79,88,High,Bengal
+07-07-2024,Darjeeling,1184,69,50,High,Bengal
+07-07-2024,Kalimpong,511,243,16,Low,Bengal
+07-07-2024,Malda,365,93,16,Moderate,Bengal
+07-07-2024,Uttar Dinajpur,608,292,7,Low,Bengal
+07-07-2024,Dakshin Dinajpur,801,284,55,Low,Bengal
+07-07-2024,Jhargram,1065,234,34,Low,Bengal
+07-07-2024,Paschim Medinipur,529,261,46,Low,Bengal
+07-07-2024,Purba Medinipur,994,249,59,Low,Bengal
+14-07-2024,Kolkata,833,341,11,Low,Bengal
+14-07-2024,Howrah,1663,37,39,High,Bengal
+14-07-2024,Hooghly,249,5,20,High,Bengal
+14-07-2024,North 24 Parganas,1192,259,79,Low,Bengal
+14-07-2024,South 24 Parganas,1062,82,55,High,Bengal
+14-07-2024,Nadia,500,197,23,Low,Bengal
+14-07-2024,Murshidabad,1649,26,62,High,Bengal
+14-07-2024,Birbhum,1148,214,29,Low,Bengal
+14-07-2024,Burdwan East,581,103,70,Moderate,Bengal
+14-07-2024,Burdwan West,1245,51,32,High,Bengal
+14-07-2024,Bankura,697,241,18,Low,Bengal
+14-07-2024,Purulia,800,147,84,Moderate,Bengal
+14-07-2024,Cooch Behar,552,282,22,Low,Bengal
+14-07-2024,Alipurduar,1384,28,6,High,Bengal
+14-07-2024,Jalpaiguri,1499,205,24,Low,Bengal
+14-07-2024,Darjeeling,1163,355,51,Low,Bengal
+14-07-2024,Kalimpong,409,215,1,Low,Bengal
+14-07-2024,Malda,873,133,6,Moderate,Bengal
+14-07-2024,Uttar Dinajpur,780,79,16,High,Bengal
+14-07-2024,Dakshin Dinajpur,1441,194,69,Low,Bengal
+14-07-2024,Jhargram,1376,274,92,Low,Bengal
+14-07-2024,Paschim Medinipur,436,1,46,High,Bengal
+14-07-2024,Purba Medinipur,1716,260,19,Low,Bengal
+21-07-2024,Kolkata,1012,12,0,High,Bengal
+21-07-2024,Howrah,705,6,15,High,Bengal
+21-07-2024,Hooghly,905,99,92,Moderate,Bengal
+21-07-2024,North 24 Parganas,1432,137,49,Moderate,Bengal
+21-07-2024,South 24 Parganas,492,371,52,Low,Bengal
+21-07-2024,Nadia,805,291,35,Low,Bengal
+21-07-2024,Murshidabad,1193,185,45,Moderate,Bengal
+21-07-2024,Birbhum,1868,37,23,High,Bengal
+21-07-2024,Burdwan East,1114,167,21,Moderate,Bengal
+21-07-2024,Burdwan West,1522,132,84,Moderate,Bengal
+21-07-2024,Bankura,1059,175,80,Moderate,Bengal
+21-07-2024,Purulia,1882,128,32,Moderate,Bengal
+21-07-2024,Cooch Behar,377,247,18,Low,Bengal
+21-07-2024,Alipurduar,812,32,82,High,Bengal
+21-07-2024,Jalpaiguri,703,21,34,High,Bengal
+21-07-2024,Darjeeling,987,238,22,Low,Bengal
+21-07-2024,Kalimpong,1642,271,81,Low,Bengal
+21-07-2024,Malda,281,364,10,Low,Bengal
+21-07-2024,Uttar Dinajpur,1547,283,4,Low,Bengal
+21-07-2024,Dakshin Dinajpur,1177,151,94,Moderate,Bengal
+21-07-2024,Jhargram,516,295,73,Low,Bengal
+21-07-2024,Paschim Medinipur,1857,312,24,Low,Bengal
+21-07-2024,Purba Medinipur,244,144,47,Moderate,Bengal
+28-07-2024,Kolkata,1251,54,17,High,Bengal
+28-07-2024,Howrah,652,170,37,Moderate,Bengal
+28-07-2024,Hooghly,1799,366,53,Low,Bengal
+28-07-2024,North 24 Parganas,530,262,27,Low,Bengal
+28-07-2024,South 24 Parganas,1188,24,88,High,Bengal
+28-07-2024,Nadia,1513,335,7,Low,Bengal
+28-07-2024,Murshidabad,1367,19,56,High,Bengal
+28-07-2024,Birbhum,270,366,13,Low,Bengal
+28-07-2024,Burdwan East,1817,24,27,High,Bengal
+28-07-2024,Burdwan West,247,27,3,High,Bengal
+28-07-2024,Bankura,629,18,89,High,Bengal
+28-07-2024,Purulia,1219,208,1,Low,Bengal
+28-07-2024,Cooch Behar,1004,95,29,Moderate,Bengal
+28-07-2024,Alipurduar,594,221,57,Low,Bengal
+28-07-2024,Jalpaiguri,1335,226,66,Low,Bengal
+28-07-2024,Darjeeling,1402,7,85,High,Bengal
+28-07-2024,Kalimpong,248,109,35,Moderate,Bengal
+28-07-2024,Malda,1688,37,85,High,Bengal
+28-07-2024,Uttar Dinajpur,1726,238,58,Low,Bengal
+28-07-2024,Dakshin Dinajpur,807,170,61,Moderate,Bengal
+28-07-2024,Jhargram,1531,155,90,Moderate,Bengal
+28-07-2024,Paschim Medinipur,1151,258,57,Low,Bengal
+28-07-2024,Purba Medinipur,474,122,93,Moderate,Bengal
+04-08-2024,Kolkata,1515,80,85,High,Bengal
+04-08-2024,Howrah,1105,72,42,High,Bengal
+04-08-2024,Hooghly,665,228,40,Low,Bengal
+04-08-2024,North 24 Parganas,1002,271,81,Low,Bengal
+04-08-2024,South 24 Parganas,361,96,95,Moderate,Bengal
+04-08-2024,Nadia,1439,230,26,Low,Bengal
+04-08-2024,Murshidabad,707,6,0,High,Bengal
+04-08-2024,Birbhum,1168,318,9,Low,Bengal
+04-08-2024,Burdwan East,1215,375,71,Low,Bengal
+04-08-2024,Burdwan West,714,350,70,Low,Bengal
+04-08-2024,Bankura,978,184,79,Moderate,Bengal
+04-08-2024,Purulia,757,151,49,Moderate,Bengal
+04-08-2024,Cooch Behar,399,120,51,Moderate,Bengal
+04-08-2024,Alipurduar,957,354,58,Low,Bengal
+04-08-2024,Jalpaiguri,998,161,14,Moderate,Bengal
+04-08-2024,Darjeeling,383,369,67,Low,Bengal
+04-08-2024,Kalimpong,661,281,74,Low,Bengal
+04-08-2024,Malda,1645,269,5,Low,Bengal
+04-08-2024,Uttar Dinajpur,1517,281,69,Low,Bengal
+04-08-2024,Dakshin Dinajpur,892,98,7,Moderate,Bengal
+04-08-2024,Jhargram,267,363,47,Low,Bengal
+04-08-2024,Paschim Medinipur,1006,172,44,Moderate,Bengal
+04-08-2024,Purba Medinipur,819,212,56,Low,Bengal
+11-08-2024,Kolkata,920,109,4,Moderate,Bengal
+11-08-2024,Howrah,786,230,22,Low,Bengal
+11-08-2024,Hooghly,1606,259,80,Low,Bengal
+11-08-2024,North 24 Parganas,611,295,68,Low,Bengal
+11-08-2024,South 24 Parganas,252,257,59,Low,Bengal
+11-08-2024,Nadia,398,340,29,Low,Bengal
+11-08-2024,Murshidabad,1150,336,52,Low,Bengal
+11-08-2024,Birbhum,428,10,46,High,Bengal
+11-08-2024,Burdwan East,334,101,0,Moderate,Bengal
+11-08-2024,Burdwan West,1671,143,95,Moderate,Bengal
+11-08-2024,Bankura,744,220,7,Low,Bengal
+11-08-2024,Purulia,377,96,33,Moderate,Bengal
+11-08-2024,Cooch Behar,1681,344,60,Low,Bengal
+11-08-2024,Alipurduar,672,186,20,Moderate,Bengal
+11-08-2024,Jalpaiguri,1771,219,7,Low,Bengal
+11-08-2024,Darjeeling,1047,321,33,Low,Bengal
+11-08-2024,Kalimpong,263,274,18,Low,Bengal
+11-08-2024,Malda,1639,364,34,Low,Bengal
+11-08-2024,Uttar Dinajpur,571,63,45,High,Bengal
+11-08-2024,Dakshin Dinajpur,264,298,69,Low,Bengal
+11-08-2024,Jhargram,1335,86,20,Moderate,Bengal
+11-08-2024,Paschim Medinipur,545,32,60,High,Bengal
+11-08-2024,Purba Medinipur,383,114,53,Moderate,Bengal
+18-08-2024,Kolkata,1220,304,32,Low,Bengal
+18-08-2024,Howrah,1007,102,15,Moderate,Bengal
+18-08-2024,Hooghly,859,92,82,Moderate,Bengal
+18-08-2024,North 24 Parganas,378,258,34,Low,Bengal
+18-08-2024,South 24 Parganas,832,146,65,Moderate,Bengal
+18-08-2024,Nadia,454,371,24,Low,Bengal
+18-08-2024,Murshidabad,1914,99,72,Moderate,Bengal
+18-08-2024,Birbhum,1862,352,89,Low,Bengal
+18-08-2024,Burdwan East,1149,16,42,High,Bengal
+18-08-2024,Burdwan West,1745,278,34,Low,Bengal
+18-08-2024,Bankura,1278,347,70,Low,Bengal
+18-08-2024,Purulia,1302,371,11,Low,Bengal
+18-08-2024,Cooch Behar,1874,35,32,High,Bengal
+18-08-2024,Alipurduar,587,23,35,High,Bengal
+18-08-2024,Jalpaiguri,1227,364,63,Low,Bengal
+18-08-2024,Darjeeling,320,156,28,Moderate,Bengal
+18-08-2024,Kalimpong,811,95,49,Moderate,Bengal
+18-08-2024,Malda,1787,163,81,Moderate,Bengal
+18-08-2024,Uttar Dinajpur,577,237,93,Low,Bengal
+18-08-2024,Dakshin Dinajpur,539,304,39,Low,Bengal
+18-08-2024,Jhargram,1594,26,91,High,Bengal
+18-08-2024,Paschim Medinipur,1886,305,58,Low,Bengal
+18-08-2024,Purba Medinipur,1319,192,36,Low,Bengal
+25-08-2024,Kolkata,1639,35,33,High,Bengal
+25-08-2024,Howrah,1687,210,72,Low,Bengal
+25-08-2024,Hooghly,798,353,8,Low,Bengal
+25-08-2024,North 24 Parganas,1101,251,32,Low,Bengal
+25-08-2024,South 24 Parganas,448,201,49,Low,Bengal
+25-08-2024,Nadia,1878,41,16,High,Bengal
+25-08-2024,Murshidabad,717,29,81,High,Bengal
+25-08-2024,Birbhum,630,222,78,Low,Bengal
+25-08-2024,Burdwan East,1081,168,1,Moderate,Bengal
+25-08-2024,Burdwan West,1534,70,69,High,Bengal
+25-08-2024,Bankura,879,28,24,High,Bengal
+25-08-2024,Purulia,569,13,26,High,Bengal
+25-08-2024,Cooch Behar,244,317,88,Low,Bengal
+25-08-2024,Alipurduar,842,62,86,High,Bengal
+25-08-2024,Jalpaiguri,1608,369,81,Low,Bengal
+25-08-2024,Darjeeling,1572,23,76,High,Bengal
+25-08-2024,Kalimpong,1562,190,97,Moderate,Bengal
+25-08-2024,Malda,1250,286,0,Low,Bengal
+25-08-2024,Uttar Dinajpur,1058,85,71,High,Bengal
+25-08-2024,Dakshin Dinajpur,1756,23,87,High,Bengal
+25-08-2024,Jhargram,349,279,77,Low,Bengal
+25-08-2024,Paschim Medinipur,716,2,33,High,Bengal
+25-08-2024,Purba Medinipur,1785,321,83,Low,Bengal
+01-09-2024,Kolkata,1732,281,10,Low,Bengal
+01-09-2024,Howrah,891,120,5,Moderate,Bengal
+01-09-2024,Hooghly,1493,356,24,Low,Bengal
+01-09-2024,North 24 Parganas,553,11,83,High,Bengal
+01-09-2024,South 24 Parganas,667,25,62,High,Bengal
+01-09-2024,Nadia,968,308,91,Low,Bengal
+01-09-2024,Murshidabad,1662,323,61,Low,Bengal
+01-09-2024,Birbhum,551,269,13,Low,Bengal
+01-09-2024,Burdwan East,1041,126,56,Moderate,Bengal
+01-09-2024,Burdwan West,960,88,15,Moderate,Bengal
+01-09-2024,Bankura,361,190,2,Moderate,Bengal
+01-09-2024,Purulia,692,163,97,Moderate,Bengal
+01-09-2024,Cooch Behar,600,147,86,Moderate,Bengal
+01-09-2024,Alipurduar,439,358,61,Low,Bengal
+01-09-2024,Jalpaiguri,1684,182,35,Moderate,Bengal
+01-09-2024,Darjeeling,1529,142,92,Moderate,Bengal
+01-09-2024,Kalimpong,1824,60,38,High,Bengal
+01-09-2024,Malda,1843,254,65,Low,Bengal
+01-09-2024,Uttar Dinajpur,704,97,41,Moderate,Bengal
+01-09-2024,Dakshin Dinajpur,463,305,88,Low,Bengal
+01-09-2024,Jhargram,1572,49,56,High,Bengal
+01-09-2024,Paschim Medinipur,290,53,83,High,Bengal
+01-09-2024,Purba Medinipur,1869,137,85,Moderate,Bengal
+08-09-2024,Kolkata,1011,231,97,Low,Bengal
+08-09-2024,Howrah,1476,228,13,Low,Bengal
+08-09-2024,Hooghly,636,275,3,Low,Bengal
+08-09-2024,North 24 Parganas,1594,266,63,Low,Bengal
+08-09-2024,South 24 Parganas,1464,59,35,High,Bengal
+08-09-2024,Nadia,1681,298,70,Low,Bengal
+08-09-2024,Murshidabad,331,121,65,Moderate,Bengal
+08-09-2024,Birbhum,1804,97,12,Moderate,Bengal
+08-09-2024,Burdwan East,1223,84,37,High,Bengal
+08-09-2024,Burdwan West,1611,182,99,Moderate,Bengal
+08-09-2024,Bankura,1803,202,12,Low,Bengal
+08-09-2024,Purulia,1497,113,36,Moderate,Bengal
+08-09-2024,Cooch Behar,1112,292,83,Low,Bengal
+08-09-2024,Alipurduar,1426,323,97,Low,Bengal
+08-09-2024,Jalpaiguri,1017,15,65,High,Bengal
+08-09-2024,Darjeeling,613,17,5,High,Bengal
+08-09-2024,Kalimpong,1341,216,87,Low,Bengal
+08-09-2024,Malda,1706,60,18,High,Bengal
+08-09-2024,Uttar Dinajpur,376,224,59,Low,Bengal
+08-09-2024,Dakshin Dinajpur,1120,214,69,Low,Bengal
+08-09-2024,Jhargram,558,98,43,Moderate,Bengal
+08-09-2024,Paschim Medinipur,408,244,55,Low,Bengal
+08-09-2024,Purba Medinipur,1400,210,80,Low,Bengal
+15-09-2024,Kolkata,1677,100,26,Moderate,Bengal
+15-09-2024,Howrah,1255,324,37,Low,Bengal
+15-09-2024,Hooghly,1850,248,80,Low,Bengal
+15-09-2024,North 24 Parganas,1794,364,50,Low,Bengal
+15-09-2024,South 24 Parganas,461,305,3,Low,Bengal
+15-09-2024,Nadia,647,62,73,High,Bengal
+15-09-2024,Murshidabad,1913,58,54,High,Bengal
+15-09-2024,Birbhum,890,201,63,Low,Bengal
+15-09-2024,Burdwan East,1138,97,75,Moderate,Bengal
+15-09-2024,Burdwan West,675,313,14,Low,Bengal
+15-09-2024,Bankura,1726,328,61,Low,Bengal
+15-09-2024,Purulia,613,311,25,Low,Bengal
+15-09-2024,Cooch Behar,1017,78,38,High,Bengal
+15-09-2024,Alipurduar,968,113,81,Moderate,Bengal
+15-09-2024,Jalpaiguri,699,171,52,Moderate,Bengal
+15-09-2024,Darjeeling,1006,354,72,Low,Bengal
+15-09-2024,Kalimpong,1528,255,97,Low,Bengal
+15-09-2024,Malda,244,184,3,Moderate,Bengal
+15-09-2024,Uttar Dinajpur,1453,108,51,Moderate,Bengal
+15-09-2024,Dakshin Dinajpur,1820,92,96,Moderate,Bengal
+15-09-2024,Jhargram,815,267,81,Low,Bengal
+15-09-2024,Paschim Medinipur,1803,109,83,Moderate,Bengal
+15-09-2024,Purba Medinipur,1612,114,47,Moderate,Bengal
+22-09-2024,Kolkata,761,199,38,Low,Bengal
+22-09-2024,Howrah,1905,237,0,Low,Bengal
+22-09-2024,Hooghly,1039,79,69,High,Bengal
+22-09-2024,North 24 Parganas,1288,175,68,Moderate,Bengal
+22-09-2024,South 24 Parganas,1854,104,66,Moderate,Bengal
+22-09-2024,Nadia,560,262,25,Low,Bengal
+22-09-2024,Murshidabad,543,29,83,High,Bengal
+22-09-2024,Birbhum,1426,320,75,Low,Bengal
+22-09-2024,Burdwan East,1891,248,31,Low,Bengal
+22-09-2024,Burdwan West,793,202,28,Low,Bengal
+22-09-2024,Bankura,1355,30,51,High,Bengal
+22-09-2024,Purulia,890,366,96,Low,Bengal
+22-09-2024,Cooch Behar,420,165,62,Moderate,Bengal
+22-09-2024,Alipurduar,872,144,81,Moderate,Bengal
+22-09-2024,Jalpaiguri,1246,336,99,Low,Bengal
+22-09-2024,Darjeeling,1788,353,15,Low,Bengal
+22-09-2024,Kalimpong,1790,101,48,Moderate,Bengal
+22-09-2024,Malda,913,189,82,Moderate,Bengal
+22-09-2024,Uttar Dinajpur,444,269,1,Low,Bengal
+22-09-2024,Dakshin Dinajpur,1560,184,99,Moderate,Bengal
+22-09-2024,Jhargram,669,117,67,Moderate,Bengal
+22-09-2024,Paschim Medinipur,905,65,87,High,Bengal
+22-09-2024,Purba Medinipur,687,20,94,High,Bengal
+29-09-2024,Kolkata,451,224,11,Low,Bengal
+29-09-2024,Howrah,1802,329,51,Low,Bengal
+29-09-2024,Hooghly,412,284,29,Low,Bengal
+29-09-2024,North 24 Parganas,1210,48,9,High,Bengal
+29-09-2024,South 24 Parganas,848,307,0,Low,Bengal
+29-09-2024,Nadia,916,169,92,Moderate,Bengal
+29-09-2024,Murshidabad,1672,29,65,High,Bengal
+29-09-2024,Birbhum,1030,151,85,Moderate,Bengal
+29-09-2024,Burdwan East,1640,309,77,Low,Bengal
+29-09-2024,Burdwan West,559,71,16,High,Bengal
+29-09-2024,Bankura,1279,232,26,Low,Bengal
+29-09-2024,Purulia,1919,184,33,Moderate,Bengal
+29-09-2024,Cooch Behar,1713,234,72,Low,Bengal
+29-09-2024,Alipurduar,601,378,50,Low,Bengal
+29-09-2024,Jalpaiguri,342,222,89,Low,Bengal
+29-09-2024,Darjeeling,230,57,21,High,Bengal
+29-09-2024,Kalimpong,1824,74,99,High,Bengal
+29-09-2024,Malda,445,210,32,Low,Bengal
+29-09-2024,Uttar Dinajpur,280,189,23,Moderate,Bengal
+29-09-2024,Dakshin Dinajpur,1102,6,5,High,Bengal
+29-09-2024,Jhargram,1556,108,29,Moderate,Bengal
+29-09-2024,Paschim Medinipur,334,10,42,High,Bengal
+29-09-2024,Purba Medinipur,537,169,68,Moderate,Bengal
+06-10-2024,Kolkata,1162,205,63,Low,Bengal
+06-10-2024,Howrah,1110,78,55,High,Bengal
+06-10-2024,Hooghly,692,262,77,Low,Bengal
+06-10-2024,North 24 Parganas,681,277,7,Low,Bengal
+06-10-2024,South 24 Parganas,1051,187,90,Moderate,Bengal
+06-10-2024,Nadia,455,193,74,Low,Bengal
+06-10-2024,Murshidabad,938,271,60,Low,Bengal
+06-10-2024,Birbhum,1650,200,48,Low,Bengal
+06-10-2024,Burdwan East,1342,199,35,Low,Bengal
+06-10-2024,Burdwan West,410,168,51,Moderate,Bengal
+06-10-2024,Bankura,1498,368,88,Low,Bengal
+06-10-2024,Purulia,1582,138,43,Moderate,Bengal
+06-10-2024,Cooch Behar,1720,294,14,Low,Bengal
+06-10-2024,Alipurduar,1810,167,95,Moderate,Bengal
+06-10-2024,Jalpaiguri,861,219,76,Low,Bengal
+06-10-2024,Darjeeling,1711,178,55,Moderate,Bengal
+06-10-2024,Kalimpong,1084,359,36,Low,Bengal
+06-10-2024,Malda,1632,35,58,High,Bengal
+06-10-2024,Uttar Dinajpur,865,183,20,Moderate,Bengal
+06-10-2024,Dakshin Dinajpur,1012,1,60,High,Bengal
+06-10-2024,Jhargram,653,285,80,Low,Bengal
+06-10-2024,Paschim Medinipur,547,95,94,Moderate,Bengal
+06-10-2024,Purba Medinipur,820,158,45,Moderate,Bengal
+13-10-2024,Kolkata,902,99,81,Moderate,Bengal
+13-10-2024,Howrah,535,124,6,Moderate,Bengal
+13-10-2024,Hooghly,1435,98,55,Moderate,Bengal
+13-10-2024,North 24 Parganas,1205,30,4,High,Bengal
+13-10-2024,South 24 Parganas,242,224,68,Low,Bengal
+13-10-2024,Nadia,640,90,26,Moderate,Bengal
+13-10-2024,Murshidabad,1581,44,7,High,Bengal
+13-10-2024,Birbhum,1156,176,19,Moderate,Bengal
+13-10-2024,Burdwan East,1249,313,87,Low,Bengal
+13-10-2024,Burdwan West,1375,340,27,Low,Bengal
+13-10-2024,Bankura,985,149,6,Moderate,Bengal
+13-10-2024,Purulia,246,328,37,Low,Bengal
+13-10-2024,Cooch Behar,921,108,13,Moderate,Bengal
+13-10-2024,Alipurduar,937,20,5,High,Bengal
+13-10-2024,Jalpaiguri,382,258,62,Low,Bengal
+13-10-2024,Darjeeling,1061,175,20,Moderate,Bengal
+13-10-2024,Kalimpong,1337,115,56,Moderate,Bengal
+13-10-2024,Malda,1248,258,84,Low,Bengal
+13-10-2024,Uttar Dinajpur,1848,19,9,High,Bengal
+13-10-2024,Dakshin Dinajpur,1358,168,7,Moderate,Bengal
+13-10-2024,Jhargram,384,44,92,High,Bengal
+13-10-2024,Paschim Medinipur,573,229,90,Low,Bengal
+13-10-2024,Purba Medinipur,639,57,13,High,Bengal
+20-10-2024,Kolkata,239,169,70,Moderate,Bengal
+20-10-2024,Howrah,229,377,79,Low,Bengal
+20-10-2024,Hooghly,1861,186,94,Moderate,Bengal
+20-10-2024,North 24 Parganas,1809,354,1,Low,Bengal
+20-10-2024,South 24 Parganas,883,203,62,Low,Bengal
+20-10-2024,Nadia,754,332,52,Low,Bengal
+20-10-2024,Murshidabad,1624,375,73,Low,Bengal
+20-10-2024,Birbhum,1055,371,46,Low,Bengal
+20-10-2024,Burdwan East,318,193,19,Low,Bengal
+20-10-2024,Burdwan West,345,110,61,Moderate,Bengal
+20-10-2024,Bankura,841,145,2,Moderate,Bengal
+20-10-2024,Purulia,446,214,50,Low,Bengal
+20-10-2024,Cooch Behar,1231,186,82,Moderate,Bengal
+20-10-2024,Alipurduar,924,84,70,High,Bengal
+20-10-2024,Jalpaiguri,1180,332,18,Low,Bengal
+20-10-2024,Darjeeling,775,261,84,Low,Bengal
+20-10-2024,Kalimpong,1221,240,73,Low,Bengal
+20-10-2024,Malda,511,194,23,Low,Bengal
+20-10-2024,Uttar Dinajpur,1440,136,79,Moderate,Bengal
+20-10-2024,Dakshin Dinajpur,459,104,92,Moderate,Bengal
+20-10-2024,Jhargram,1312,144,89,Moderate,Bengal
+20-10-2024,Paschim Medinipur,1493,263,24,Low,Bengal
+20-10-2024,Purba Medinipur,977,61,26,High,Bengal
+27-10-2024,Kolkata,1360,237,51,Low,Bengal
+27-10-2024,Howrah,294,30,23,High,Bengal
+27-10-2024,Hooghly,389,316,57,Low,Bengal
+27-10-2024,North 24 Parganas,1456,56,14,High,Bengal
+27-10-2024,South 24 Parganas,1154,349,94,Low,Bengal
+27-10-2024,Nadia,1335,159,2,Moderate,Bengal
+27-10-2024,Murshidabad,258,14,97,High,Bengal
+27-10-2024,Birbhum,730,329,93,Low,Bengal
+27-10-2024,Burdwan East,989,85,36,High,Bengal
+27-10-2024,Burdwan West,1751,266,58,Low,Bengal
+27-10-2024,Bankura,558,49,84,High,Bengal
+27-10-2024,Purulia,223,194,8,Low,Bengal
+27-10-2024,Cooch Behar,451,133,40,Moderate,Bengal
+27-10-2024,Alipurduar,909,146,50,Moderate,Bengal
+27-10-2024,Jalpaiguri,1842,181,96,Moderate,Bengal
+27-10-2024,Darjeeling,955,145,54,Moderate,Bengal
+27-10-2024,Kalimpong,1393,320,5,Low,Bengal
+27-10-2024,Malda,995,223,94,Low,Bengal
+27-10-2024,Uttar Dinajpur,1425,171,42,Moderate,Bengal
+27-10-2024,Dakshin Dinajpur,1674,369,62,Low,Bengal
+27-10-2024,Jhargram,891,91,20,Moderate,Bengal
+27-10-2024,Paschim Medinipur,1551,228,97,Low,Bengal
+27-10-2024,Purba Medinipur,912,359,98,Low,Bengal
+03-11-2024,Kolkata,1022,338,56,Low,Bengal
+03-11-2024,Howrah,1802,99,28,Moderate,Bengal
+03-11-2024,Hooghly,1646,73,50,High,Bengal
+03-11-2024,North 24 Parganas,510,244,71,Low,Bengal
+03-11-2024,South 24 Parganas,1325,326,21,Low,Bengal
+03-11-2024,Nadia,1536,40,84,High,Bengal
+03-11-2024,Murshidabad,509,78,62,High,Bengal
+03-11-2024,Birbhum,1609,49,5,High,Bengal
+03-11-2024,Burdwan East,689,281,51,Low,Bengal
+03-11-2024,Burdwan West,1058,286,31,Low,Bengal
+03-11-2024,Bankura,1237,363,5,Low,Bengal
+03-11-2024,Purulia,1098,314,93,Low,Bengal
+03-11-2024,Cooch Behar,1911,104,29,Moderate,Bengal
+03-11-2024,Alipurduar,1518,225,11,Low,Bengal
+03-11-2024,Jalpaiguri,1043,330,95,Low,Bengal
+03-11-2024,Darjeeling,624,287,7,Low,Bengal
+03-11-2024,Kalimpong,1679,305,89,Low,Bengal
+03-11-2024,Malda,1702,261,73,Low,Bengal
+03-11-2024,Uttar Dinajpur,1272,184,87,Moderate,Bengal
+03-11-2024,Dakshin Dinajpur,1639,206,8,Low,Bengal
+03-11-2024,Jhargram,1773,3,95,High,Bengal
+03-11-2024,Paschim Medinipur,1469,157,81,Moderate,Bengal
+03-11-2024,Purba Medinipur,569,214,20,Low,Bengal
+10-11-2024,Kolkata,1288,282,71,Low,Bengal
+10-11-2024,Howrah,955,133,84,Moderate,Bengal
+10-11-2024,Hooghly,226,127,52,Moderate,Bengal
+10-11-2024,North 24 Parganas,1126,254,9,Low,Bengal
+10-11-2024,South 24 Parganas,1616,168,60,Moderate,Bengal
+10-11-2024,Nadia,1423,39,37,High,Bengal
+10-11-2024,Murshidabad,817,317,74,Low,Bengal
+10-11-2024,Birbhum,1356,311,86,Low,Bengal
+10-11-2024,Burdwan East,1029,277,84,Low,Bengal
+10-11-2024,Burdwan West,1740,286,86,Low,Bengal
+10-11-2024,Bankura,223,334,42,Low,Bengal
+10-11-2024,Purulia,757,349,17,Low,Bengal
+10-11-2024,Cooch Behar,707,39,26,High,Bengal
+10-11-2024,Alipurduar,1087,333,37,Low,Bengal
+10-11-2024,Jalpaiguri,1466,47,39,High,Bengal
+10-11-2024,Darjeeling,1604,30,41,High,Bengal
+10-11-2024,Kalimpong,1048,186,29,Moderate,Bengal
+10-11-2024,Malda,312,275,87,Low,Bengal
+10-11-2024,Uttar Dinajpur,268,53,84,High,Bengal
+10-11-2024,Dakshin Dinajpur,762,276,44,Low,Bengal
+10-11-2024,Jhargram,1053,29,65,High,Bengal
+10-11-2024,Paschim Medinipur,1267,39,45,High,Bengal
+10-11-2024,Purba Medinipur,1245,289,38,Low,Bengal
+17-11-2024,Kolkata,1044,288,88,Low,Bengal
+17-11-2024,Howrah,473,226,51,Low,Bengal
+17-11-2024,Hooghly,1365,218,88,Low,Bengal
+17-11-2024,North 24 Parganas,964,23,41,High,Bengal
+17-11-2024,South 24 Parganas,1564,264,80,Low,Bengal
+17-11-2024,Nadia,1791,138,83,Moderate,Bengal
+17-11-2024,Murshidabad,1400,34,47,High,Bengal
+17-11-2024,Birbhum,289,43,48,High,Bengal
+17-11-2024,Burdwan East,1771,329,40,Low,Bengal
+17-11-2024,Burdwan West,1015,374,63,Low,Bengal
+17-11-2024,Bankura,327,268,11,Low,Bengal
+17-11-2024,Purulia,1854,265,23,Low,Bengal
+17-11-2024,Cooch Behar,1849,64,23,High,Bengal
+17-11-2024,Alipurduar,890,228,21,Low,Bengal
+17-11-2024,Jalpaiguri,887,126,26,Moderate,Bengal
+17-11-2024,Darjeeling,736,68,46,High,Bengal
+17-11-2024,Kalimpong,1632,148,12,Moderate,Bengal
+17-11-2024,Malda,1285,54,73,High,Bengal
+17-11-2024,Uttar Dinajpur,1694,275,69,Low,Bengal
+17-11-2024,Dakshin Dinajpur,1037,311,5,Low,Bengal
+17-11-2024,Jhargram,850,172,65,Moderate,Bengal
+17-11-2024,Paschim Medinipur,461,135,25,Moderate,Bengal
+17-11-2024,Purba Medinipur,1235,21,87,High,Bengal
+24-11-2024,Kolkata,1652,378,73,Low,Bengal
+24-11-2024,Howrah,1337,26,76,High,Bengal
+24-11-2024,Hooghly,1474,208,25,Low,Bengal
+24-11-2024,North 24 Parganas,377,68,5,High,Bengal
+24-11-2024,South 24 Parganas,841,5,4,High,Bengal
+24-11-2024,Nadia,802,126,97,Moderate,Bengal
+24-11-2024,Murshidabad,1919,68,98,High,Bengal
+24-11-2024,Birbhum,1327,227,62,Low,Bengal
+24-11-2024,Burdwan East,712,75,34,High,Bengal
+24-11-2024,Burdwan West,625,371,17,Low,Bengal
+24-11-2024,Bankura,1344,275,9,Low,Bengal
+24-11-2024,Purulia,230,126,27,Moderate,Bengal
+24-11-2024,Cooch Behar,1845,363,24,Low,Bengal
+24-11-2024,Alipurduar,1499,321,69,Low,Bengal
+24-11-2024,Jalpaiguri,1629,115,44,Moderate,Bengal
+24-11-2024,Darjeeling,1161,315,31,Low,Bengal
+24-11-2024,Kalimpong,298,114,19,Moderate,Bengal
+24-11-2024,Malda,994,23,82,High,Bengal
+24-11-2024,Uttar Dinajpur,820,108,85,Moderate,Bengal
+24-11-2024,Dakshin Dinajpur,1355,301,46,Low,Bengal
+24-11-2024,Jhargram,703,190,66,Moderate,Bengal
+24-11-2024,Paschim Medinipur,1601,8,76,High,Bengal
+24-11-2024,Purba Medinipur,990,211,34,Low,Bengal
+01-12-2024,Kolkata,663,372,83,Low,Bengal
+01-12-2024,Howrah,1334,225,63,Low,Bengal
+01-12-2024,Hooghly,1872,189,73,Moderate,Bengal
+01-12-2024,North 24 Parganas,1252,153,91,Moderate,Bengal
+01-12-2024,South 24 Parganas,1658,190,78,Moderate,Bengal
+01-12-2024,Nadia,1168,262,67,Low,Bengal
+01-12-2024,Murshidabad,772,312,55,Low,Bengal
+01-12-2024,Birbhum,1898,106,27,Moderate,Bengal
+01-12-2024,Burdwan East,1441,101,88,Moderate,Bengal
+01-12-2024,Burdwan West,1393,63,92,High,Bengal
+01-12-2024,Bankura,1676,101,12,Moderate,Bengal
+01-12-2024,Purulia,782,310,61,Low,Bengal
+01-12-2024,Cooch Behar,1487,41,61,High,Bengal
+01-12-2024,Alipurduar,1356,182,6,Moderate,Bengal
+01-12-2024,Jalpaiguri,424,77,45,High,Bengal
+01-12-2024,Darjeeling,1229,147,70,Moderate,Bengal
+01-12-2024,Kalimpong,682,354,14,Low,Bengal
+01-12-2024,Malda,1355,67,77,High,Bengal
+01-12-2024,Uttar Dinajpur,1675,270,51,Low,Bengal
+01-12-2024,Dakshin Dinajpur,1624,56,34,High,Bengal
+01-12-2024,Jhargram,1280,246,68,Low,Bengal
+01-12-2024,Paschim Medinipur,808,258,90,Low,Bengal
+01-12-2024,Purba Medinipur,1896,77,44,High,Bengal
+08-12-2024,Kolkata,1576,63,81,High,Bengal
+08-12-2024,Howrah,1850,326,29,Low,Bengal
+08-12-2024,Hooghly,512,116,76,Moderate,Bengal
+08-12-2024,North 24 Parganas,1386,300,26,Low,Bengal
+08-12-2024,South 24 Parganas,670,11,69,High,Bengal
+08-12-2024,Nadia,765,299,21,Low,Bengal
+08-12-2024,Murshidabad,1647,321,56,Low,Bengal
+08-12-2024,Birbhum,1459,279,24,Low,Bengal
+08-12-2024,Burdwan East,789,289,28,Low,Bengal
+08-12-2024,Burdwan West,1050,181,38,Moderate,Bengal
+08-12-2024,Bankura,1765,44,7,High,Bengal
+08-12-2024,Purulia,1565,132,17,Moderate,Bengal
+08-12-2024,Cooch Behar,665,292,35,Low,Bengal
+08-12-2024,Alipurduar,607,300,76,Low,Bengal
+08-12-2024,Jalpaiguri,255,212,52,Low,Bengal
+08-12-2024,Darjeeling,1369,269,53,Low,Bengal
+08-12-2024,Kalimpong,1153,223,26,Low,Bengal
+08-12-2024,Malda,1233,173,54,Moderate,Bengal
+08-12-2024,Uttar Dinajpur,319,23,1,High,Bengal
+08-12-2024,Dakshin Dinajpur,734,21,63,High,Bengal
+08-12-2024,Jhargram,1053,32,9,High,Bengal
+08-12-2024,Paschim Medinipur,458,172,86,Moderate,Bengal
+08-12-2024,Purba Medinipur,1759,232,13,Low,Bengal
+15-12-2024,Kolkata,930,57,0,High,Bengal
+15-12-2024,Howrah,754,145,80,Moderate,Bengal
+15-12-2024,Hooghly,1193,367,31,Low,Bengal
+15-12-2024,North 24 Parganas,1051,58,24,High,Bengal
+15-12-2024,South 24 Parganas,552,308,48,Low,Bengal
+15-12-2024,Nadia,1034,223,53,Low,Bengal
+15-12-2024,Murshidabad,1287,196,2,Low,Bengal
+15-12-2024,Birbhum,386,370,79,Low,Bengal
+15-12-2024,Burdwan East,1711,177,68,Moderate,Bengal
+15-12-2024,Burdwan West,1109,212,39,Low,Bengal
+15-12-2024,Bankura,1884,97,9,Moderate,Bengal
+15-12-2024,Purulia,472,99,85,Moderate,Bengal
+15-12-2024,Cooch Behar,767,259,91,Low,Bengal
+15-12-2024,Alipurduar,1908,3,1,High,Bengal
+15-12-2024,Jalpaiguri,625,244,20,Low,Bengal
+15-12-2024,Darjeeling,1184,162,61,Moderate,Bengal
+15-12-2024,Kalimpong,456,120,48,Moderate,Bengal
+15-12-2024,Malda,747,46,63,High,Bengal
+15-12-2024,Uttar Dinajpur,1031,149,70,Moderate,Bengal
+15-12-2024,Dakshin Dinajpur,1186,62,41,High,Bengal
+15-12-2024,Jhargram,622,194,89,Low,Bengal
+15-12-2024,Paschim Medinipur,722,268,11,Low,Bengal
+15-12-2024,Purba Medinipur,1889,123,88,Moderate,Bengal
+22-12-2024,Kolkata,433,54,89,High,Bengal
+22-12-2024,Howrah,1520,169,98,Moderate,Bengal
+22-12-2024,Hooghly,932,237,42,Low,Bengal
+22-12-2024,North 24 Parganas,1431,197,8,Low,Bengal
+22-12-2024,South 24 Parganas,1022,202,81,Low,Bengal
+22-12-2024,Nadia,537,234,84,Low,Bengal
+22-12-2024,Murshidabad,866,6,25,High,Bengal
+22-12-2024,Birbhum,1279,150,3,Moderate,Bengal
+22-12-2024,Burdwan East,397,257,35,Low,Bengal
+22-12-2024,Burdwan West,1430,187,6,Moderate,Bengal
+22-12-2024,Bankura,608,57,28,High,Bengal
+22-12-2024,Purulia,1399,213,84,Low,Bengal
+22-12-2024,Cooch Behar,301,216,72,Low,Bengal
+22-12-2024,Alipurduar,1478,320,42,Low,Bengal
+22-12-2024,Jalpaiguri,1174,21,88,High,Bengal
+22-12-2024,Darjeeling,253,172,6,Moderate,Bengal
+22-12-2024,Kalimpong,1292,278,90,Low,Bengal
+22-12-2024,Malda,386,219,19,Low,Bengal
+22-12-2024,Uttar Dinajpur,1139,307,7,Low,Bengal
+22-12-2024,Dakshin Dinajpur,1858,289,35,Low,Bengal
+22-12-2024,Jhargram,468,277,45,Low,Bengal
+22-12-2024,Paschim Medinipur,596,134,21,Moderate,Bengal
+22-12-2024,Purba Medinipur,1210,248,36,Low,Bengal
+29-12-2024,Kolkata,1850,182,30,Moderate,Bengal
+29-12-2024,Howrah,1608,93,67,Moderate,Bengal
+29-12-2024,Hooghly,599,22,90,High,Bengal
+29-12-2024,North 24 Parganas,274,306,7,Low,Bengal
+29-12-2024,South 24 Parganas,1063,344,15,Low,Bengal
+29-12-2024,Nadia,1762,40,36,High,Bengal
+29-12-2024,Murshidabad,391,289,84,Low,Bengal
+29-12-2024,Birbhum,570,305,14,Low,Bengal
+29-12-2024,Burdwan East,780,270,46,Low,Bengal
+29-12-2024,Burdwan West,516,15,59,High,Bengal
+29-12-2024,Bankura,343,119,1,Moderate,Bengal
+29-12-2024,Purulia,1168,320,53,Low,Bengal
+29-12-2024,Cooch Behar,1761,179,61,Moderate,Bengal
+29-12-2024,Alipurduar,705,377,26,Low,Bengal
+29-12-2024,Jalpaiguri,443,240,58,Low,Bengal
+29-12-2024,Darjeeling,823,95,17,Moderate,Bengal
+29-12-2024,Kalimpong,735,211,34,Low,Bengal
+29-12-2024,Malda,278,6,23,High,Bengal
+29-12-2024,Uttar Dinajpur,1585,160,97,Moderate,Bengal
+29-12-2024,Dakshin Dinajpur,577,44,47,High,Bengal
+29-12-2024,Jhargram,1089,113,27,Moderate,Bengal
+29-12-2024,Paschim Medinipur,1531,355,67,Low,Bengal
+29-12-2024,Purba Medinipur,552,199,83,Low,Bengal

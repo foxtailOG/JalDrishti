@@ -19,7 +19,7 @@ export function DemandTrendCard({ area, timeRange }: DemandTrendCardProps) {
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Water Demand Trend</CardTitle>
+        <CardTitle>Water Demand Trend - {area} ({timeRange})</CardTitle>
       </CardHeader>
       <CardContent>
         <ResponsiveContainer width="100%" height={300}>

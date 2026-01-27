@@ -9,6 +9,8 @@ import { WaterDemandPage } from "../app/pages/WaterDemandPage";
 import { ForecastingPage } from "../app/pages/ForecastingPage";
 
 import { AdvancedAnalyticsPage } from "../app/pages/AdvancedAnalyticsPage";
+import { AlertsPage } from "../app/pages/AlertsPage";
+
 
 import { useState } from "react";
 
@@ -105,6 +107,8 @@ export default function App() {
                 <RainfallChart timeRange={timeRange} area={area} />
               </>
             )}
+            {activeView === "alerts" && <AlertsPage />}
+
 
             {/* WATER DEMAND ANALYSIS */}
             {activeView === "demand" && (
@@ -128,7 +132,7 @@ export default function App() {
             )}
 
             {/* PLACEHOLDER FOR REMAINING VIEWS */}
-            {!["dashboard", "demand", "analytics", "forecasts"].includes(activeView) && (
+            {!["dashboard", "demand", "analytics", "forecasts","alerts"].includes(activeView) && (
   <div className="bg-white rounded-lg shadow-md p-12 text-center">
     <p className="text-gray-500 text-lg">
       {activeView.charAt(0).toUpperCase() + activeView.slice(1)} view content will be displayed here

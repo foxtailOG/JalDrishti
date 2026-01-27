@@ -1,0 +1,1353 @@
+Week,District,Weekly_Water_Consumption_MLD,Weekly_Rainfall_mm,Reservoir_Level_Percentage,Drought_Risk,State
+07-01-2024,Visakhapatnam,1162,199,53,Low,Andra Pradesh
+07-01-2024,Vizianagaram,1552,310,10,Low,Andra Pradesh
+07-01-2024,Srikakulam,779,216,75,Low,Andra Pradesh
+07-01-2024,East Godavari,681,274,96,Low,Andra Pradesh
+07-01-2024,West Godavari,1507,167,49,Low,Andra Pradesh
+07-01-2024,Krishna,1799,179,25,Low,Andra Pradesh
+07-01-2024,Guntur,1371,251,44,Low,Andra Pradesh
+07-01-2024,Bapatla,2026,23,37,High,Andra Pradesh
+07-01-2024,Palnadu,1222,245,10,Low,Andra Pradesh
+07-01-2024,Prakasam,707,171,35,Low,Andra Pradesh
+07-01-2024,Nellore,1907,76,10,Moderate,Andra Pradesh
+07-01-2024,Tirupati,884,308,97,Low,Andra Pradesh
+07-01-2024,Chittoor,661,69,63,High,Andra Pradesh
+07-01-2024,Annamayya,721,277,30,Low,Andra Pradesh
+07-01-2024,Kadapa,1867,145,40,Moderate,Andra Pradesh
+07-01-2024,Anantapur,267,191,61,Low,Andra Pradesh
+07-01-2024,Sri Sathya Sai,1343,122,0,Moderate,Andra Pradesh
+07-01-2024,Kurnool,2022,31,30,High,Andra Pradesh
+07-01-2024,Nandyal,1301,8,63,High,Andra Pradesh
+07-01-2024,Alluri Sitharama Raju,1549,236,50,Low,Andra Pradesh
+07-01-2024,Anakapalli,1963,122,62,Moderate,Andra Pradesh
+07-01-2024,Konaseema,1881,48,67,High,Andra Pradesh
+07-01-2024,Eluru,2078,159,23,Moderate,Andra Pradesh
+07-01-2024,Parvathipuram Manyam,1353,68,60,High,Andra Pradesh
+07-01-2024,Kakinada,1808,0,2,High,Andra Pradesh
+07-01-2024,Machilipatnam,1354,10,65,High,Andra Pradesh
+14-01-2024,Visakhapatnam,2070,166,30,Low,Andra Pradesh
+14-01-2024,Vizianagaram,753,196,71,Low,Andra Pradesh
+14-01-2024,Srikakulam,1432,251,88,Low,Andra Pradesh
+14-01-2024,East Godavari,381,144,92,Moderate,Andra Pradesh
+14-01-2024,West Godavari,368,48,51,High,Andra Pradesh
+14-01-2024,Krishna,1930,194,30,Low,Andra Pradesh
+14-01-2024,Guntur,1448,214,56,Low,Andra Pradesh
+14-01-2024,Bapatla,903,261,71,Low,Andra Pradesh
+14-01-2024,Palnadu,1670,93,16,Moderate,Andra Pradesh
+14-01-2024,Prakasam,1442,204,54,Low,Andra Pradesh
+14-01-2024,Nellore,680,26,28,High,Andra Pradesh
+14-01-2024,Tirupati,700,296,85,Low,Andra Pradesh
+14-01-2024,Chittoor,1997,32,64,High,Andra Pradesh
+14-01-2024,Annamayya,422,165,84,Low,Andra Pradesh
+14-01-2024,Kadapa,1655,160,68,Moderate,Andra Pradesh
+14-01-2024,Anantapur,1031,173,72,Low,Andra Pradesh
+14-01-2024,Sri Sathya Sai,1790,21,72,High,Andra Pradesh
+14-01-2024,Kurnool,1799,242,48,Low,Andra Pradesh
+14-01-2024,Nandyal,294,53,91,High,Andra Pradesh
+14-01-2024,Alluri Sitharama Raju,877,101,91,Moderate,Andra Pradesh
+14-01-2024,Anakapalli,1433,295,21,Low,Andra Pradesh
+14-01-2024,Konaseema,414,20,25,High,Andra Pradesh
+14-01-2024,Eluru,978,176,95,Low,Andra Pradesh
+14-01-2024,Parvathipuram Manyam,339,231,65,Low,Andra Pradesh
+14-01-2024,Kakinada,1817,202,82,Low,Andra Pradesh
+14-01-2024,Machilipatnam,1059,164,8,Low,Andra Pradesh
+21-01-2024,Visakhapatnam,912,206,39,Low,Andra Pradesh
+21-01-2024,Vizianagaram,1201,26,57,High,Andra Pradesh
+21-01-2024,Srikakulam,1854,78,46,Moderate,Andra Pradesh
+21-01-2024,East Godavari,1086,317,11,Low,Andra Pradesh
+21-01-2024,West Godavari,1365,33,95,High,Andra Pradesh
+21-01-2024,Krishna,1442,228,36,Low,Andra Pradesh
+21-01-2024,Guntur,1870,168,73,Low,Andra Pradesh
+21-01-2024,Bapatla,1292,151,23,Moderate,Andra Pradesh
+21-01-2024,Palnadu,1864,150,95,Moderate,Andra Pradesh
+21-01-2024,Prakasam,607,161,67,Low,Andra Pradesh
+21-01-2024,Nellore,1633,260,33,Low,Andra Pradesh
+21-01-2024,Tirupati,864,254,28,Low,Andra Pradesh
+21-01-2024,Chittoor,460,28,5,High,Andra Pradesh
+21-01-2024,Annamayya,1444,24,10,High,Andra Pradesh
+21-01-2024,Kadapa,1919,233,24,Low,Andra Pradesh
+21-01-2024,Anantapur,1410,118,15,Moderate,Andra Pradesh
+21-01-2024,Sri Sathya Sai,1638,311,8,Low,Andra Pradesh
+21-01-2024,Kurnool,1572,280,33,Low,Andra Pradesh
+21-01-2024,Nandyal,710,84,3,Moderate,Andra Pradesh
+21-01-2024,Alluri Sitharama Raju,1279,268,5,Low,Andra Pradesh
+21-01-2024,Anakapalli,1204,101,31,Moderate,Andra Pradesh
+21-01-2024,Konaseema,550,74,34,High,Andra Pradesh
+21-01-2024,Eluru,634,172,66,Low,Andra Pradesh
+21-01-2024,Parvathipuram Manyam,1733,36,91,High,Andra Pradesh
+21-01-2024,Kakinada,699,152,97,Moderate,Andra Pradesh
+21-01-2024,Machilipatnam,732,243,24,Low,Andra Pradesh
+28-01-2024,Visakhapatnam,655,243,7,Low,Andra Pradesh
+28-01-2024,Vizianagaram,2028,175,72,Low,Andra Pradesh
+28-01-2024,Srikakulam,1598,163,6,Low,Andra Pradesh
+28-01-2024,East Godavari,699,218,70,Low,Andra Pradesh
+28-01-2024,West Godavari,908,152,9,Moderate,Andra Pradesh
+28-01-2024,Krishna,1585,18,87,High,Andra Pradesh
+28-01-2024,Guntur,624,155,14,Moderate,Andra Pradesh
+28-01-2024,Bapatla,1332,98,62,Moderate,Andra Pradesh
+28-01-2024,Palnadu,921,200,1,Low,Andra Pradesh
+28-01-2024,Prakasam,1072,18,80,High,Andra Pradesh
+28-01-2024,Nellore,1236,5,56,High,Andra Pradesh
+28-01-2024,Tirupati,515,101,92,Moderate,Andra Pradesh
+28-01-2024,Chittoor,399,150,73,Moderate,Andra Pradesh
+28-01-2024,Annamayya,1793,139,22,Moderate,Andra Pradesh
+28-01-2024,Kadapa,2083,287,59,Low,Andra Pradesh
+28-01-2024,Anantapur,1294,181,70,Low,Andra Pradesh
+28-01-2024,Sri Sathya Sai,1572,64,26,High,Andra Pradesh
+28-01-2024,Kurnool,765,227,38,Low,Andra Pradesh
+28-01-2024,Nandyal,652,131,33,Moderate,Andra Pradesh
+28-01-2024,Alluri Sitharama Raju,805,163,25,Low,Andra Pradesh
+28-01-2024,Anakapalli,295,311,11,Low,Andra Pradesh
+28-01-2024,Konaseema,1274,267,23,Low,Andra Pradesh
+28-01-2024,Eluru,1742,112,37,Moderate,Andra Pradesh
+28-01-2024,Parvathipuram Manyam,729,180,55,Low,Andra Pradesh
+28-01-2024,Kakinada,974,262,53,Low,Andra Pradesh
+28-01-2024,Machilipatnam,249,87,89,Moderate,Andra Pradesh
+04-02-2024,Visakhapatnam,1148,300,29,Low,Andra Pradesh
+04-02-2024,Vizianagaram,841,99,42,Moderate,Andra Pradesh
+04-02-2024,Srikakulam,532,74,65,High,Andra Pradesh
+04-02-2024,East Godavari,1071,291,3,Low,Andra Pradesh
+04-02-2024,West Godavari,791,36,36,High,Andra Pradesh
+04-02-2024,Krishna,355,308,95,Low,Andra Pradesh
+04-02-2024,Guntur,1829,84,20,Moderate,Andra Pradesh
+04-02-2024,Bapatla,409,110,29,Moderate,Andra Pradesh
+04-02-2024,Palnadu,1419,96,54,Moderate,Andra Pradesh
+04-02-2024,Prakasam,1649,266,31,Low,Andra Pradesh
+04-02-2024,Nellore,1857,222,7,Low,Andra Pradesh
+04-02-2024,Tirupati,1758,93,74,Moderate,Andra Pradesh
+04-02-2024,Chittoor,1826,259,20,Low,Andra Pradesh
+04-02-2024,Annamayya,301,74,61,High,Andra Pradesh
+04-02-2024,Kadapa,644,163,31,Low,Andra Pradesh
+04-02-2024,Anantapur,701,247,92,Low,Andra Pradesh
+04-02-2024,Sri Sathya Sai,2003,87,33,Moderate,Andra Pradesh
+04-02-2024,Kurnool,1157,166,64,Low,Andra Pradesh
+04-02-2024,Nandyal,384,205,2,Low,Andra Pradesh
+04-02-2024,Alluri Sitharama Raju,1883,36,17,High,Andra Pradesh
+04-02-2024,Anakapalli,1078,238,11,Low,Andra Pradesh
+04-02-2024,Konaseema,1011,176,27,Low,Andra Pradesh
+04-02-2024,Eluru,1324,295,6,Low,Andra Pradesh
+04-02-2024,Parvathipuram Manyam,1001,233,45,Low,Andra Pradesh
+04-02-2024,Kakinada,806,59,8,High,Andra Pradesh
+04-02-2024,Machilipatnam,783,227,72,Low,Andra Pradesh
+11-02-2024,Visakhapatnam,1691,249,9,Low,Andra Pradesh
+11-02-2024,Vizianagaram,1807,218,4,Low,Andra Pradesh
+11-02-2024,Srikakulam,740,229,84,Low,Andra Pradesh
+11-02-2024,East Godavari,638,43,17,High,Andra Pradesh
+11-02-2024,West Godavari,588,61,18,High,Andra Pradesh
+11-02-2024,Krishna,1560,125,54,Moderate,Andra Pradesh
+11-02-2024,Guntur,1751,51,24,High,Andra Pradesh
+11-02-2024,Bapatla,1900,229,21,Low,Andra Pradesh
+11-02-2024,Palnadu,561,214,25,Low,Andra Pradesh
+11-02-2024,Prakasam,1660,158,85,Moderate,Andra Pradesh
+11-02-2024,Nellore,554,117,18,Moderate,Andra Pradesh
+11-02-2024,Tirupati,1998,83,91,Moderate,Andra Pradesh
+11-02-2024,Chittoor,399,264,17,Low,Andra Pradesh
+11-02-2024,Annamayya,1328,252,69,Low,Andra Pradesh
+11-02-2024,Kadapa,782,189,1,Low,Andra Pradesh
+11-02-2024,Anantapur,815,48,60,High,Andra Pradesh
+11-02-2024,Sri Sathya Sai,1489,107,5,Moderate,Andra Pradesh
+11-02-2024,Kurnool,1716,79,25,Moderate,Andra Pradesh
+11-02-2024,Nandyal,1975,173,19,Low,Andra Pradesh
+11-02-2024,Alluri Sitharama Raju,1502,191,40,Low,Andra Pradesh
+11-02-2024,Anakapalli,622,277,92,Low,Andra Pradesh
+11-02-2024,Konaseema,958,111,39,Moderate,Andra Pradesh
+11-02-2024,Eluru,1630,295,60,Low,Andra Pradesh
+11-02-2024,Parvathipuram Manyam,2019,87,45,Moderate,Andra Pradesh
+11-02-2024,Kakinada,1860,274,67,Low,Andra Pradesh
+11-02-2024,Machilipatnam,786,55,62,High,Andra Pradesh
+18-02-2024,Visakhapatnam,2041,84,30,Moderate,Andra Pradesh
+18-02-2024,Vizianagaram,483,226,62,Low,Andra Pradesh
+18-02-2024,Srikakulam,1410,240,76,Low,Andra Pradesh
+18-02-2024,East Godavari,1972,61,38,High,Andra Pradesh
+18-02-2024,West Godavari,1971,268,14,Low,Andra Pradesh
+18-02-2024,Krishna,1435,36,87,High,Andra Pradesh
+18-02-2024,Guntur,1092,96,95,Moderate,Andra Pradesh
+18-02-2024,Bapatla,696,306,75,Low,Andra Pradesh
+18-02-2024,Palnadu,505,128,5,Moderate,Andra Pradesh
+18-02-2024,Prakasam,1839,308,12,Low,Andra Pradesh
+18-02-2024,Nellore,1300,112,94,Moderate,Andra Pradesh
+18-02-2024,Tirupati,1260,98,67,Moderate,Andra Pradesh
+18-02-2024,Chittoor,2030,108,64,Moderate,Andra Pradesh
+18-02-2024,Annamayya,1615,297,29,Low,Andra Pradesh
+18-02-2024,Kadapa,1647,277,89,Low,Andra Pradesh
+18-02-2024,Anantapur,338,204,9,Low,Andra Pradesh
+18-02-2024,Sri Sathya Sai,1943,123,82,Moderate,Andra Pradesh
+18-02-2024,Kurnool,2011,92,93,Moderate,Andra Pradesh
+18-02-2024,Nandyal,284,136,81,Moderate,Andra Pradesh
+18-02-2024,Alluri Sitharama Raju,1423,122,6,Moderate,Andra Pradesh
+18-02-2024,Anakapalli,1556,46,84,High,Andra Pradesh
+18-02-2024,Konaseema,856,184,90,Low,Andra Pradesh
+18-02-2024,Eluru,835,153,77,Moderate,Andra Pradesh
+18-02-2024,Parvathipuram Manyam,1661,243,63,Low,Andra Pradesh
+18-02-2024,Kakinada,1267,94,57,Moderate,Andra Pradesh
+18-02-2024,Machilipatnam,1087,82,84,Moderate,Andra Pradesh
+25-02-2024,Visakhapatnam,1870,201,43,Low,Andra Pradesh
+25-02-2024,Vizianagaram,1164,173,77,Low,Andra Pradesh
+25-02-2024,Srikakulam,1712,76,20,Moderate,Andra Pradesh
+25-02-2024,East Godavari,1844,241,34,Low,Andra Pradesh
+25-02-2024,West Godavari,337,9,48,High,Andra Pradesh
+25-02-2024,Krishna,469,108,57,Moderate,Andra Pradesh
+25-02-2024,Guntur,315,84,13,Moderate,Andra Pradesh
+25-02-2024,Bapatla,1605,176,54,Low,Andra Pradesh
+25-02-2024,Palnadu,1220,57,15,High,Andra Pradesh
+25-02-2024,Prakasam,1066,54,6,High,Andra Pradesh
+25-02-2024,Nellore,675,181,7,Low,Andra Pradesh
+25-02-2024,Tirupati,536,152,93,Moderate,Andra Pradesh
+25-02-2024,Chittoor,1304,209,12,Low,Andra Pradesh
+25-02-2024,Annamayya,672,105,46,Moderate,Andra Pradesh
+25-02-2024,Kadapa,480,73,46,High,Andra Pradesh
+25-02-2024,Anantapur,1648,262,18,Low,Andra Pradesh
+25-02-2024,Sri Sathya Sai,1637,78,70,Moderate,Andra Pradesh
+25-02-2024,Kurnool,1642,236,29,Low,Andra Pradesh
+25-02-2024,Nandyal,990,55,85,High,Andra Pradesh
+25-02-2024,Alluri Sitharama Raju,846,104,35,Moderate,Andra Pradesh
+25-02-2024,Anakapalli,1502,148,44,Moderate,Andra Pradesh
+25-02-2024,Konaseema,371,182,86,Low,Andra Pradesh
+25-02-2024,Eluru,1801,117,77,Moderate,Andra Pradesh
+25-02-2024,Parvathipuram Manyam,1610,6,50,High,Andra Pradesh
+25-02-2024,Kakinada,1824,236,0,Low,Andra Pradesh
+25-02-2024,Machilipatnam,1618,199,54,Low,Andra Pradesh
+03-03-2024,Visakhapatnam,1940,161,43,Low,Andra Pradesh
+03-03-2024,Vizianagaram,1061,140,4,Moderate,Andra Pradesh
+03-03-2024,Srikakulam,1593,309,84,Low,Andra Pradesh
+03-03-2024,East Godavari,312,77,90,Moderate,Andra Pradesh
+03-03-2024,West Godavari,1559,95,32,Moderate,Andra Pradesh
+03-03-2024,Krishna,1041,42,45,High,Andra Pradesh
+03-03-2024,Guntur,1734,47,14,High,Andra Pradesh
+03-03-2024,Bapatla,2087,220,87,Low,Andra Pradesh
+03-03-2024,Palnadu,965,223,66,Low,Andra Pradesh
+03-03-2024,Prakasam,1673,302,86,Low,Andra Pradesh
+03-03-2024,Nellore,1915,63,52,High,Andra Pradesh
+03-03-2024,Tirupati,1565,97,22,Moderate,Andra Pradesh
+03-03-2024,Chittoor,1912,290,13,Low,Andra Pradesh
+03-03-2024,Annamayya,1631,132,85,Moderate,Andra Pradesh
+03-03-2024,Kadapa,1835,160,65,Moderate,Andra Pradesh
+03-03-2024,Anantapur,1420,259,8,Low,Andra Pradesh
+03-03-2024,Sri Sathya Sai,1254,205,30,Low,Andra Pradesh
+03-03-2024,Kurnool,333,142,62,Moderate,Andra Pradesh
+03-03-2024,Nandyal,334,40,34,High,Andra Pradesh
+03-03-2024,Alluri Sitharama Raju,896,174,98,Low,Andra Pradesh
+03-03-2024,Anakapalli,1187,41,29,High,Andra Pradesh
+03-03-2024,Konaseema,1770,45,0,High,Andra Pradesh
+03-03-2024,Eluru,1969,47,10,High,Andra Pradesh
+03-03-2024,Parvathipuram Manyam,389,259,73,Low,Andra Pradesh
+03-03-2024,Kakinada,1133,31,25,High,Andra Pradesh
+03-03-2024,Machilipatnam,845,248,74,Low,Andra Pradesh
+10-03-2024,Visakhapatnam,1311,93,25,Moderate,Andra Pradesh
+10-03-2024,Vizianagaram,435,188,26,Low,Andra Pradesh
+10-03-2024,Srikakulam,1398,215,72,Low,Andra Pradesh
+10-03-2024,East Godavari,1882,132,9,Moderate,Andra Pradesh
+10-03-2024,West Godavari,1174,25,96,High,Andra Pradesh
+10-03-2024,Krishna,917,89,86,Moderate,Andra Pradesh
+10-03-2024,Guntur,1711,246,69,Low,Andra Pradesh
+10-03-2024,Bapatla,1837,30,27,High,Andra Pradesh
+10-03-2024,Palnadu,1305,20,93,High,Andra Pradesh
+10-03-2024,Prakasam,1911,225,2,Low,Andra Pradesh
+10-03-2024,Nellore,707,116,42,Moderate,Andra Pradesh
+10-03-2024,Tirupati,1955,124,50,Moderate,Andra Pradesh
+10-03-2024,Chittoor,1028,67,3,High,Andra Pradesh
+10-03-2024,Annamayya,1862,293,1,Low,Andra Pradesh
+10-03-2024,Kadapa,723,89,26,Moderate,Andra Pradesh
+10-03-2024,Anantapur,636,37,50,High,Andra Pradesh
+10-03-2024,Sri Sathya Sai,1544,268,82,Low,Andra Pradesh
+10-03-2024,Kurnool,413,38,66,High,Andra Pradesh
+10-03-2024,Nandyal,852,259,99,Low,Andra Pradesh
+10-03-2024,Alluri Sitharama Raju,920,189,77,Low,Andra Pradesh
+10-03-2024,Anakapalli,330,311,40,Low,Andra Pradesh
+10-03-2024,Konaseema,1018,266,38,Low,Andra Pradesh
+10-03-2024,Eluru,1474,126,39,Moderate,Andra Pradesh
+10-03-2024,Parvathipuram Manyam,524,124,2,Moderate,Andra Pradesh
+10-03-2024,Kakinada,716,80,33,Moderate,Andra Pradesh
+10-03-2024,Machilipatnam,1761,66,33,High,Andra Pradesh
+17-03-2024,Visakhapatnam,1912,86,88,Moderate,Andra Pradesh
+17-03-2024,Vizianagaram,1493,172,23,Low,Andra Pradesh
+17-03-2024,Srikakulam,1995,198,31,Low,Andra Pradesh
+17-03-2024,East Godavari,1478,71,94,High,Andra Pradesh
+17-03-2024,West Godavari,401,233,92,Low,Andra Pradesh
+17-03-2024,Krishna,1645,64,76,High,Andra Pradesh
+17-03-2024,Guntur,1964,199,31,Low,Andra Pradesh
+17-03-2024,Bapatla,382,53,61,High,Andra Pradesh
+17-03-2024,Palnadu,658,231,15,Low,Andra Pradesh
+17-03-2024,Prakasam,1104,258,86,Low,Andra Pradesh
+17-03-2024,Nellore,2043,201,73,Low,Andra Pradesh
+17-03-2024,Tirupati,582,211,39,Low,Andra Pradesh
+17-03-2024,Chittoor,1244,246,19,Low,Andra Pradesh
+17-03-2024,Annamayya,739,292,80,Low,Andra Pradesh
+17-03-2024,Kadapa,797,125,42,Moderate,Andra Pradesh
+17-03-2024,Anantapur,2065,299,45,Low,Andra Pradesh
+17-03-2024,Sri Sathya Sai,378,89,88,Moderate,Andra Pradesh
+17-03-2024,Kurnool,1920,253,70,Low,Andra Pradesh
+17-03-2024,Nandyal,1955,7,3,High,Andra Pradesh
+17-03-2024,Alluri Sitharama Raju,748,56,76,High,Andra Pradesh
+17-03-2024,Anakapalli,1644,69,25,High,Andra Pradesh
+17-03-2024,Konaseema,267,165,7,Low,Andra Pradesh
+17-03-2024,Eluru,759,92,25,Moderate,Andra Pradesh
+17-03-2024,Parvathipuram Manyam,965,21,0,High,Andra Pradesh
+17-03-2024,Kakinada,1316,3,41,High,Andra Pradesh
+17-03-2024,Machilipatnam,681,77,87,Moderate,Andra Pradesh
+24-03-2024,Visakhapatnam,1224,125,37,Moderate,Andra Pradesh
+24-03-2024,Vizianagaram,596,12,8,High,Andra Pradesh
+24-03-2024,Srikakulam,599,185,51,Low,Andra Pradesh
+24-03-2024,East Godavari,405,176,88,Low,Andra Pradesh
+24-03-2024,West Godavari,1117,71,99,High,Andra Pradesh
+24-03-2024,Krishna,1146,271,30,Low,Andra Pradesh
+24-03-2024,Guntur,1281,153,86,Moderate,Andra Pradesh
+24-03-2024,Bapatla,1437,120,56,Moderate,Andra Pradesh
+24-03-2024,Palnadu,1921,40,55,High,Andra Pradesh
+24-03-2024,Prakasam,1899,229,62,Low,Andra Pradesh
+24-03-2024,Nellore,710,21,65,High,Andra Pradesh
+24-03-2024,Tirupati,1352,223,77,Low,Andra Pradesh
+24-03-2024,Chittoor,299,254,57,Low,Andra Pradesh
+24-03-2024,Annamayya,1457,71,81,High,Andra Pradesh
+24-03-2024,Kadapa,1255,139,14,Moderate,Andra Pradesh
+24-03-2024,Anantapur,878,14,59,High,Andra Pradesh
+24-03-2024,Sri Sathya Sai,1446,234,62,Low,Andra Pradesh
+24-03-2024,Kurnool,888,27,23,High,Andra Pradesh
+24-03-2024,Nandyal,1486,54,58,High,Andra Pradesh
+24-03-2024,Alluri Sitharama Raju,1174,40,90,High,Andra Pradesh
+24-03-2024,Anakapalli,1670,208,55,Low,Andra Pradesh
+24-03-2024,Konaseema,1737,38,48,High,Andra Pradesh
+24-03-2024,Eluru,274,62,67,High,Andra Pradesh
+24-03-2024,Parvathipuram Manyam,1637,280,66,Low,Andra Pradesh
+24-03-2024,Kakinada,1024,260,56,Low,Andra Pradesh
+24-03-2024,Machilipatnam,712,85,27,Moderate,Andra Pradesh
+31-03-2024,Visakhapatnam,1558,252,14,Low,Andra Pradesh
+31-03-2024,Vizianagaram,950,264,8,Low,Andra Pradesh
+31-03-2024,Srikakulam,761,217,11,Low,Andra Pradesh
+31-03-2024,East Godavari,1964,281,91,Low,Andra Pradesh
+31-03-2024,West Godavari,1487,293,29,Low,Andra Pradesh
+31-03-2024,Krishna,1630,268,87,Low,Andra Pradesh
+31-03-2024,Guntur,525,313,15,Low,Andra Pradesh
+31-03-2024,Bapatla,696,153,76,Moderate,Andra Pradesh
+31-03-2024,Palnadu,1020,302,12,Low,Andra Pradesh
+31-03-2024,Prakasam,492,169,6,Low,Andra Pradesh
+31-03-2024,Nellore,1935,257,23,Low,Andra Pradesh
+31-03-2024,Tirupati,432,38,5,High,Andra Pradesh
+31-03-2024,Chittoor,802,244,9,Low,Andra Pradesh
+31-03-2024,Annamayya,911,55,53,High,Andra Pradesh
+31-03-2024,Kadapa,1378,112,86,Moderate,Andra Pradesh
+31-03-2024,Anantapur,598,105,92,Moderate,Andra Pradesh
+31-03-2024,Sri Sathya Sai,1162,310,4,Low,Andra Pradesh
+31-03-2024,Kurnool,1615,289,2,Low,Andra Pradesh
+31-03-2024,Nandyal,1942,295,10,Low,Andra Pradesh
+31-03-2024,Alluri Sitharama Raju,1050,113,48,Moderate,Andra Pradesh
+31-03-2024,Anakapalli,243,106,93,Moderate,Andra Pradesh
+31-03-2024,Konaseema,1890,12,95,High,Andra Pradesh
+31-03-2024,Eluru,542,13,70,High,Andra Pradesh
+31-03-2024,Parvathipuram Manyam,509,7,12,High,Andra Pradesh
+31-03-2024,Kakinada,1071,161,82,Low,Andra Pradesh
+31-03-2024,Machilipatnam,2062,251,87,Low,Andra Pradesh
+07-04-2024,Visakhapatnam,1848,185,37,Low,Andra Pradesh
+07-04-2024,Vizianagaram,1609,153,86,Moderate,Andra Pradesh
+07-04-2024,Srikakulam,2042,319,97,Low,Andra Pradesh
+07-04-2024,East Godavari,1610,76,6,Moderate,Andra Pradesh
+07-04-2024,West Godavari,1743,210,95,Low,Andra Pradesh
+07-04-2024,Krishna,813,228,14,Low,Andra Pradesh
+07-04-2024,Guntur,1387,271,99,Low,Andra Pradesh
+07-04-2024,Bapatla,634,303,39,Low,Andra Pradesh
+07-04-2024,Palnadu,863,268,1,Low,Andra Pradesh
+07-04-2024,Prakasam,1378,170,53,Low,Andra Pradesh
+07-04-2024,Nellore,1299,299,62,Low,Andra Pradesh
+07-04-2024,Tirupati,798,268,23,Low,Andra Pradesh
+07-04-2024,Chittoor,908,111,13,Moderate,Andra Pradesh
+07-04-2024,Annamayya,1174,222,40,Low,Andra Pradesh
+07-04-2024,Kadapa,599,229,38,Low,Andra Pradesh
+07-04-2024,Anantapur,1427,238,11,Low,Andra Pradesh
+07-04-2024,Sri Sathya Sai,521,215,66,Low,Andra Pradesh
+07-04-2024,Kurnool,1551,237,48,Low,Andra Pradesh
+07-04-2024,Nandyal,1415,181,67,Low,Andra Pradesh
+07-04-2024,Alluri Sitharama Raju,1874,123,16,Moderate,Andra Pradesh
+07-04-2024,Anakapalli,1372,226,37,Low,Andra Pradesh
+07-04-2024,Konaseema,372,259,72,Low,Andra Pradesh
+07-04-2024,Eluru,757,162,14,Low,Andra Pradesh
+07-04-2024,Parvathipuram Manyam,1482,137,5,Moderate,Andra Pradesh
+07-04-2024,Kakinada,1133,238,87,Low,Andra Pradesh
+07-04-2024,Machilipatnam,1820,279,2,Low,Andra Pradesh
+14-04-2024,Visakhapatnam,1927,75,94,High,Andra Pradesh
+14-04-2024,Vizianagaram,1146,258,3,Low,Andra Pradesh
+14-04-2024,Srikakulam,1845,299,36,Low,Andra Pradesh
+14-04-2024,East Godavari,612,205,36,Low,Andra Pradesh
+14-04-2024,West Godavari,599,175,91,Low,Andra Pradesh
+14-04-2024,Krishna,1439,19,50,High,Andra Pradesh
+14-04-2024,Guntur,646,24,45,High,Andra Pradesh
+14-04-2024,Bapatla,1518,101,36,Moderate,Andra Pradesh
+14-04-2024,Palnadu,299,35,15,High,Andra Pradesh
+14-04-2024,Prakasam,1122,50,4,High,Andra Pradesh
+14-04-2024,Nellore,761,173,90,Low,Andra Pradesh
+14-04-2024,Tirupati,1837,116,93,Moderate,Andra Pradesh
+14-04-2024,Chittoor,1233,256,49,Low,Andra Pradesh
+14-04-2024,Annamayya,857,11,45,High,Andra Pradesh
+14-04-2024,Kadapa,1170,207,64,Low,Andra Pradesh
+14-04-2024,Anantapur,717,106,27,Moderate,Andra Pradesh
+14-04-2024,Sri Sathya Sai,1281,285,19,Low,Andra Pradesh
+14-04-2024,Kurnool,2033,33,55,High,Andra Pradesh
+14-04-2024,Nandyal,1906,79,97,Moderate,Andra Pradesh
+14-04-2024,Alluri Sitharama Raju,373,247,67,Low,Andra Pradesh
+14-04-2024,Anakapalli,1517,137,23,Moderate,Andra Pradesh
+14-04-2024,Konaseema,431,49,67,High,Andra Pradesh
+14-04-2024,Eluru,1256,92,31,Moderate,Andra Pradesh
+14-04-2024,Parvathipuram Manyam,702,201,36,Low,Andra Pradesh
+14-04-2024,Kakinada,1590,184,92,Low,Andra Pradesh
+14-04-2024,Machilipatnam,1104,214,43,Low,Andra Pradesh
+21-04-2024,Visakhapatnam,251,151,15,Moderate,Andra Pradesh
+21-04-2024,Vizianagaram,805,233,79,Low,Andra Pradesh
+21-04-2024,Srikakulam,482,78,64,Moderate,Andra Pradesh
+21-04-2024,East Godavari,1806,242,47,Low,Andra Pradesh
+21-04-2024,West Godavari,277,311,78,Low,Andra Pradesh
+21-04-2024,Krishna,1301,319,18,Low,Andra Pradesh
+21-04-2024,Guntur,2004,30,20,High,Andra Pradesh
+21-04-2024,Bapatla,704,108,35,Moderate,Andra Pradesh
+21-04-2024,Palnadu,363,34,48,High,Andra Pradesh
+21-04-2024,Prakasam,577,215,19,Low,Andra Pradesh
+21-04-2024,Nellore,975,108,86,Moderate,Andra Pradesh
+21-04-2024,Tirupati,492,36,99,High,Andra Pradesh
+21-04-2024,Chittoor,407,122,81,Moderate,Andra Pradesh
+21-04-2024,Annamayya,1193,7,3,High,Andra Pradesh
+21-04-2024,Kadapa,1142,233,41,Low,Andra Pradesh
+21-04-2024,Anantapur,1519,117,46,Moderate,Andra Pradesh
+21-04-2024,Sri Sathya Sai,1067,83,6,Moderate,Andra Pradesh
+21-04-2024,Kurnool,1094,143,87,Moderate,Andra Pradesh
+21-04-2024,Nandyal,1253,222,86,Low,Andra Pradesh
+21-04-2024,Alluri Sitharama Raju,1940,151,15,Moderate,Andra Pradesh
+21-04-2024,Anakapalli,762,227,14,Low,Andra Pradesh
+21-04-2024,Konaseema,1634,93,26,Moderate,Andra Pradesh
+21-04-2024,Eluru,443,249,91,Low,Andra Pradesh
+21-04-2024,Parvathipuram Manyam,1217,207,48,Low,Andra Pradesh
+21-04-2024,Kakinada,1600,37,50,High,Andra Pradesh
+21-04-2024,Machilipatnam,944,148,94,Moderate,Andra Pradesh
+28-04-2024,Visakhapatnam,1390,298,40,Low,Andra Pradesh
+28-04-2024,Vizianagaram,1676,35,30,High,Andra Pradesh
+28-04-2024,Srikakulam,931,312,22,Low,Andra Pradesh
+28-04-2024,East Godavari,1427,213,8,Low,Andra Pradesh
+28-04-2024,West Godavari,1255,38,84,High,Andra Pradesh
+28-04-2024,Krishna,389,38,91,High,Andra Pradesh
+28-04-2024,Guntur,1832,170,87,Low,Andra Pradesh
+28-04-2024,Bapatla,892,71,66,High,Andra Pradesh
+28-04-2024,Palnadu,604,288,40,Low,Andra Pradesh
+28-04-2024,Prakasam,304,81,58,Moderate,Andra Pradesh
+28-04-2024,Nellore,1028,105,85,Moderate,Andra Pradesh
+28-04-2024,Tirupati,1902,88,53,Moderate,Andra Pradesh
+28-04-2024,Chittoor,1712,46,86,High,Andra Pradesh
+28-04-2024,Annamayya,1228,45,81,High,Andra Pradesh
+28-04-2024,Kadapa,302,218,26,Low,Andra Pradesh
+28-04-2024,Anantapur,909,157,69,Moderate,Andra Pradesh
+28-04-2024,Sri Sathya Sai,259,100,74,Moderate,Andra Pradesh
+28-04-2024,Kurnool,1964,196,69,Low,Andra Pradesh
+28-04-2024,Nandyal,835,90,29,Moderate,Andra Pradesh
+28-04-2024,Alluri Sitharama Raju,1832,2,83,High,Andra Pradesh
+28-04-2024,Anakapalli,1641,304,77,Low,Andra Pradesh
+28-04-2024,Konaseema,821,131,99,Moderate,Andra Pradesh
+28-04-2024,Eluru,1772,65,85,High,Andra Pradesh
+28-04-2024,Parvathipuram Manyam,322,194,10,Low,Andra Pradesh
+28-04-2024,Kakinada,759,301,74,Low,Andra Pradesh
+28-04-2024,Machilipatnam,1612,155,86,Moderate,Andra Pradesh
+05-05-2024,Visakhapatnam,1412,294,92,Low,Andra Pradesh
+05-05-2024,Vizianagaram,850,139,2,Moderate,Andra Pradesh
+05-05-2024,Srikakulam,1826,195,16,Low,Andra Pradesh
+05-05-2024,East Godavari,965,195,77,Low,Andra Pradesh
+05-05-2024,West Godavari,1733,243,18,Low,Andra Pradesh
+05-05-2024,Krishna,725,190,64,Low,Andra Pradesh
+05-05-2024,Guntur,1534,13,81,High,Andra Pradesh
+05-05-2024,Bapatla,1967,303,53,Low,Andra Pradesh
+05-05-2024,Palnadu,1716,270,40,Low,Andra Pradesh
+05-05-2024,Prakasam,1098,245,23,Low,Andra Pradesh
+05-05-2024,Nellore,1713,246,33,Low,Andra Pradesh
+05-05-2024,Tirupati,871,128,74,Moderate,Andra Pradesh
+05-05-2024,Chittoor,285,168,94,Low,Andra Pradesh
+05-05-2024,Annamayya,1333,209,96,Low,Andra Pradesh
+05-05-2024,Kadapa,1470,266,38,Low,Andra Pradesh
+05-05-2024,Anantapur,1014,234,96,Low,Andra Pradesh
+05-05-2024,Sri Sathya Sai,525,206,92,Low,Andra Pradesh
+05-05-2024,Kurnool,1131,166,74,Low,Andra Pradesh
+05-05-2024,Nandyal,557,288,64,Low,Andra Pradesh
+05-05-2024,Alluri Sitharama Raju,989,315,16,Low,Andra Pradesh
+05-05-2024,Anakapalli,567,220,19,Low,Andra Pradesh
+05-05-2024,Konaseema,1216,56,30,High,Andra Pradesh
+05-05-2024,Eluru,497,125,19,Moderate,Andra Pradesh
+05-05-2024,Parvathipuram Manyam,1350,178,94,Low,Andra Pradesh
+05-05-2024,Kakinada,1019,26,31,High,Andra Pradesh
+05-05-2024,Machilipatnam,263,91,64,Moderate,Andra Pradesh
+12-05-2024,Visakhapatnam,261,120,18,Moderate,Andra Pradesh
+12-05-2024,Vizianagaram,1501,68,44,High,Andra Pradesh
+12-05-2024,Srikakulam,1449,0,64,High,Andra Pradesh
+12-05-2024,East Godavari,929,184,24,Low,Andra Pradesh
+12-05-2024,West Godavari,489,7,26,High,Andra Pradesh
+12-05-2024,Krishna,957,152,73,Moderate,Andra Pradesh
+12-05-2024,Guntur,1243,95,93,Moderate,Andra Pradesh
+12-05-2024,Bapatla,1560,128,19,Moderate,Andra Pradesh
+12-05-2024,Palnadu,1278,46,56,High,Andra Pradesh
+12-05-2024,Prakasam,1186,151,66,Moderate,Andra Pradesh
+12-05-2024,Nellore,909,43,87,High,Andra Pradesh
+12-05-2024,Tirupati,629,53,67,High,Andra Pradesh
+12-05-2024,Chittoor,1939,261,53,Low,Andra Pradesh
+12-05-2024,Annamayya,1517,256,69,Low,Andra Pradesh
+12-05-2024,Kadapa,1558,48,12,High,Andra Pradesh
+12-05-2024,Anantapur,2061,67,94,High,Andra Pradesh
+12-05-2024,Sri Sathya Sai,578,135,78,Moderate,Andra Pradesh
+12-05-2024,Kurnool,467,85,30,Moderate,Andra Pradesh
+12-05-2024,Nandyal,1072,304,31,Low,Andra Pradesh
+12-05-2024,Alluri Sitharama Raju,1908,121,95,Moderate,Andra Pradesh
+12-05-2024,Anakapalli,1506,277,30,Low,Andra Pradesh
+12-05-2024,Konaseema,361,283,57,Low,Andra Pradesh
+12-05-2024,Eluru,829,303,72,Low,Andra Pradesh
+12-05-2024,Parvathipuram Manyam,730,101,84,Moderate,Andra Pradesh
+12-05-2024,Kakinada,1677,21,26,High,Andra Pradesh
+12-05-2024,Machilipatnam,631,263,1,Low,Andra Pradesh
+19-05-2024,Visakhapatnam,1061,119,40,Moderate,Andra Pradesh
+19-05-2024,Vizianagaram,1791,137,38,Moderate,Andra Pradesh
+19-05-2024,Srikakulam,388,232,71,Low,Andra Pradesh
+19-05-2024,East Godavari,1319,316,61,Low,Andra Pradesh
+19-05-2024,West Godavari,390,8,99,High,Andra Pradesh
+19-05-2024,Krishna,1517,133,10,Moderate,Andra Pradesh
+19-05-2024,Guntur,1947,299,30,Low,Andra Pradesh
+19-05-2024,Bapatla,962,272,31,Low,Andra Pradesh
+19-05-2024,Palnadu,253,98,34,Moderate,Andra Pradesh
+19-05-2024,Prakasam,1688,69,94,High,Andra Pradesh
+19-05-2024,Nellore,1982,177,44,Low,Andra Pradesh
+19-05-2024,Tirupati,1525,47,80,High,Andra Pradesh
+19-05-2024,Chittoor,821,35,85,High,Andra Pradesh
+19-05-2024,Annamayya,1558,60,15,High,Andra Pradesh
+19-05-2024,Kadapa,1201,101,78,Moderate,Andra Pradesh
+19-05-2024,Anantapur,1500,20,93,High,Andra Pradesh
+19-05-2024,Sri Sathya Sai,933,188,64,Low,Andra Pradesh
+19-05-2024,Kurnool,1261,39,58,High,Andra Pradesh
+19-05-2024,Nandyal,561,61,87,High,Andra Pradesh
+19-05-2024,Alluri Sitharama Raju,1914,3,26,High,Andra Pradesh
+19-05-2024,Anakapalli,1909,51,83,High,Andra Pradesh
+19-05-2024,Konaseema,519,237,12,Low,Andra Pradesh
+19-05-2024,Eluru,424,63,12,High,Andra Pradesh
+19-05-2024,Parvathipuram Manyam,525,219,78,Low,Andra Pradesh
+19-05-2024,Kakinada,441,133,54,Moderate,Andra Pradesh
+19-05-2024,Machilipatnam,1985,303,83,Low,Andra Pradesh
+26-05-2024,Visakhapatnam,751,14,3,High,Andra Pradesh
+26-05-2024,Vizianagaram,603,168,96,Low,Andra Pradesh
+26-05-2024,Srikakulam,1997,40,71,High,Andra Pradesh
+26-05-2024,East Godavari,1633,307,34,Low,Andra Pradesh
+26-05-2024,West Godavari,1035,39,68,High,Andra Pradesh
+26-05-2024,Krishna,1178,202,12,Low,Andra Pradesh
+26-05-2024,Guntur,982,141,94,Moderate,Andra Pradesh
+26-05-2024,Bapatla,751,189,33,Low,Andra Pradesh
+26-05-2024,Palnadu,2089,267,45,Low,Andra Pradesh
+26-05-2024,Prakasam,1464,190,84,Low,Andra Pradesh
+26-05-2024,Nellore,2018,161,38,Low,Andra Pradesh
+26-05-2024,Tirupati,636,115,47,Moderate,Andra Pradesh
+26-05-2024,Chittoor,887,214,79,Low,Andra Pradesh
+26-05-2024,Annamayya,1882,50,67,High,Andra Pradesh
+26-05-2024,Kadapa,419,220,86,Low,Andra Pradesh
+26-05-2024,Anantapur,1457,38,5,High,Andra Pradesh
+26-05-2024,Sri Sathya Sai,906,192,39,Low,Andra Pradesh
+26-05-2024,Kurnool,2042,293,3,Low,Andra Pradesh
+26-05-2024,Nandyal,1525,245,21,Low,Andra Pradesh
+26-05-2024,Alluri Sitharama Raju,1460,313,45,Low,Andra Pradesh
+26-05-2024,Anakapalli,567,170,78,Low,Andra Pradesh
+26-05-2024,Konaseema,1156,65,59,High,Andra Pradesh
+26-05-2024,Eluru,415,71,99,High,Andra Pradesh
+26-05-2024,Parvathipuram Manyam,316,1,26,High,Andra Pradesh
+26-05-2024,Kakinada,1743,69,89,High,Andra Pradesh
+26-05-2024,Machilipatnam,624,281,72,Low,Andra Pradesh
+02-06-2024,Visakhapatnam,253,294,47,Low,Andra Pradesh
+02-06-2024,Vizianagaram,556,152,4,Moderate,Andra Pradesh
+02-06-2024,Srikakulam,613,244,97,Low,Andra Pradesh
+02-06-2024,East Godavari,1621,310,18,Low,Andra Pradesh
+02-06-2024,West Godavari,1591,305,21,Low,Andra Pradesh
+02-06-2024,Krishna,600,80,53,Moderate,Andra Pradesh
+02-06-2024,Guntur,554,254,51,Low,Andra Pradesh
+02-06-2024,Bapatla,1292,241,57,Low,Andra Pradesh
+02-06-2024,Palnadu,1391,167,81,Low,Andra Pradesh
+02-06-2024,Prakasam,1462,271,83,Low,Andra Pradesh
+02-06-2024,Nellore,976,90,51,Moderate,Andra Pradesh
+02-06-2024,Tirupati,462,191,64,Low,Andra Pradesh
+02-06-2024,Chittoor,463,82,62,Moderate,Andra Pradesh
+02-06-2024,Annamayya,1163,64,27,High,Andra Pradesh
+02-06-2024,Kadapa,980,117,52,Moderate,Andra Pradesh
+02-06-2024,Anantapur,2082,35,7,High,Andra Pradesh
+02-06-2024,Sri Sathya Sai,1969,170,98,Low,Andra Pradesh
+02-06-2024,Kurnool,683,212,98,Low,Andra Pradesh
+02-06-2024,Nandyal,1717,237,59,Low,Andra Pradesh
+02-06-2024,Alluri Sitharama Raju,1309,265,58,Low,Andra Pradesh
+02-06-2024,Anakapalli,365,251,87,Low,Andra Pradesh
+02-06-2024,Konaseema,1267,125,34,Moderate,Andra Pradesh
+02-06-2024,Eluru,385,114,97,Moderate,Andra Pradesh
+02-06-2024,Parvathipuram Manyam,525,311,52,Low,Andra Pradesh
+02-06-2024,Kakinada,1006,36,56,High,Andra Pradesh
+02-06-2024,Machilipatnam,979,298,25,Low,Andra Pradesh
+09-06-2024,Visakhapatnam,409,115,92,Moderate,Andra Pradesh
+09-06-2024,Vizianagaram,1068,186,39,Low,Andra Pradesh
+09-06-2024,Srikakulam,805,249,61,Low,Andra Pradesh
+09-06-2024,East Godavari,1324,303,41,Low,Andra Pradesh
+09-06-2024,West Godavari,526,244,51,Low,Andra Pradesh
+09-06-2024,Krishna,1197,157,3,Moderate,Andra Pradesh
+09-06-2024,Guntur,657,262,57,Low,Andra Pradesh
+09-06-2024,Bapatla,1648,135,42,Moderate,Andra Pradesh
+09-06-2024,Palnadu,904,275,18,Low,Andra Pradesh
+09-06-2024,Prakasam,498,173,47,Low,Andra Pradesh
+09-06-2024,Nellore,1916,12,59,High,Andra Pradesh
+09-06-2024,Tirupati,2040,103,16,Moderate,Andra Pradesh
+09-06-2024,Chittoor,1671,277,77,Low,Andra Pradesh
+09-06-2024,Annamayya,1565,108,45,Moderate,Andra Pradesh
+09-06-2024,Kadapa,933,67,59,High,Andra Pradesh
+09-06-2024,Anantapur,1880,142,66,Moderate,Andra Pradesh
+09-06-2024,Sri Sathya Sai,1943,163,26,Low,Andra Pradesh
+09-06-2024,Kurnool,1296,111,24,Moderate,Andra Pradesh
+09-06-2024,Nandyal,1527,290,8,Low,Andra Pradesh
+09-06-2024,Alluri Sitharama Raju,1928,117,62,Moderate,Andra Pradesh
+09-06-2024,Anakapalli,809,190,8,Low,Andra Pradesh
+09-06-2024,Konaseema,453,204,60,Low,Andra Pradesh
+09-06-2024,Eluru,822,19,41,High,Andra Pradesh
+09-06-2024,Parvathipuram Manyam,584,100,59,Moderate,Andra Pradesh
+09-06-2024,Kakinada,662,41,57,High,Andra Pradesh
+09-06-2024,Machilipatnam,1865,227,44,Low,Andra Pradesh
+16-06-2024,Visakhapatnam,886,187,5,Low,Andra Pradesh
+16-06-2024,Vizianagaram,1802,297,83,Low,Andra Pradesh
+16-06-2024,Srikakulam,307,34,0,High,Andra Pradesh
+16-06-2024,East Godavari,669,43,23,High,Andra Pradesh
+16-06-2024,West Godavari,332,312,7,Low,Andra Pradesh
+16-06-2024,Krishna,1846,295,36,Low,Andra Pradesh
+16-06-2024,Guntur,594,169,0,Low,Andra Pradesh
+16-06-2024,Bapatla,884,217,72,Low,Andra Pradesh
+16-06-2024,Palnadu,1194,25,48,High,Andra Pradesh
+16-06-2024,Prakasam,1176,117,66,Moderate,Andra Pradesh
+16-06-2024,Nellore,755,263,42,Low,Andra Pradesh
+16-06-2024,Tirupati,970,223,85,Low,Andra Pradesh
+16-06-2024,Chittoor,1087,151,75,Moderate,Andra Pradesh
+16-06-2024,Annamayya,1616,115,19,Moderate,Andra Pradesh
+16-06-2024,Kadapa,385,234,96,Low,Andra Pradesh
+16-06-2024,Anantapur,1344,111,68,Moderate,Andra Pradesh
+16-06-2024,Sri Sathya Sai,2029,59,2,High,Andra Pradesh
+16-06-2024,Kurnool,718,69,10,High,Andra Pradesh
+16-06-2024,Nandyal,702,138,29,Moderate,Andra Pradesh
+16-06-2024,Alluri Sitharama Raju,1514,33,82,High,Andra Pradesh
+16-06-2024,Anakapalli,888,203,68,Low,Andra Pradesh
+16-06-2024,Konaseema,1909,136,45,Moderate,Andra Pradesh
+16-06-2024,Eluru,1616,268,20,Low,Andra Pradesh
+16-06-2024,Parvathipuram Manyam,877,126,81,Moderate,Andra Pradesh
+16-06-2024,Kakinada,314,227,75,Low,Andra Pradesh
+16-06-2024,Machilipatnam,267,306,20,Low,Andra Pradesh
+23-06-2024,Visakhapatnam,910,99,99,Moderate,Andra Pradesh
+23-06-2024,Vizianagaram,1831,140,30,Moderate,Andra Pradesh
+23-06-2024,Srikakulam,1353,309,11,Low,Andra Pradesh
+23-06-2024,East Godavari,1408,310,60,Low,Andra Pradesh
+23-06-2024,West Godavari,1113,32,66,High,Andra Pradesh
+23-06-2024,Krishna,1911,56,53,High,Andra Pradesh
+23-06-2024,Guntur,1910,98,77,Moderate,Andra Pradesh
+23-06-2024,Bapatla,623,283,7,Low,Andra Pradesh
+23-06-2024,Palnadu,275,292,92,Low,Andra Pradesh
+23-06-2024,Prakasam,395,92,27,Moderate,Andra Pradesh
+23-06-2024,Nellore,922,169,49,Low,Andra Pradesh
+23-06-2024,Tirupati,1666,308,96,Low,Andra Pradesh
+23-06-2024,Chittoor,1967,48,21,High,Andra Pradesh
+23-06-2024,Annamayya,1310,282,4,Low,Andra Pradesh
+23-06-2024,Kadapa,1312,60,81,High,Andra Pradesh
+23-06-2024,Anantapur,1446,18,19,High,Andra Pradesh
+23-06-2024,Sri Sathya Sai,1245,305,65,Low,Andra Pradesh
+23-06-2024,Kurnool,1415,289,62,Low,Andra Pradesh
+23-06-2024,Nandyal,933,99,99,Moderate,Andra Pradesh
+23-06-2024,Alluri Sitharama Raju,961,120,8,Moderate,Andra Pradesh
+23-06-2024,Anakapalli,689,162,93,Low,Andra Pradesh
+23-06-2024,Konaseema,828,75,46,High,Andra Pradesh
+23-06-2024,Eluru,383,209,37,Low,Andra Pradesh
+23-06-2024,Parvathipuram Manyam,660,168,35,Low,Andra Pradesh
+23-06-2024,Kakinada,1741,81,12,Moderate,Andra Pradesh
+23-06-2024,Machilipatnam,257,63,75,High,Andra Pradesh
+30-06-2024,Visakhapatnam,1803,132,72,Moderate,Andra Pradesh
+30-06-2024,Vizianagaram,824,256,74,Low,Andra Pradesh
+30-06-2024,Srikakulam,798,57,20,High,Andra Pradesh
+30-06-2024,East Godavari,583,229,64,Low,Andra Pradesh
+30-06-2024,West Godavari,2052,136,7,Moderate,Andra Pradesh
+30-06-2024,Krishna,2041,42,88,High,Andra Pradesh
+30-06-2024,Guntur,1136,157,83,Moderate,Andra Pradesh
+30-06-2024,Bapatla,1325,17,53,High,Andra Pradesh
+30-06-2024,Palnadu,873,155,83,Moderate,Andra Pradesh
+30-06-2024,Prakasam,1562,278,7,Low,Andra Pradesh
+30-06-2024,Nellore,586,52,19,High,Andra Pradesh
+30-06-2024,Tirupati,458,224,68,Low,Andra Pradesh
+30-06-2024,Chittoor,425,164,97,Low,Andra Pradesh
+30-06-2024,Annamayya,827,234,34,Low,Andra Pradesh
+30-06-2024,Kadapa,1608,301,58,Low,Andra Pradesh
+30-06-2024,Anantapur,540,227,39,Low,Andra Pradesh
+30-06-2024,Sri Sathya Sai,413,126,92,Moderate,Andra Pradesh
+30-06-2024,Kurnool,1447,84,99,Moderate,Andra Pradesh
+30-06-2024,Nandyal,2076,272,90,Low,Andra Pradesh
+30-06-2024,Alluri Sitharama Raju,1953,34,59,High,Andra Pradesh
+30-06-2024,Anakapalli,1910,153,88,Moderate,Andra Pradesh
+30-06-2024,Konaseema,880,216,30,Low,Andra Pradesh
+30-06-2024,Eluru,1479,151,94,Moderate,Andra Pradesh
+30-06-2024,Parvathipuram Manyam,1974,303,14,Low,Andra Pradesh
+30-06-2024,Kakinada,955,47,75,High,Andra Pradesh
+30-06-2024,Machilipatnam,1469,233,94,Low,Andra Pradesh
+07-07-2024,Visakhapatnam,1356,42,62,High,Andra Pradesh
+07-07-2024,Vizianagaram,907,35,64,High,Andra Pradesh
+07-07-2024,Srikakulam,1203,181,95,Low,Andra Pradesh
+07-07-2024,East Godavari,1871,26,30,High,Andra Pradesh
+07-07-2024,West Godavari,1812,266,19,Low,Andra Pradesh
+07-07-2024,Krishna,354,32,48,High,Andra Pradesh
+07-07-2024,Guntur,869,311,91,Low,Andra Pradesh
+07-07-2024,Bapatla,557,266,27,Low,Andra Pradesh
+07-07-2024,Palnadu,1936,256,93,Low,Andra Pradesh
+07-07-2024,Prakasam,582,107,25,Moderate,Andra Pradesh
+07-07-2024,Nellore,1377,299,15,Low,Andra Pradesh
+07-07-2024,Tirupati,1965,24,45,High,Andra Pradesh
+07-07-2024,Chittoor,893,100,67,Moderate,Andra Pradesh
+07-07-2024,Annamayya,830,215,81,Low,Andra Pradesh
+07-07-2024,Kadapa,1400,264,59,Low,Andra Pradesh
+07-07-2024,Anantapur,1787,97,55,Moderate,Andra Pradesh
+07-07-2024,Sri Sathya Sai,1098,12,18,High,Andra Pradesh
+07-07-2024,Kurnool,346,13,1,High,Andra Pradesh
+07-07-2024,Nandyal,1323,290,30,Low,Andra Pradesh
+07-07-2024,Alluri Sitharama Raju,668,310,93,Low,Andra Pradesh
+07-07-2024,Anakapalli,901,173,51,Low,Andra Pradesh
+07-07-2024,Konaseema,1711,74,90,High,Andra Pradesh
+07-07-2024,Eluru,1869,181,74,Low,Andra Pradesh
+07-07-2024,Parvathipuram Manyam,1678,45,7,High,Andra Pradesh
+07-07-2024,Kakinada,1559,214,94,Low,Andra Pradesh
+07-07-2024,Machilipatnam,1585,0,64,High,Andra Pradesh
+14-07-2024,Visakhapatnam,722,290,80,Low,Andra Pradesh
+14-07-2024,Vizianagaram,1786,51,52,High,Andra Pradesh
+14-07-2024,Srikakulam,2075,122,54,Moderate,Andra Pradesh
+14-07-2024,East Godavari,1797,193,49,Low,Andra Pradesh
+14-07-2024,West Godavari,877,238,0,Low,Andra Pradesh
+14-07-2024,Krishna,1313,158,66,Moderate,Andra Pradesh
+14-07-2024,Guntur,1752,294,2,Low,Andra Pradesh
+14-07-2024,Bapatla,523,46,6,High,Andra Pradesh
+14-07-2024,Palnadu,1177,304,52,Low,Andra Pradesh
+14-07-2024,Prakasam,521,88,86,Moderate,Andra Pradesh
+14-07-2024,Nellore,1534,198,14,Low,Andra Pradesh
+14-07-2024,Tirupati,785,246,6,Low,Andra Pradesh
+14-07-2024,Chittoor,1072,86,39,Moderate,Andra Pradesh
+14-07-2024,Annamayya,1783,246,4,Low,Andra Pradesh
+14-07-2024,Kadapa,706,256,86,Low,Andra Pradesh
+14-07-2024,Anantapur,2006,87,31,Moderate,Andra Pradesh
+14-07-2024,Sri Sathya Sai,1782,79,74,Moderate,Andra Pradesh
+14-07-2024,Kurnool,1432,33,62,High,Andra Pradesh
+14-07-2024,Nandyal,584,140,17,Moderate,Andra Pradesh
+14-07-2024,Alluri Sitharama Raju,2034,302,27,Low,Andra Pradesh
+14-07-2024,Anakapalli,680,201,16,Low,Andra Pradesh
+14-07-2024,Konaseema,720,91,23,Moderate,Andra Pradesh
+14-07-2024,Eluru,1242,232,13,Low,Andra Pradesh
+14-07-2024,Parvathipuram Manyam,697,272,62,Low,Andra Pradesh
+14-07-2024,Kakinada,1583,311,72,Low,Andra Pradesh
+14-07-2024,Machilipatnam,377,203,73,Low,Andra Pradesh
+21-07-2024,Visakhapatnam,1240,123,0,Moderate,Andra Pradesh
+21-07-2024,Vizianagaram,322,237,71,Low,Andra Pradesh
+21-07-2024,Srikakulam,1960,311,92,Low,Andra Pradesh
+21-07-2024,East Godavari,1188,23,51,High,Andra Pradesh
+21-07-2024,West Godavari,1429,31,83,High,Andra Pradesh
+21-07-2024,Krishna,1981,3,69,High,Andra Pradesh
+21-07-2024,Guntur,2065,254,2,Low,Andra Pradesh
+21-07-2024,Bapatla,1732,280,21,Low,Andra Pradesh
+21-07-2024,Palnadu,947,47,38,High,Andra Pradesh
+21-07-2024,Prakasam,1775,146,56,Moderate,Andra Pradesh
+21-07-2024,Nellore,1028,124,70,Moderate,Andra Pradesh
+21-07-2024,Tirupati,1452,104,86,Moderate,Andra Pradesh
+21-07-2024,Chittoor,2034,105,23,Moderate,Andra Pradesh
+21-07-2024,Annamayya,345,194,72,Low,Andra Pradesh
+21-07-2024,Kadapa,1485,123,20,Moderate,Andra Pradesh
+21-07-2024,Anantapur,990,195,43,Low,Andra Pradesh
+21-07-2024,Sri Sathya Sai,1633,216,82,Low,Andra Pradesh
+21-07-2024,Kurnool,1561,205,79,Low,Andra Pradesh
+21-07-2024,Nandyal,1963,22,22,High,Andra Pradesh
+21-07-2024,Alluri Sitharama Raju,982,292,0,Low,Andra Pradesh
+21-07-2024,Anakapalli,1703,82,38,Moderate,Andra Pradesh
+21-07-2024,Konaseema,283,301,56,Low,Andra Pradesh
+21-07-2024,Eluru,881,100,10,Moderate,Andra Pradesh
+21-07-2024,Parvathipuram Manyam,813,243,0,Low,Andra Pradesh
+21-07-2024,Kakinada,1452,162,5,Low,Andra Pradesh
+21-07-2024,Machilipatnam,465,107,69,Moderate,Andra Pradesh
+28-07-2024,Visakhapatnam,375,285,21,Low,Andra Pradesh
+28-07-2024,Vizianagaram,1956,287,47,Low,Andra Pradesh
+28-07-2024,Srikakulam,259,318,42,Low,Andra Pradesh
+28-07-2024,East Godavari,1519,119,94,Moderate,Andra Pradesh
+28-07-2024,West Godavari,1037,289,46,Low,Andra Pradesh
+28-07-2024,Krishna,1686,31,31,High,Andra Pradesh
+28-07-2024,Guntur,995,307,75,Low,Andra Pradesh
+28-07-2024,Bapatla,1530,212,55,Low,Andra Pradesh
+28-07-2024,Palnadu,1724,159,18,Moderate,Andra Pradesh
+28-07-2024,Prakasam,1464,54,21,High,Andra Pradesh
+28-07-2024,Nellore,774,213,95,Low,Andra Pradesh
+28-07-2024,Tirupati,1918,36,34,High,Andra Pradesh
+28-07-2024,Chittoor,1765,168,66,Low,Andra Pradesh
+28-07-2024,Annamayya,1050,108,40,Moderate,Andra Pradesh
+28-07-2024,Kadapa,1618,70,98,High,Andra Pradesh
+28-07-2024,Anantapur,1061,26,78,High,Andra Pradesh
+28-07-2024,Sri Sathya Sai,1476,76,95,Moderate,Andra Pradesh
+28-07-2024,Kurnool,902,154,70,Moderate,Andra Pradesh
+28-07-2024,Nandyal,1525,249,84,Low,Andra Pradesh
+28-07-2024,Alluri Sitharama Raju,1347,319,72,Low,Andra Pradesh
+28-07-2024,Anakapalli,1463,279,69,Low,Andra Pradesh
+28-07-2024,Konaseema,1308,142,11,Moderate,Andra Pradesh
+28-07-2024,Eluru,1734,140,23,Moderate,Andra Pradesh
+28-07-2024,Parvathipuram Manyam,367,42,64,High,Andra Pradesh
+28-07-2024,Kakinada,846,240,45,Low,Andra Pradesh
+28-07-2024,Machilipatnam,1261,315,29,Low,Andra Pradesh
+04-08-2024,Visakhapatnam,946,143,29,Moderate,Andra Pradesh
+04-08-2024,Vizianagaram,1088,231,94,Low,Andra Pradesh
+04-08-2024,Srikakulam,986,126,8,Moderate,Andra Pradesh
+04-08-2024,East Godavari,1097,233,95,Low,Andra Pradesh
+04-08-2024,West Godavari,563,254,77,Low,Andra Pradesh
+04-08-2024,Krishna,1751,39,44,High,Andra Pradesh
+04-08-2024,Guntur,280,282,70,Low,Andra Pradesh
+04-08-2024,Bapatla,1148,78,87,Moderate,Andra Pradesh
+04-08-2024,Palnadu,741,122,79,Moderate,Andra Pradesh
+04-08-2024,Prakasam,466,135,7,Moderate,Andra Pradesh
+04-08-2024,Nellore,734,105,4,Moderate,Andra Pradesh
+04-08-2024,Tirupati,255,319,61,Low,Andra Pradesh
+04-08-2024,Chittoor,508,266,32,Low,Andra Pradesh
+04-08-2024,Annamayya,1218,146,76,Moderate,Andra Pradesh
+04-08-2024,Kadapa,343,83,5,Moderate,Andra Pradesh
+04-08-2024,Anantapur,243,288,63,Low,Andra Pradesh
+04-08-2024,Sri Sathya Sai,1409,225,24,Low,Andra Pradesh
+04-08-2024,Kurnool,1404,250,93,Low,Andra Pradesh
+04-08-2024,Nandyal,682,114,45,Moderate,Andra Pradesh
+04-08-2024,Alluri Sitharama Raju,1154,25,55,High,Andra Pradesh
+04-08-2024,Anakapalli,2049,305,63,Low,Andra Pradesh
+04-08-2024,Konaseema,1745,102,17,Moderate,Andra Pradesh
+04-08-2024,Eluru,2051,163,92,Low,Andra Pradesh
+04-08-2024,Parvathipuram Manyam,313,38,61,High,Andra Pradesh
+04-08-2024,Kakinada,421,223,30,Low,Andra Pradesh
+04-08-2024,Machilipatnam,643,175,73,Low,Andra Pradesh
+11-08-2024,Visakhapatnam,1127,290,3,Low,Andra Pradesh
+11-08-2024,Vizianagaram,1318,218,26,Low,Andra Pradesh
+11-08-2024,Srikakulam,480,111,63,Moderate,Andra Pradesh
+11-08-2024,East Godavari,1835,302,78,Low,Andra Pradesh
+11-08-2024,West Godavari,1995,42,60,High,Andra Pradesh
+11-08-2024,Krishna,1168,227,74,Low,Andra Pradesh
+11-08-2024,Guntur,698,31,37,High,Andra Pradesh
+11-08-2024,Bapatla,1620,250,45,Low,Andra Pradesh
+11-08-2024,Palnadu,1289,192,87,Low,Andra Pradesh
+11-08-2024,Prakasam,1639,108,83,Moderate,Andra Pradesh
+11-08-2024,Nellore,1766,200,38,Low,Andra Pradesh
+11-08-2024,Tirupati,952,43,79,High,Andra Pradesh
+11-08-2024,Chittoor,310,193,55,Low,Andra Pradesh
+11-08-2024,Annamayya,1183,129,0,Moderate,Andra Pradesh
+11-08-2024,Kadapa,979,25,97,High,Andra Pradesh
+11-08-2024,Anantapur,908,286,78,Low,Andra Pradesh
+11-08-2024,Sri Sathya Sai,952,57,80,High,Andra Pradesh
+11-08-2024,Kurnool,1534,25,41,High,Andra Pradesh
+11-08-2024,Nandyal,370,185,68,Low,Andra Pradesh
+11-08-2024,Alluri Sitharama Raju,370,203,40,Low,Andra Pradesh
+11-08-2024,Anakapalli,1479,235,32,Low,Andra Pradesh
+11-08-2024,Konaseema,1429,264,18,Low,Andra Pradesh
+11-08-2024,Eluru,1721,56,3,High,Andra Pradesh
+11-08-2024,Parvathipuram Manyam,636,183,79,Low,Andra Pradesh
+11-08-2024,Kakinada,710,250,74,Low,Andra Pradesh
+11-08-2024,Machilipatnam,1323,62,31,High,Andra Pradesh
+18-08-2024,Visakhapatnam,368,301,45,Low,Andra Pradesh
+18-08-2024,Vizianagaram,1192,226,85,Low,Andra Pradesh
+18-08-2024,Srikakulam,249,151,68,Moderate,Andra Pradesh
+18-08-2024,East Godavari,1501,93,24,Moderate,Andra Pradesh
+18-08-2024,West Godavari,1943,199,25,Low,Andra Pradesh
+18-08-2024,Krishna,657,213,75,Low,Andra Pradesh
+18-08-2024,Guntur,1661,246,71,Low,Andra Pradesh
+18-08-2024,Bapatla,833,152,5,Moderate,Andra Pradesh
+18-08-2024,Palnadu,888,58,42,High,Andra Pradesh
+18-08-2024,Prakasam,981,180,88,Low,Andra Pradesh
+18-08-2024,Nellore,311,280,93,Low,Andra Pradesh
+18-08-2024,Tirupati,1458,287,64,Low,Andra Pradesh
+18-08-2024,Chittoor,1391,12,46,High,Andra Pradesh
+18-08-2024,Annamayya,1787,240,74,Low,Andra Pradesh
+18-08-2024,Kadapa,1225,32,56,High,Andra Pradesh
+18-08-2024,Anantapur,435,50,62,High,Andra Pradesh
+18-08-2024,Sri Sathya Sai,1344,299,98,Low,Andra Pradesh
+18-08-2024,Kurnool,1383,118,86,Moderate,Andra Pradesh
+18-08-2024,Nandyal,278,303,38,Low,Andra Pradesh
+18-08-2024,Alluri Sitharama Raju,1073,67,46,High,Andra Pradesh
+18-08-2024,Anakapalli,479,177,89,Low,Andra Pradesh
+18-08-2024,Konaseema,2019,153,51,Moderate,Andra Pradesh
+18-08-2024,Eluru,1006,110,54,Moderate,Andra Pradesh
+18-08-2024,Parvathipuram Manyam,546,105,20,Moderate,Andra Pradesh
+18-08-2024,Kakinada,631,245,86,Low,Andra Pradesh
+18-08-2024,Machilipatnam,318,77,28,Moderate,Andra Pradesh
+25-08-2024,Visakhapatnam,529,195,37,Low,Andra Pradesh
+25-08-2024,Vizianagaram,1841,294,81,Low,Andra Pradesh
+25-08-2024,Srikakulam,2070,246,97,Low,Andra Pradesh
+25-08-2024,East Godavari,785,276,3,Low,Andra Pradesh
+25-08-2024,West Godavari,2023,140,2,Moderate,Andra Pradesh
+25-08-2024,Krishna,483,89,2,Moderate,Andra Pradesh
+25-08-2024,Guntur,324,178,19,Low,Andra Pradesh
+25-08-2024,Bapatla,363,40,92,High,Andra Pradesh
+25-08-2024,Palnadu,553,163,24,Low,Andra Pradesh
+25-08-2024,Prakasam,343,266,39,Low,Andra Pradesh
+25-08-2024,Nellore,1411,277,67,Low,Andra Pradesh
+25-08-2024,Tirupati,1546,186,9,Low,Andra Pradesh
+25-08-2024,Chittoor,580,221,66,Low,Andra Pradesh
+25-08-2024,Annamayya,615,137,57,Moderate,Andra Pradesh
+25-08-2024,Kadapa,669,189,61,Low,Andra Pradesh
+25-08-2024,Anantapur,871,179,71,Low,Andra Pradesh
+25-08-2024,Sri Sathya Sai,1757,70,31,High,Andra Pradesh
+25-08-2024,Kurnool,717,259,48,Low,Andra Pradesh
+25-08-2024,Nandyal,1254,56,0,High,Andra Pradesh
+25-08-2024,Alluri Sitharama Raju,1173,78,15,Moderate,Andra Pradesh
+25-08-2024,Anakapalli,1823,278,88,Low,Andra Pradesh
+25-08-2024,Konaseema,910,257,4,Low,Andra Pradesh
+25-08-2024,Eluru,1577,193,11,Low,Andra Pradesh
+25-08-2024,Parvathipuram Manyam,950,135,39,Moderate,Andra Pradesh
+25-08-2024,Kakinada,1589,115,45,Moderate,Andra Pradesh
+25-08-2024,Machilipatnam,662,185,21,Low,Andra Pradesh
+01-09-2024,Visakhapatnam,388,294,13,Low,Andra Pradesh
+01-09-2024,Vizianagaram,1730,65,76,High,Andra Pradesh
+01-09-2024,Srikakulam,1350,181,45,Low,Andra Pradesh
+01-09-2024,East Godavari,1439,292,55,Low,Andra Pradesh
+01-09-2024,West Godavari,622,217,40,Low,Andra Pradesh
+01-09-2024,Krishna,1670,39,77,High,Andra Pradesh
+01-09-2024,Guntur,1322,137,37,Moderate,Andra Pradesh
+01-09-2024,Bapatla,443,128,71,Moderate,Andra Pradesh
+01-09-2024,Palnadu,435,152,51,Moderate,Andra Pradesh
+01-09-2024,Prakasam,1637,204,82,Low,Andra Pradesh
+01-09-2024,Nellore,1693,150,23,Moderate,Andra Pradesh
+01-09-2024,Tirupati,799,199,8,Low,Andra Pradesh
+01-09-2024,Chittoor,853,175,48,Low,Andra Pradesh
+01-09-2024,Annamayya,1384,124,31,Moderate,Andra Pradesh
+01-09-2024,Kadapa,2031,267,84,Low,Andra Pradesh
+01-09-2024,Anantapur,1762,19,77,High,Andra Pradesh
+01-09-2024,Sri Sathya Sai,1646,301,92,Low,Andra Pradesh
+01-09-2024,Kurnool,1055,251,22,Low,Andra Pradesh
+01-09-2024,Nandyal,1294,54,28,High,Andra Pradesh
+01-09-2024,Alluri Sitharama Raju,884,221,67,Low,Andra Pradesh
+01-09-2024,Anakapalli,1728,6,90,High,Andra Pradesh
+01-09-2024,Konaseema,1583,223,92,Low,Andra Pradesh
+01-09-2024,Eluru,2035,62,7,High,Andra Pradesh
+01-09-2024,Parvathipuram Manyam,2068,154,66,Moderate,Andra Pradesh
+01-09-2024,Kakinada,264,142,8,Moderate,Andra Pradesh
+01-09-2024,Machilipatnam,1404,229,32,Low,Andra Pradesh
+08-09-2024,Visakhapatnam,597,97,50,Moderate,Andra Pradesh
+08-09-2024,Vizianagaram,1330,153,40,Moderate,Andra Pradesh
+08-09-2024,Srikakulam,1692,249,1,Low,Andra Pradesh
+08-09-2024,East Godavari,1955,251,78,Low,Andra Pradesh
+08-09-2024,West Godavari,552,11,70,High,Andra Pradesh
+08-09-2024,Krishna,1740,29,5,High,Andra Pradesh
+08-09-2024,Guntur,1990,224,33,Low,Andra Pradesh
+08-09-2024,Bapatla,1747,232,79,Low,Andra Pradesh
+08-09-2024,Palnadu,1193,96,2,Moderate,Andra Pradesh
+08-09-2024,Prakasam,794,307,73,Low,Andra Pradesh
+08-09-2024,Nellore,805,170,5,Low,Andra Pradesh
+08-09-2024,Tirupati,1127,14,91,High,Andra Pradesh
+08-09-2024,Chittoor,1818,222,59,Low,Andra Pradesh
+08-09-2024,Annamayya,1201,162,92,Low,Andra Pradesh
+08-09-2024,Kadapa,1586,306,50,Low,Andra Pradesh
+08-09-2024,Anantapur,860,119,32,Moderate,Andra Pradesh
+08-09-2024,Sri Sathya Sai,1402,182,74,Low,Andra Pradesh
+08-09-2024,Kurnool,1160,167,33,Low,Andra Pradesh
+08-09-2024,Nandyal,1324,54,46,High,Andra Pradesh
+08-09-2024,Alluri Sitharama Raju,1343,249,21,Low,Andra Pradesh
+08-09-2024,Anakapalli,1650,193,25,Low,Andra Pradesh
+08-09-2024,Konaseema,1033,158,29,Moderate,Andra Pradesh
+08-09-2024,Eluru,1950,134,31,Moderate,Andra Pradesh
+08-09-2024,Parvathipuram Manyam,1951,222,53,Low,Andra Pradesh
+08-09-2024,Kakinada,1015,306,86,Low,Andra Pradesh
+08-09-2024,Machilipatnam,1017,270,90,Low,Andra Pradesh
+15-09-2024,Visakhapatnam,1202,213,98,Low,Andra Pradesh
+15-09-2024,Vizianagaram,309,254,56,Low,Andra Pradesh
+15-09-2024,Srikakulam,383,230,62,Low,Andra Pradesh
+15-09-2024,East Godavari,2007,156,8,Moderate,Andra Pradesh
+15-09-2024,West Godavari,948,139,96,Moderate,Andra Pradesh
+15-09-2024,Krishna,1955,59,66,High,Andra Pradesh
+15-09-2024,Guntur,1042,190,67,Low,Andra Pradesh
+15-09-2024,Bapatla,400,76,20,Moderate,Andra Pradesh
+15-09-2024,Palnadu,609,183,72,Low,Andra Pradesh
+15-09-2024,Prakasam,715,146,89,Moderate,Andra Pradesh
+15-09-2024,Nellore,1513,26,51,High,Andra Pradesh
+15-09-2024,Tirupati,1493,56,61,High,Andra Pradesh
+15-09-2024,Chittoor,918,284,79,Low,Andra Pradesh
+15-09-2024,Annamayya,1631,17,65,High,Andra Pradesh
+15-09-2024,Kadapa,1365,27,95,High,Andra Pradesh
+15-09-2024,Anantapur,663,116,3,Moderate,Andra Pradesh
+15-09-2024,Sri Sathya Sai,1285,194,34,Low,Andra Pradesh
+15-09-2024,Kurnool,582,57,73,High,Andra Pradesh
+15-09-2024,Nandyal,972,251,17,Low,Andra Pradesh
+15-09-2024,Alluri Sitharama Raju,256,281,3,Low,Andra Pradesh
+15-09-2024,Anakapalli,1683,172,19,Low,Andra Pradesh
+15-09-2024,Konaseema,1439,244,66,Low,Andra Pradesh
+15-09-2024,Eluru,793,144,56,Moderate,Andra Pradesh
+15-09-2024,Parvathipuram Manyam,1599,68,14,High,Andra Pradesh
+15-09-2024,Kakinada,1263,43,9,High,Andra Pradesh
+15-09-2024,Machilipatnam,1808,181,65,Low,Andra Pradesh
+22-09-2024,Visakhapatnam,1903,63,21,High,Andra Pradesh
+22-09-2024,Vizianagaram,1031,142,98,Moderate,Andra Pradesh
+22-09-2024,Srikakulam,1815,123,41,Moderate,Andra Pradesh
+22-09-2024,East Godavari,2021,279,56,Low,Andra Pradesh
+22-09-2024,West Godavari,579,234,48,Low,Andra Pradesh
+22-09-2024,Krishna,861,185,15,Low,Andra Pradesh
+22-09-2024,Guntur,427,169,7,Low,Andra Pradesh
+22-09-2024,Bapatla,724,163,0,Low,Andra Pradesh
+22-09-2024,Palnadu,451,113,52,Moderate,Andra Pradesh
+22-09-2024,Prakasam,1312,101,0,Moderate,Andra Pradesh
+22-09-2024,Nellore,599,81,63,Moderate,Andra Pradesh
+22-09-2024,Tirupati,1219,196,90,Low,Andra Pradesh
+22-09-2024,Chittoor,781,13,72,High,Andra Pradesh
+22-09-2024,Annamayya,1256,77,49,Moderate,Andra Pradesh
+22-09-2024,Kadapa,1441,240,32,Low,Andra Pradesh
+22-09-2024,Anantapur,1108,76,59,Moderate,Andra Pradesh
+22-09-2024,Sri Sathya Sai,991,127,83,Moderate,Andra Pradesh
+22-09-2024,Kurnool,955,301,17,Low,Andra Pradesh
+22-09-2024,Nandyal,1127,240,20,Low,Andra Pradesh
+22-09-2024,Alluri Sitharama Raju,2034,167,4,Low,Andra Pradesh
+22-09-2024,Anakapalli,728,255,6,Low,Andra Pradesh
+22-09-2024,Konaseema,485,178,78,Low,Andra Pradesh
+22-09-2024,Eluru,600,158,55,Moderate,Andra Pradesh
+22-09-2024,Parvathipuram Manyam,1646,159,79,Moderate,Andra Pradesh
+22-09-2024,Kakinada,423,37,73,High,Andra Pradesh
+22-09-2024,Machilipatnam,1016,180,80,Low,Andra Pradesh
+29-09-2024,Visakhapatnam,740,254,52,Low,Andra Pradesh
+29-09-2024,Vizianagaram,1280,234,10,Low,Andra Pradesh
+29-09-2024,Srikakulam,1638,175,76,Low,Andra Pradesh
+29-09-2024,East Godavari,1487,6,42,High,Andra Pradesh
+29-09-2024,West Godavari,1259,140,76,Moderate,Andra Pradesh
+29-09-2024,Krishna,1339,56,41,High,Andra Pradesh
+29-09-2024,Guntur,1608,115,4,Moderate,Andra Pradesh
+29-09-2024,Bapatla,1310,124,40,Moderate,Andra Pradesh
+29-09-2024,Palnadu,721,41,10,High,Andra Pradesh
+29-09-2024,Prakasam,1920,224,93,Low,Andra Pradesh
+29-09-2024,Nellore,455,140,27,Moderate,Andra Pradesh
+29-09-2024,Tirupati,1189,100,59,Moderate,Andra Pradesh
+29-09-2024,Chittoor,1068,108,32,Moderate,Andra Pradesh
+29-09-2024,Annamayya,585,254,78,Low,Andra Pradesh
+29-09-2024,Kadapa,1330,143,5,Moderate,Andra Pradesh
+29-09-2024,Anantapur,1718,63,55,High,Andra Pradesh
+29-09-2024,Sri Sathya Sai,346,188,79,Low,Andra Pradesh
+29-09-2024,Kurnool,1992,202,59,Low,Andra Pradesh
+29-09-2024,Nandyal,1200,106,86,Moderate,Andra Pradesh
+29-09-2024,Alluri Sitharama Raju,1692,30,76,High,Andra Pradesh
+29-09-2024,Anakapalli,1517,304,99,Low,Andra Pradesh
+29-09-2024,Konaseema,1292,204,68,Low,Andra Pradesh
+29-09-2024,Eluru,738,221,91,Low,Andra Pradesh
+29-09-2024,Parvathipuram Manyam,1289,211,12,Low,Andra Pradesh
+29-09-2024,Kakinada,1185,265,98,Low,Andra Pradesh
+29-09-2024,Machilipatnam,1206,165,35,Low,Andra Pradesh
+06-10-2024,Visakhapatnam,1138,231,76,Low,Andra Pradesh
+06-10-2024,Vizianagaram,1373,222,85,Low,Andra Pradesh
+06-10-2024,Srikakulam,585,254,22,Low,Andra Pradesh
+06-10-2024,East Godavari,814,245,93,Low,Andra Pradesh
+06-10-2024,West Godavari,808,199,39,Low,Andra Pradesh
+06-10-2024,Krishna,1364,87,34,Moderate,Andra Pradesh
+06-10-2024,Guntur,1911,231,58,Low,Andra Pradesh
+06-10-2024,Bapatla,1543,291,98,Low,Andra Pradesh
+06-10-2024,Palnadu,850,161,40,Low,Andra Pradesh
+06-10-2024,Prakasam,874,245,85,Low,Andra Pradesh
+06-10-2024,Nellore,1608,301,78,Low,Andra Pradesh
+06-10-2024,Tirupati,300,57,10,High,Andra Pradesh
+06-10-2024,Chittoor,629,196,0,Low,Andra Pradesh
+06-10-2024,Annamayya,677,108,65,Moderate,Andra Pradesh
+06-10-2024,Kadapa,1153,121,82,Moderate,Andra Pradesh
+06-10-2024,Anantapur,2088,27,0,High,Andra Pradesh
+06-10-2024,Sri Sathya Sai,1432,309,71,Low,Andra Pradesh
+06-10-2024,Kurnool,610,67,14,High,Andra Pradesh
+06-10-2024,Nandyal,1340,301,77,Low,Andra Pradesh
+06-10-2024,Alluri Sitharama Raju,279,165,97,Low,Andra Pradesh
+06-10-2024,Anakapalli,1997,6,96,High,Andra Pradesh
+06-10-2024,Konaseema,603,251,28,Low,Andra Pradesh
+06-10-2024,Eluru,926,58,28,High,Andra Pradesh
+06-10-2024,Parvathipuram Manyam,884,255,31,Low,Andra Pradesh
+06-10-2024,Kakinada,1731,221,65,Low,Andra Pradesh
+06-10-2024,Machilipatnam,1598,56,64,High,Andra Pradesh
+13-10-2024,Visakhapatnam,643,131,80,Moderate,Andra Pradesh
+13-10-2024,Vizianagaram,461,240,48,Low,Andra Pradesh
+13-10-2024,Srikakulam,648,224,50,Low,Andra Pradesh
+13-10-2024,East Godavari,1066,251,2,Low,Andra Pradesh
+13-10-2024,West Godavari,1099,1,51,High,Andra Pradesh
+13-10-2024,Krishna,1901,114,28,Moderate,Andra Pradesh
+13-10-2024,Guntur,1738,305,30,Low,Andra Pradesh
+13-10-2024,Bapatla,1399,261,61,Low,Andra Pradesh
+13-10-2024,Palnadu,1781,184,25,Low,Andra Pradesh
+13-10-2024,Prakasam,1343,152,25,Moderate,Andra Pradesh
+13-10-2024,Nellore,2067,184,69,Low,Andra Pradesh
+13-10-2024,Tirupati,331,263,15,Low,Andra Pradesh
+13-10-2024,Chittoor,691,259,31,Low,Andra Pradesh
+13-10-2024,Annamayya,1799,168,34,Low,Andra Pradesh
+13-10-2024,Kadapa,1650,153,71,Moderate,Andra Pradesh
+13-10-2024,Anantapur,1872,56,43,High,Andra Pradesh
+13-10-2024,Sri Sathya Sai,1625,313,70,Low,Andra Pradesh
+13-10-2024,Kurnool,1388,286,37,Low,Andra Pradesh
+13-10-2024,Nandyal,1306,278,63,Low,Andra Pradesh
+13-10-2024,Alluri Sitharama Raju,1459,126,92,Moderate,Andra Pradesh
+13-10-2024,Anakapalli,442,11,82,High,Andra Pradesh
+13-10-2024,Konaseema,1233,204,55,Low,Andra Pradesh
+13-10-2024,Eluru,1412,289,78,Low,Andra Pradesh
+13-10-2024,Parvathipuram Manyam,1338,2,32,High,Andra Pradesh
+13-10-2024,Kakinada,972,215,12,Low,Andra Pradesh
+13-10-2024,Machilipatnam,2014,58,88,High,Andra Pradesh
+20-10-2024,Visakhapatnam,1032,313,65,Low,Andra Pradesh
+20-10-2024,Vizianagaram,875,92,81,Moderate,Andra Pradesh
+20-10-2024,Srikakulam,1392,194,37,Low,Andra Pradesh
+20-10-2024,East Godavari,1512,146,63,Moderate,Andra Pradesh
+20-10-2024,West Godavari,545,167,81,Low,Andra Pradesh
+20-10-2024,Krishna,596,112,53,Moderate,Andra Pradesh
+20-10-2024,Guntur,811,123,83,Moderate,Andra Pradesh
+20-10-2024,Bapatla,761,181,60,Low,Andra Pradesh
+20-10-2024,Palnadu,1371,184,7,Low,Andra Pradesh
+20-10-2024,Prakasam,577,275,7,Low,Andra Pradesh
+20-10-2024,Nellore,602,77,72,Moderate,Andra Pradesh
+20-10-2024,Tirupati,1556,256,82,Low,Andra Pradesh
+20-10-2024,Chittoor,438,81,29,Moderate,Andra Pradesh
+20-10-2024,Annamayya,1992,2,23,High,Andra Pradesh
+20-10-2024,Kadapa,1810,57,52,High,Andra Pradesh
+20-10-2024,Anantapur,2036,18,30,High,Andra Pradesh
+20-10-2024,Sri Sathya Sai,1894,138,73,Moderate,Andra Pradesh
+20-10-2024,Kurnool,1872,25,89,High,Andra Pradesh
+20-10-2024,Nandyal,1288,242,21,Low,Andra Pradesh
+20-10-2024,Alluri Sitharama Raju,1996,184,98,Low,Andra Pradesh
+20-10-2024,Anakapalli,413,138,17,Moderate,Andra Pradesh
+20-10-2024,Konaseema,1626,68,18,High,Andra Pradesh
+20-10-2024,Eluru,1695,270,11,Low,Andra Pradesh
+20-10-2024,Parvathipuram Manyam,306,229,63,Low,Andra Pradesh
+20-10-2024,Kakinada,858,319,13,Low,Andra Pradesh
+20-10-2024,Machilipatnam,1751,42,88,High,Andra Pradesh
+27-10-2024,Visakhapatnam,1723,50,88,High,Andra Pradesh
+27-10-2024,Vizianagaram,1111,295,82,Low,Andra Pradesh
+27-10-2024,Srikakulam,1373,151,76,Moderate,Andra Pradesh
+27-10-2024,East Godavari,1380,114,22,Moderate,Andra Pradesh
+27-10-2024,West Godavari,1833,247,61,Low,Andra Pradesh
+27-10-2024,Krishna,713,250,16,Low,Andra Pradesh
+27-10-2024,Guntur,1965,62,73,High,Andra Pradesh
+27-10-2024,Bapatla,616,253,46,Low,Andra Pradesh
+27-10-2024,Palnadu,387,241,99,Low,Andra Pradesh
+27-10-2024,Prakasam,1520,50,76,High,Andra Pradesh
+27-10-2024,Nellore,1302,110,64,Moderate,Andra Pradesh
+27-10-2024,Tirupati,1143,300,66,Low,Andra Pradesh
+27-10-2024,Chittoor,754,275,51,Low,Andra Pradesh
+27-10-2024,Annamayya,1623,203,68,Low,Andra Pradesh
+27-10-2024,Kadapa,975,254,74,Low,Andra Pradesh
+27-10-2024,Anantapur,1159,90,51,Moderate,Andra Pradesh
+27-10-2024,Sri Sathya Sai,1022,4,59,High,Andra Pradesh
+27-10-2024,Kurnool,482,59,62,High,Andra Pradesh
+27-10-2024,Nandyal,494,213,13,Low,Andra Pradesh
+27-10-2024,Alluri Sitharama Raju,401,227,41,Low,Andra Pradesh
+27-10-2024,Anakapalli,786,148,56,Moderate,Andra Pradesh
+27-10-2024,Konaseema,1963,174,18,Low,Andra Pradesh
+27-10-2024,Eluru,1436,48,28,High,Andra Pradesh
+27-10-2024,Parvathipuram Manyam,316,171,19,Low,Andra Pradesh
+27-10-2024,Kakinada,273,7,44,High,Andra Pradesh
+27-10-2024,Machilipatnam,569,204,42,Low,Andra Pradesh
+03-11-2024,Visakhapatnam,579,299,51,Low,Andra Pradesh
+03-11-2024,Vizianagaram,1069,100,79,Moderate,Andra Pradesh
+03-11-2024,Srikakulam,1126,100,73,Moderate,Andra Pradesh
+03-11-2024,East Godavari,1084,231,27,Low,Andra Pradesh
+03-11-2024,West Godavari,1620,312,24,Low,Andra Pradesh
+03-11-2024,Krishna,1879,134,33,Moderate,Andra Pradesh
+03-11-2024,Guntur,569,294,83,Low,Andra Pradesh
+03-11-2024,Bapatla,893,104,59,Moderate,Andra Pradesh
+03-11-2024,Palnadu,2012,248,98,Low,Andra Pradesh
+03-11-2024,Prakasam,1811,267,36,Low,Andra Pradesh
+03-11-2024,Nellore,1542,306,31,Low,Andra Pradesh
+03-11-2024,Tirupati,1801,223,46,Low,Andra Pradesh
+03-11-2024,Chittoor,2066,65,48,High,Andra Pradesh
+03-11-2024,Annamayya,1014,284,82,Low,Andra Pradesh
+03-11-2024,Kadapa,1400,179,80,Low,Andra Pradesh
+03-11-2024,Anantapur,783,245,40,Low,Andra Pradesh
+03-11-2024,Sri Sathya Sai,998,49,52,High,Andra Pradesh
+03-11-2024,Kurnool,675,128,53,Moderate,Andra Pradesh
+03-11-2024,Nandyal,548,302,83,Low,Andra Pradesh
+03-11-2024,Alluri Sitharama Raju,1330,10,3,High,Andra Pradesh
+03-11-2024,Anakapalli,1333,165,56,Low,Andra Pradesh
+03-11-2024,Konaseema,345,295,22,Low,Andra Pradesh
+03-11-2024,Eluru,682,131,87,Moderate,Andra Pradesh
+03-11-2024,Parvathipuram Manyam,308,136,91,Moderate,Andra Pradesh
+03-11-2024,Kakinada,1385,197,74,Low,Andra Pradesh
+03-11-2024,Machilipatnam,655,43,95,High,Andra Pradesh
+10-11-2024,Visakhapatnam,1932,302,72,Low,Andra Pradesh
+10-11-2024,Vizianagaram,1981,268,4,Low,Andra Pradesh
+10-11-2024,Srikakulam,667,235,12,Low,Andra Pradesh
+10-11-2024,East Godavari,1311,117,67,Moderate,Andra Pradesh
+10-11-2024,West Godavari,870,60,34,High,Andra Pradesh
+10-11-2024,Krishna,1284,58,92,High,Andra Pradesh
+10-11-2024,Guntur,1016,51,62,High,Andra Pradesh
+10-11-2024,Bapatla,1311,108,10,Moderate,Andra Pradesh
+10-11-2024,Palnadu,1127,22,70,High,Andra Pradesh
+10-11-2024,Prakasam,682,44,53,High,Andra Pradesh
+10-11-2024,Nellore,861,249,57,Low,Andra Pradesh
+10-11-2024,Tirupati,1668,109,48,Moderate,Andra Pradesh
+10-11-2024,Chittoor,1520,15,18,High,Andra Pradesh
+10-11-2024,Annamayya,1405,62,44,High,Andra Pradesh
+10-11-2024,Kadapa,1823,314,60,Low,Andra Pradesh
+10-11-2024,Anantapur,1121,182,16,Low,Andra Pradesh
+10-11-2024,Sri Sathya Sai,534,142,37,Moderate,Andra Pradesh
+10-11-2024,Kurnool,1684,279,54,Low,Andra Pradesh
+10-11-2024,Nandyal,1518,32,61,High,Andra Pradesh
+10-11-2024,Alluri Sitharama Raju,1291,163,89,Low,Andra Pradesh
+10-11-2024,Anakapalli,1687,115,4,Moderate,Andra Pradesh
+10-11-2024,Konaseema,609,83,34,Moderate,Andra Pradesh
+10-11-2024,Eluru,1490,166,8,Low,Andra Pradesh
+10-11-2024,Parvathipuram Manyam,857,1,54,High,Andra Pradesh
+10-11-2024,Kakinada,1149,126,85,Moderate,Andra Pradesh
+10-11-2024,Machilipatnam,691,260,5,Low,Andra Pradesh
+17-11-2024,Visakhapatnam,1388,246,84,Low,Andra Pradesh
+17-11-2024,Vizianagaram,2006,33,93,High,Andra Pradesh
+17-11-2024,Srikakulam,1756,96,42,Moderate,Andra Pradesh
+17-11-2024,East Godavari,1953,30,0,High,Andra Pradesh
+17-11-2024,West Godavari,1755,70,3,High,Andra Pradesh
+17-11-2024,Krishna,333,89,25,Moderate,Andra Pradesh
+17-11-2024,Guntur,1815,188,9,Low,Andra Pradesh
+17-11-2024,Bapatla,454,185,36,Low,Andra Pradesh
+17-11-2024,Palnadu,1885,53,40,High,Andra Pradesh
+17-11-2024,Prakasam,1996,258,36,Low,Andra Pradesh
+17-11-2024,Nellore,278,60,72,High,Andra Pradesh
+17-11-2024,Tirupati,1456,301,99,Low,Andra Pradesh
+17-11-2024,Chittoor,2027,68,8,High,Andra Pradesh
+17-11-2024,Annamayya,1421,109,46,Moderate,Andra Pradesh
+17-11-2024,Kadapa,1949,291,68,Low,Andra Pradesh
+17-11-2024,Anantapur,348,14,26,High,Andra Pradesh
+17-11-2024,Sri Sathya Sai,259,288,98,Low,Andra Pradesh
+17-11-2024,Kurnool,1152,267,22,Low,Andra Pradesh
+17-11-2024,Nandyal,1094,56,81,High,Andra Pradesh
+17-11-2024,Alluri Sitharama Raju,814,307,41,Low,Andra Pradesh
+17-11-2024,Anakapalli,488,280,60,Low,Andra Pradesh
+17-11-2024,Konaseema,964,188,53,Low,Andra Pradesh
+17-11-2024,Eluru,1152,208,22,Low,Andra Pradesh
+17-11-2024,Parvathipuram Manyam,504,155,22,Moderate,Andra Pradesh
+17-11-2024,Kakinada,395,123,58,Moderate,Andra Pradesh
+17-11-2024,Machilipatnam,1169,144,63,Moderate,Andra Pradesh
+24-11-2024,Visakhapatnam,1376,307,73,Low,Andra Pradesh
+24-11-2024,Vizianagaram,1771,32,6,High,Andra Pradesh
+24-11-2024,Srikakulam,521,38,58,High,Andra Pradesh
+24-11-2024,East Godavari,1747,99,74,Moderate,Andra Pradesh
+24-11-2024,West Godavari,1426,203,33,Low,Andra Pradesh
+24-11-2024,Krishna,366,104,37,Moderate,Andra Pradesh
+24-11-2024,Guntur,1752,276,88,Low,Andra Pradesh
+24-11-2024,Bapatla,1212,178,18,Low,Andra Pradesh
+24-11-2024,Palnadu,905,56,18,High,Andra Pradesh
+24-11-2024,Prakasam,837,6,43,High,Andra Pradesh
+24-11-2024,Nellore,1476,86,13,Moderate,Andra Pradesh
+24-11-2024,Tirupati,455,297,81,Low,Andra Pradesh
+24-11-2024,Chittoor,1941,283,68,Low,Andra Pradesh
+24-11-2024,Annamayya,1896,222,71,Low,Andra Pradesh
+24-11-2024,Kadapa,993,250,56,Low,Andra Pradesh
+24-11-2024,Anantapur,1248,165,82,Low,Andra Pradesh
+24-11-2024,Sri Sathya Sai,1823,303,36,Low,Andra Pradesh
+24-11-2024,Kurnool,727,275,15,Low,Andra Pradesh
+24-11-2024,Nandyal,2053,216,85,Low,Andra Pradesh
+24-11-2024,Alluri Sitharama Raju,1125,214,59,Low,Andra Pradesh
+24-11-2024,Anakapalli,1603,270,14,Low,Andra Pradesh
+24-11-2024,Konaseema,1491,120,97,Moderate,Andra Pradesh
+24-11-2024,Eluru,1822,117,19,Moderate,Andra Pradesh
+24-11-2024,Parvathipuram Manyam,769,187,62,Low,Andra Pradesh
+24-11-2024,Kakinada,864,169,75,Low,Andra Pradesh
+24-11-2024,Machilipatnam,807,49,27,High,Andra Pradesh
+01-12-2024,Visakhapatnam,1017,168,3,Low,Andra Pradesh
+01-12-2024,Vizianagaram,592,7,36,High,Andra Pradesh
+01-12-2024,Srikakulam,796,111,48,Moderate,Andra Pradesh
+01-12-2024,East Godavari,462,104,8,Moderate,Andra Pradesh
+01-12-2024,West Godavari,1315,315,52,Low,Andra Pradesh
+01-12-2024,Krishna,1577,114,54,Moderate,Andra Pradesh
+01-12-2024,Guntur,674,286,1,Low,Andra Pradesh
+01-12-2024,Bapatla,508,232,33,Low,Andra Pradesh
+01-12-2024,Palnadu,1818,65,33,High,Andra Pradesh
+01-12-2024,Prakasam,1759,203,74,Low,Andra Pradesh
+01-12-2024,Nellore,602,288,47,Low,Andra Pradesh
+01-12-2024,Tirupati,285,106,88,Moderate,Andra Pradesh
+01-12-2024,Chittoor,450,22,60,High,Andra Pradesh
+01-12-2024,Annamayya,249,281,42,Low,Andra Pradesh
+01-12-2024,Kadapa,1789,151,2,Moderate,Andra Pradesh
+01-12-2024,Anantapur,295,45,14,High,Andra Pradesh
+01-12-2024,Sri Sathya Sai,1253,184,64,Low,Andra Pradesh
+01-12-2024,Kurnool,693,22,65,High,Andra Pradesh
+01-12-2024,Nandyal,1411,10,25,High,Andra Pradesh
+01-12-2024,Alluri Sitharama Raju,1362,280,39,Low,Andra Pradesh
+01-12-2024,Anakapalli,1587,90,39,Moderate,Andra Pradesh
+01-12-2024,Konaseema,2016,319,98,Low,Andra Pradesh
+01-12-2024,Eluru,1903,105,8,Moderate,Andra Pradesh
+01-12-2024,Parvathipuram Manyam,783,138,64,Moderate,Andra Pradesh
+01-12-2024,Kakinada,1500,139,51,Moderate,Andra Pradesh
+01-12-2024,Machilipatnam,1769,137,19,Moderate,Andra Pradesh
+08-12-2024,Visakhapatnam,1287,168,73,Low,Andra Pradesh
+08-12-2024,Vizianagaram,1135,174,53,Low,Andra Pradesh
+08-12-2024,Srikakulam,1655,174,5,Low,Andra Pradesh
+08-12-2024,East Godavari,1565,156,95,Moderate,Andra Pradesh
+08-12-2024,West Godavari,1594,309,49,Low,Andra Pradesh
+08-12-2024,Krishna,1329,106,82,Moderate,Andra Pradesh
+08-12-2024,Guntur,1864,70,23,High,Andra Pradesh
+08-12-2024,Bapatla,1424,52,69,High,Andra Pradesh
+08-12-2024,Palnadu,847,146,69,Moderate,Andra Pradesh
+08-12-2024,Prakasam,782,194,12,Low,Andra Pradesh
+08-12-2024,Nellore,929,82,68,Moderate,Andra Pradesh
+08-12-2024,Tirupati,1930,109,27,Moderate,Andra Pradesh
+08-12-2024,Chittoor,1154,141,65,Moderate,Andra Pradesh
+08-12-2024,Annamayya,1531,266,10,Low,Andra Pradesh
+08-12-2024,Kadapa,1173,3,25,High,Andra Pradesh
+08-12-2024,Anantapur,1370,254,38,Low,Andra Pradesh
+08-12-2024,Sri Sathya Sai,1288,21,23,High,Andra Pradesh
+08-12-2024,Kurnool,1590,4,74,High,Andra Pradesh
+08-12-2024,Nandyal,1364,92,40,Moderate,Andra Pradesh
+08-12-2024,Alluri Sitharama Raju,1886,148,54,Moderate,Andra Pradesh
+08-12-2024,Anakapalli,481,77,8,Moderate,Andra Pradesh
+08-12-2024,Konaseema,645,205,14,Low,Andra Pradesh
+08-12-2024,Eluru,266,138,39,Moderate,Andra Pradesh
+08-12-2024,Parvathipuram Manyam,566,274,79,Low,Andra Pradesh
+08-12-2024,Kakinada,673,250,48,Low,Andra Pradesh
+08-12-2024,Machilipatnam,1187,187,29,Low,Andra Pradesh
+15-12-2024,Visakhapatnam,1014,103,59,Moderate,Andra Pradesh
+15-12-2024,Vizianagaram,1003,230,2,Low,Andra Pradesh
+15-12-2024,Srikakulam,1126,70,39,High,Andra Pradesh
+15-12-2024,East Godavari,1489,307,43,Low,Andra Pradesh
+15-12-2024,West Godavari,713,262,70,Low,Andra Pradesh
+15-12-2024,Krishna,942,291,16,Low,Andra Pradesh
+15-12-2024,Guntur,568,3,47,High,Andra Pradesh
+15-12-2024,Bapatla,1540,192,78,Low,Andra Pradesh
+15-12-2024,Palnadu,1246,258,2,Low,Andra Pradesh
+15-12-2024,Prakasam,1083,225,98,Low,Andra Pradesh
+15-12-2024,Nellore,1210,99,78,Moderate,Andra Pradesh
+15-12-2024,Tirupati,1724,32,95,High,Andra Pradesh
+15-12-2024,Chittoor,1739,43,60,High,Andra Pradesh
+15-12-2024,Annamayya,566,247,92,Low,Andra Pradesh
+15-12-2024,Kadapa,1209,277,86,Low,Andra Pradesh
+15-12-2024,Anantapur,1038,266,47,Low,Andra Pradesh
+15-12-2024,Sri Sathya Sai,527,244,35,Low,Andra Pradesh
+15-12-2024,Kurnool,306,309,13,Low,Andra Pradesh
+15-12-2024,Nandyal,460,32,7,High,Andra Pradesh
+15-12-2024,Alluri Sitharama Raju,681,93,81,Moderate,Andra Pradesh
+15-12-2024,Anakapalli,584,104,36,Moderate,Andra Pradesh
+15-12-2024,Konaseema,862,76,83,Moderate,Andra Pradesh
+15-12-2024,Eluru,2059,165,94,Low,Andra Pradesh
+15-12-2024,Parvathipuram Manyam,1430,305,93,Low,Andra Pradesh
+15-12-2024,Kakinada,1410,148,48,Moderate,Andra Pradesh
+15-12-2024,Machilipatnam,953,226,11,Low,Andra Pradesh
+22-12-2024,Visakhapatnam,2070,254,69,Low,Andra Pradesh
+22-12-2024,Vizianagaram,760,213,86,Low,Andra Pradesh
+22-12-2024,Srikakulam,1721,225,27,Low,Andra Pradesh
+22-12-2024,East Godavari,399,258,56,Low,Andra Pradesh
+22-12-2024,West Godavari,1862,245,52,Low,Andra Pradesh
+22-12-2024,Krishna,1987,304,14,Low,Andra Pradesh
+22-12-2024,Guntur,1973,86,90,Moderate,Andra Pradesh
+22-12-2024,Bapatla,1877,4,88,High,Andra Pradesh
+22-12-2024,Palnadu,1437,142,99,Moderate,Andra Pradesh
+22-12-2024,Prakasam,1283,125,80,Moderate,Andra Pradesh
+22-12-2024,Nellore,1077,267,39,Low,Andra Pradesh
+22-12-2024,Tirupati,1082,36,73,High,Andra Pradesh
+22-12-2024,Chittoor,1320,158,90,Moderate,Andra Pradesh
+22-12-2024,Annamayya,517,254,75,Low,Andra Pradesh
+22-12-2024,Kadapa,1380,303,3,Low,Andra Pradesh
+22-12-2024,Anantapur,920,137,41,Moderate,Andra Pradesh
+22-12-2024,Sri Sathya Sai,1038,319,59,Low,Andra Pradesh
+22-12-2024,Kurnool,297,23,83,High,Andra Pradesh
+22-12-2024,Nandyal,700,289,13,Low,Andra Pradesh
+22-12-2024,Alluri Sitharama Raju,1895,214,57,Low,Andra Pradesh
+22-12-2024,Anakapalli,897,37,95,High,Andra Pradesh
+22-12-2024,Konaseema,646,157,8,Moderate,Andra Pradesh
+22-12-2024,Eluru,559,83,41,Moderate,Andra Pradesh
+22-12-2024,Parvathipuram Manyam,591,95,51,Moderate,Andra Pradesh
+22-12-2024,Kakinada,1524,32,58,High,Andra Pradesh
+22-12-2024,Machilipatnam,1195,17,67,High,Andra Pradesh
+29-12-2024,Visakhapatnam,844,121,3,Moderate,Andra Pradesh
+29-12-2024,Vizianagaram,1936,177,93,Low,Andra Pradesh
+29-12-2024,Srikakulam,1426,180,99,Low,Andra Pradesh
+29-12-2024,East Godavari,1210,281,7,Low,Andra Pradesh
+29-12-2024,West Godavari,615,175,1,Low,Andra Pradesh
+29-12-2024,Krishna,2086,296,1,Low,Andra Pradesh
+29-12-2024,Guntur,988,45,15,High,Andra Pradesh
+29-12-2024,Bapatla,1605,130,90,Moderate,Andra Pradesh
+29-12-2024,Palnadu,1590,110,40,Moderate,Andra Pradesh
+29-12-2024,Prakasam,312,120,11,Moderate,Andra Pradesh
+29-12-2024,Nellore,1612,119,27,Moderate,Andra Pradesh
+29-12-2024,Tirupati,648,76,50,Moderate,Andra Pradesh
+29-12-2024,Chittoor,1256,132,43,Moderate,Andra Pradesh
+29-12-2024,Annamayya,1304,177,9,Low,Andra Pradesh
+29-12-2024,Kadapa,1000,305,72,Low,Andra Pradesh
+29-12-2024,Anantapur,1831,159,58,Moderate,Andra Pradesh
+29-12-2024,Sri Sathya Sai,702,155,59,Moderate,Andra Pradesh
+29-12-2024,Kurnool,1119,186,66,Low,Andra Pradesh
+29-12-2024,Nandyal,1731,252,46,Low,Andra Pradesh
+29-12-2024,Alluri Sitharama Raju,376,308,94,Low,Andra Pradesh
+29-12-2024,Anakapalli,422,16,2,High,Andra Pradesh
+29-12-2024,Konaseema,1392,252,79,Low,Andra Pradesh
+29-12-2024,Eluru,890,317,51,Low,Andra Pradesh
+29-12-2024,Parvathipuram Manyam,1482,71,59,High,Andra Pradesh
+29-12-2024,Kakinada,1745,170,92,Low,Andra Pradesh
+29-12-2024,Machilipatnam,963,276,88,Low,Andra Pradesh

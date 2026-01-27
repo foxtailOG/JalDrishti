@@ -1,0 +1,1613 @@
+Week,District,Weekly_Water_Consumption_MLD,Weekly_Rainfall_mm,Reservoir_Level_Percentage,Drought_Risk,State
+07-01-2024,Bengaluru Urban,874,137,80,Moderate,Karnataka
+07-01-2024,Bengaluru Rural,1885,87,62,Moderate,Karnataka
+07-01-2024,Mysuru,1698,296,21,Low,Karnataka
+07-01-2024,Mandya,1392,26,33,High,Karnataka
+07-01-2024,Tumakuru,472,43,41,High,Karnataka
+07-01-2024,Kolar,601,80,13,Moderate,Karnataka
+07-01-2024,Chikkaballapur,1250,28,85,High,Karnataka
+07-01-2024,Hassan,668,162,97,Low,Karnataka
+07-01-2024,Kodagu,1373,37,97,High,Karnataka
+07-01-2024,Mangaluru,1163,210,34,Low,Karnataka
+07-01-2024,Udupi,1500,6,54,High,Karnataka
+07-01-2024,Shivamogga,1272,155,1,Low,Karnataka
+07-01-2024,Davangere,1032,36,2,High,Karnataka
+07-01-2024,Chitradurga,1021,172,99,Low,Karnataka
+07-01-2024,Ballari,1640,215,48,Low,Karnataka
+07-01-2024,Koppal,1937,105,95,Moderate,Karnataka
+07-01-2024,Raichur,746,98,58,Moderate,Karnataka
+07-01-2024,Yadgir,1106,274,48,Low,Karnataka
+07-01-2024,Kalaburagi,421,118,6,Moderate,Karnataka
+07-01-2024,Bidar,637,110,64,Moderate,Karnataka
+07-01-2024,Belagavi,1278,157,46,Low,Karnataka
+07-01-2024,Bagalkot,1712,98,24,Moderate,Karnataka
+07-01-2024,Vijayapura,1149,173,95,Low,Karnataka
+07-01-2024,Dharwad,1901,161,40,Low,Karnataka
+07-01-2024,Haveri,1695,152,88,Low,Karnataka
+07-01-2024,Gadag,352,147,83,Moderate,Karnataka
+07-01-2024,Uttara Kannada,1690,150,31,Moderate,Karnataka
+07-01-2024,Chamarajanagar,994,229,9,Low,Karnataka
+07-01-2024,Ramanagara,499,129,9,Moderate,Karnataka
+07-01-2024,Chikkamagaluru,917,201,62,Low,Karnataka
+07-01-2024,Dakshina Kannada,817,277,1,Low,Karnataka
+14-01-2024,Bengaluru Urban,1023,19,87,High,Karnataka
+14-01-2024,Bengaluru Rural,1743,112,84,Moderate,Karnataka
+14-01-2024,Mysuru,1931,85,69,Moderate,Karnataka
+14-01-2024,Mandya,1907,264,25,Low,Karnataka
+14-01-2024,Tumakuru,1712,208,2,Low,Karnataka
+14-01-2024,Kolar,1680,123,94,Moderate,Karnataka
+14-01-2024,Chikkaballapur,414,84,50,Moderate,Karnataka
+14-01-2024,Hassan,339,234,4,Low,Karnataka
+14-01-2024,Kodagu,1407,97,88,Moderate,Karnataka
+14-01-2024,Mangaluru,1283,89,37,Moderate,Karnataka
+14-01-2024,Udupi,1540,233,43,Low,Karnataka
+14-01-2024,Shivamogga,1532,275,48,Low,Karnataka
+14-01-2024,Davangere,1061,205,22,Low,Karnataka
+14-01-2024,Chitradurga,1111,15,12,High,Karnataka
+14-01-2024,Ballari,282,35,30,High,Karnataka
+14-01-2024,Koppal,1631,183,97,Low,Karnataka
+14-01-2024,Raichur,807,18,22,High,Karnataka
+14-01-2024,Yadgir,691,240,93,Low,Karnataka
+14-01-2024,Kalaburagi,779,215,37,Low,Karnataka
+14-01-2024,Bidar,168,175,46,Low,Karnataka
+14-01-2024,Belagavi,1474,16,0,High,Karnataka
+14-01-2024,Bagalkot,1373,195,69,Low,Karnataka
+14-01-2024,Vijayapura,766,81,65,Moderate,Karnataka
+14-01-2024,Dharwad,1883,210,52,Low,Karnataka
+14-01-2024,Haveri,1513,102,24,Moderate,Karnataka
+14-01-2024,Gadag,168,37,74,High,Karnataka
+14-01-2024,Uttara Kannada,1400,25,99,High,Karnataka
+14-01-2024,Chamarajanagar,1170,225,67,Low,Karnataka
+14-01-2024,Ramanagara,1730,293,77,Low,Karnataka
+14-01-2024,Chikkamagaluru,191,299,53,Low,Karnataka
+14-01-2024,Dakshina Kannada,1180,144,24,Moderate,Karnataka
+21-01-2024,Bengaluru Urban,1934,48,30,High,Karnataka
+21-01-2024,Bengaluru Rural,169,273,68,Low,Karnataka
+21-01-2024,Mysuru,1018,80,28,Moderate,Karnataka
+21-01-2024,Mandya,476,102,2,Moderate,Karnataka
+21-01-2024,Tumakuru,159,277,79,Low,Karnataka
+21-01-2024,Kolar,1176,5,19,High,Karnataka
+21-01-2024,Chikkaballapur,1352,22,50,High,Karnataka
+21-01-2024,Hassan,1856,277,17,Low,Karnataka
+21-01-2024,Kodagu,722,145,93,Moderate,Karnataka
+21-01-2024,Mangaluru,1529,69,43,Moderate,Karnataka
+21-01-2024,Udupi,1823,90,56,Moderate,Karnataka
+21-01-2024,Shivamogga,1365,17,30,High,Karnataka
+21-01-2024,Davangere,784,270,20,Low,Karnataka
+21-01-2024,Chitradurga,1670,224,31,Low,Karnataka
+21-01-2024,Ballari,1358,179,78,Low,Karnataka
+21-01-2024,Koppal,1359,185,66,Low,Karnataka
+21-01-2024,Raichur,739,38,60,High,Karnataka
+21-01-2024,Yadgir,1271,1,67,High,Karnataka
+21-01-2024,Kalaburagi,415,1,17,High,Karnataka
+21-01-2024,Bidar,379,245,39,Low,Karnataka
+21-01-2024,Belagavi,952,164,89,Low,Karnataka
+21-01-2024,Bagalkot,925,75,65,Moderate,Karnataka
+21-01-2024,Vijayapura,841,170,34,Low,Karnataka
+21-01-2024,Dharwad,1015,81,46,Moderate,Karnataka
+21-01-2024,Haveri,968,205,32,Low,Karnataka
+21-01-2024,Gadag,587,284,9,Low,Karnataka
+21-01-2024,Uttara Kannada,440,145,23,Moderate,Karnataka
+21-01-2024,Chamarajanagar,497,263,48,Low,Karnataka
+21-01-2024,Ramanagara,1030,110,26,Moderate,Karnataka
+21-01-2024,Chikkamagaluru,197,6,73,High,Karnataka
+21-01-2024,Dakshina Kannada,613,10,67,High,Karnataka
+28-01-2024,Bengaluru Urban,300,87,47,Moderate,Karnataka
+28-01-2024,Bengaluru Rural,734,48,31,High,Karnataka
+28-01-2024,Mysuru,206,33,53,High,Karnataka
+28-01-2024,Mandya,1132,189,73,Low,Karnataka
+28-01-2024,Tumakuru,1615,247,36,Low,Karnataka
+28-01-2024,Kolar,1733,160,27,Low,Karnataka
+28-01-2024,Chikkaballapur,806,143,68,Moderate,Karnataka
+28-01-2024,Hassan,1792,266,55,Low,Karnataka
+28-01-2024,Kodagu,1044,139,98,Moderate,Karnataka
+28-01-2024,Mangaluru,1047,35,56,High,Karnataka
+28-01-2024,Udupi,1564,169,91,Low,Karnataka
+28-01-2024,Shivamogga,851,146,23,Moderate,Karnataka
+28-01-2024,Davangere,1770,275,91,Low,Karnataka
+28-01-2024,Chitradurga,1656,218,1,Low,Karnataka
+28-01-2024,Ballari,995,59,24,High,Karnataka
+28-01-2024,Koppal,691,178,29,Low,Karnataka
+28-01-2024,Raichur,1248,28,94,High,Karnataka
+28-01-2024,Yadgir,687,199,95,Low,Karnataka
+28-01-2024,Kalaburagi,453,147,22,Moderate,Karnataka
+28-01-2024,Bidar,1245,5,38,High,Karnataka
+28-01-2024,Belagavi,1669,235,71,Low,Karnataka
+28-01-2024,Bagalkot,1392,4,3,High,Karnataka
+28-01-2024,Vijayapura,1781,139,68,Moderate,Karnataka
+28-01-2024,Dharwad,830,220,58,Low,Karnataka
+28-01-2024,Haveri,555,131,15,Moderate,Karnataka
+28-01-2024,Gadag,1916,262,66,Low,Karnataka
+28-01-2024,Uttara Kannada,326,140,21,Moderate,Karnataka
+28-01-2024,Chamarajanagar,481,207,69,Low,Karnataka
+28-01-2024,Ramanagara,1284,99,94,Moderate,Karnataka
+28-01-2024,Chikkamagaluru,654,44,87,High,Karnataka
+28-01-2024,Dakshina Kannada,363,66,48,Moderate,Karnataka
+04-02-2024,Bengaluru Urban,1113,166,74,Low,Karnataka
+04-02-2024,Bengaluru Rural,789,140,65,Moderate,Karnataka
+04-02-2024,Mysuru,905,6,40,High,Karnataka
+04-02-2024,Mandya,1947,163,11,Low,Karnataka
+04-02-2024,Tumakuru,1892,89,65,Moderate,Karnataka
+04-02-2024,Kolar,1144,25,92,High,Karnataka
+04-02-2024,Chikkaballapur,885,259,38,Low,Karnataka
+04-02-2024,Hassan,1602,267,67,Low,Karnataka
+04-02-2024,Kodagu,1909,26,20,High,Karnataka
+04-02-2024,Mangaluru,312,240,19,Low,Karnataka
+04-02-2024,Udupi,1240,19,77,High,Karnataka
+04-02-2024,Shivamogga,1274,166,93,Low,Karnataka
+04-02-2024,Davangere,338,276,22,Low,Karnataka
+04-02-2024,Chitradurga,1567,8,27,High,Karnataka
+04-02-2024,Ballari,1199,277,37,Low,Karnataka
+04-02-2024,Koppal,757,258,37,Low,Karnataka
+04-02-2024,Raichur,238,218,57,Low,Karnataka
+04-02-2024,Yadgir,1029,82,35,Moderate,Karnataka
+04-02-2024,Kalaburagi,358,166,75,Low,Karnataka
+04-02-2024,Bidar,836,176,86,Low,Karnataka
+04-02-2024,Belagavi,1734,94,40,Moderate,Karnataka
+04-02-2024,Bagalkot,150,44,96,High,Karnataka
+04-02-2024,Vijayapura,713,124,64,Moderate,Karnataka
+04-02-2024,Dharwad,1342,186,95,Low,Karnataka
+04-02-2024,Haveri,1141,114,35,Moderate,Karnataka
+04-02-2024,Gadag,618,23,6,High,Karnataka
+04-02-2024,Uttara Kannada,1343,98,84,Moderate,Karnataka
+04-02-2024,Chamarajanagar,417,146,4,Moderate,Karnataka
+04-02-2024,Ramanagara,1437,39,39,High,Karnataka
+04-02-2024,Chikkamagaluru,1686,39,71,High,Karnataka
+04-02-2024,Dakshina Kannada,614,149,12,Moderate,Karnataka
+11-02-2024,Bengaluru Urban,1932,116,64,Moderate,Karnataka
+11-02-2024,Bengaluru Rural,793,74,40,Moderate,Karnataka
+11-02-2024,Mysuru,710,35,46,High,Karnataka
+11-02-2024,Mandya,1572,284,12,Low,Karnataka
+11-02-2024,Tumakuru,1862,252,74,Low,Karnataka
+11-02-2024,Kolar,481,76,76,Moderate,Karnataka
+11-02-2024,Chikkaballapur,684,21,76,High,Karnataka
+11-02-2024,Hassan,582,270,13,Low,Karnataka
+11-02-2024,Kodagu,562,249,5,Low,Karnataka
+11-02-2024,Mangaluru,1512,220,2,Low,Karnataka
+11-02-2024,Udupi,1449,167,30,Low,Karnataka
+11-02-2024,Shivamogga,1642,67,66,Moderate,Karnataka
+11-02-2024,Davangere,1016,174,54,Low,Karnataka
+11-02-2024,Chitradurga,1368,25,88,High,Karnataka
+11-02-2024,Ballari,1169,255,92,Low,Karnataka
+11-02-2024,Koppal,1306,265,22,Low,Karnataka
+11-02-2024,Raichur,1196,146,80,Moderate,Karnataka
+11-02-2024,Yadgir,1794,152,99,Low,Karnataka
+11-02-2024,Kalaburagi,1618,23,99,High,Karnataka
+11-02-2024,Bidar,1926,199,8,Low,Karnataka
+11-02-2024,Belagavi,360,39,72,High,Karnataka
+11-02-2024,Bagalkot,1484,239,13,Low,Karnataka
+11-02-2024,Vijayapura,1923,268,90,Low,Karnataka
+11-02-2024,Dharwad,164,142,55,Moderate,Karnataka
+11-02-2024,Haveri,1675,5,4,High,Karnataka
+11-02-2024,Gadag,1758,221,79,Low,Karnataka
+11-02-2024,Uttara Kannada,1899,277,39,Low,Karnataka
+11-02-2024,Chamarajanagar,708,171,2,Low,Karnataka
+11-02-2024,Ramanagara,433,20,49,High,Karnataka
+11-02-2024,Chikkamagaluru,656,194,6,Low,Karnataka
+11-02-2024,Dakshina Kannada,426,20,33,High,Karnataka
+18-02-2024,Bengaluru Urban,1338,114,39,Moderate,Karnataka
+18-02-2024,Bengaluru Rural,997,61,53,Moderate,Karnataka
+18-02-2024,Mysuru,183,120,10,Moderate,Karnataka
+18-02-2024,Mandya,822,250,90,Low,Karnataka
+18-02-2024,Tumakuru,351,114,41,Moderate,Karnataka
+18-02-2024,Kolar,1904,73,94,Moderate,Karnataka
+18-02-2024,Chikkaballapur,1946,278,74,Low,Karnataka
+18-02-2024,Hassan,1734,276,57,Low,Karnataka
+18-02-2024,Kodagu,399,282,14,Low,Karnataka
+18-02-2024,Mangaluru,1116,93,88,Moderate,Karnataka
+18-02-2024,Udupi,1823,226,29,Low,Karnataka
+18-02-2024,Shivamogga,967,113,92,Moderate,Karnataka
+18-02-2024,Davangere,1931,143,2,Moderate,Karnataka
+18-02-2024,Chitradurga,1182,267,62,Low,Karnataka
+18-02-2024,Ballari,784,87,23,Moderate,Karnataka
+18-02-2024,Koppal,1798,165,21,Low,Karnataka
+18-02-2024,Raichur,541,250,55,Low,Karnataka
+18-02-2024,Yadgir,1416,144,90,Moderate,Karnataka
+18-02-2024,Kalaburagi,1744,206,60,Low,Karnataka
+18-02-2024,Bidar,594,255,71,Low,Karnataka
+18-02-2024,Belagavi,498,205,73,Low,Karnataka
+18-02-2024,Bagalkot,661,213,23,Low,Karnataka
+18-02-2024,Vijayapura,1870,286,17,Low,Karnataka
+18-02-2024,Dharwad,346,106,78,Moderate,Karnataka
+18-02-2024,Haveri,1726,23,83,High,Karnataka
+18-02-2024,Gadag,1837,6,0,High,Karnataka
+18-02-2024,Uttara Kannada,1884,92,67,Moderate,Karnataka
+18-02-2024,Chamarajanagar,408,128,17,Moderate,Karnataka
+18-02-2024,Ramanagara,721,250,81,Low,Karnataka
+18-02-2024,Chikkamagaluru,1851,282,70,Low,Karnataka
+18-02-2024,Dakshina Kannada,1093,178,84,Low,Karnataka
+25-02-2024,Bengaluru Urban,1006,274,59,Low,Karnataka
+25-02-2024,Bengaluru Rural,719,96,23,Moderate,Karnataka
+25-02-2024,Mysuru,376,104,86,Moderate,Karnataka
+25-02-2024,Mandya,605,216,38,Low,Karnataka
+25-02-2024,Tumakuru,1701,148,99,Moderate,Karnataka
+25-02-2024,Kolar,1035,55,60,High,Karnataka
+25-02-2024,Chikkaballapur,1871,159,79,Low,Karnataka
+25-02-2024,Hassan,1417,207,24,Low,Karnataka
+25-02-2024,Kodagu,1300,99,93,Moderate,Karnataka
+25-02-2024,Mangaluru,1739,145,22,Moderate,Karnataka
+25-02-2024,Udupi,1264,286,48,Low,Karnataka
+25-02-2024,Shivamogga,583,240,23,Low,Karnataka
+25-02-2024,Davangere,808,236,7,Low,Karnataka
+25-02-2024,Chitradurga,360,230,13,Low,Karnataka
+25-02-2024,Ballari,966,167,10,Low,Karnataka
+25-02-2024,Koppal,1389,293,4,Low,Karnataka
+25-02-2024,Raichur,171,267,10,Low,Karnataka
+25-02-2024,Yadgir,537,26,48,High,Karnataka
+25-02-2024,Kalaburagi,894,36,79,High,Karnataka
+25-02-2024,Bidar,310,198,45,Low,Karnataka
+25-02-2024,Belagavi,671,169,51,Low,Karnataka
+25-02-2024,Bagalkot,1883,136,61,Moderate,Karnataka
+25-02-2024,Vijayapura,1887,90,3,Moderate,Karnataka
+25-02-2024,Dharwad,587,163,67,Low,Karnataka
+25-02-2024,Haveri,233,92,84,Moderate,Karnataka
+25-02-2024,Gadag,976,252,70,Low,Karnataka
+25-02-2024,Uttara Kannada,341,75,43,Moderate,Karnataka
+25-02-2024,Chamarajanagar,819,163,8,Low,Karnataka
+25-02-2024,Ramanagara,1859,25,40,High,Karnataka
+25-02-2024,Chikkamagaluru,262,241,82,Low,Karnataka
+25-02-2024,Dakshina Kannada,238,258,7,Low,Karnataka
+03-03-2024,Bengaluru Urban,191,189,36,Low,Karnataka
+03-03-2024,Bengaluru Rural,1897,6,52,High,Karnataka
+03-03-2024,Mysuru,1310,253,10,Low,Karnataka
+03-03-2024,Mandya,1232,0,55,High,Karnataka
+03-03-2024,Tumakuru,251,95,30,Moderate,Karnataka
+03-03-2024,Kolar,1253,189,14,Low,Karnataka
+03-03-2024,Chikkaballapur,1626,200,69,Low,Karnataka
+03-03-2024,Hassan,427,186,16,Low,Karnataka
+03-03-2024,Kodagu,1928,254,78,Low,Karnataka
+03-03-2024,Mangaluru,1316,206,55,Low,Karnataka
+03-03-2024,Udupi,992,180,88,Low,Karnataka
+03-03-2024,Shivamogga,1320,289,80,Low,Karnataka
+03-03-2024,Davangere,1102,245,93,Low,Karnataka
+03-03-2024,Chitradurga,480,76,11,Moderate,Karnataka
+03-03-2024,Ballari,1037,266,54,Low,Karnataka
+03-03-2024,Koppal,326,139,52,Moderate,Karnataka
+03-03-2024,Raichur,1116,265,81,Low,Karnataka
+03-03-2024,Yadgir,1028,203,10,Low,Karnataka
+03-03-2024,Kalaburagi,1474,102,25,Moderate,Karnataka
+03-03-2024,Bidar,1189,214,83,Low,Karnataka
+03-03-2024,Belagavi,746,149,33,Moderate,Karnataka
+03-03-2024,Bagalkot,1201,44,4,High,Karnataka
+03-03-2024,Vijayapura,694,155,30,Low,Karnataka
+03-03-2024,Dharwad,801,143,58,Moderate,Karnataka
+03-03-2024,Haveri,705,63,53,Moderate,Karnataka
+03-03-2024,Gadag,639,67,91,Moderate,Karnataka
+03-03-2024,Uttara Kannada,156,163,8,Low,Karnataka
+03-03-2024,Chamarajanagar,949,17,82,High,Karnataka
+03-03-2024,Ramanagara,606,224,36,Low,Karnataka
+03-03-2024,Chikkamagaluru,501,88,24,Moderate,Karnataka
+03-03-2024,Dakshina Kannada,1191,19,54,High,Karnataka
+10-03-2024,Bengaluru Urban,1942,12,4,High,Karnataka
+10-03-2024,Bengaluru Rural,1703,198,30,Low,Karnataka
+10-03-2024,Mysuru,838,59,45,High,Karnataka
+10-03-2024,Mandya,1083,244,51,Low,Karnataka
+10-03-2024,Tumakuru,1192,95,33,Moderate,Karnataka
+10-03-2024,Kolar,201,90,98,Moderate,Karnataka
+10-03-2024,Chikkaballapur,901,109,15,Moderate,Karnataka
+10-03-2024,Hassan,1834,75,35,Moderate,Karnataka
+10-03-2024,Kodagu,1841,225,79,Low,Karnataka
+10-03-2024,Mangaluru,168,232,6,Low,Karnataka
+10-03-2024,Udupi,1351,259,90,Low,Karnataka
+10-03-2024,Shivamogga,1003,7,8,High,Karnataka
+10-03-2024,Davangere,1096,204,34,Low,Karnataka
+10-03-2024,Chitradurga,1516,197,23,Low,Karnataka
+10-03-2024,Ballari,1773,9,69,High,Karnataka
+10-03-2024,Koppal,1388,197,27,Low,Karnataka
+10-03-2024,Raichur,1653,137,13,Moderate,Karnataka
+10-03-2024,Yadgir,1046,220,59,Low,Karnataka
+10-03-2024,Kalaburagi,349,195,10,Low,Karnataka
+10-03-2024,Bidar,765,251,94,Low,Karnataka
+10-03-2024,Belagavi,455,121,27,Moderate,Karnataka
+10-03-2024,Bagalkot,437,5,51,High,Karnataka
+10-03-2024,Vijayapura,751,166,30,Low,Karnataka
+10-03-2024,Dharwad,1402,160,4,Low,Karnataka
+10-03-2024,Haveri,299,149,79,Moderate,Karnataka
+10-03-2024,Gadag,1658,261,82,Low,Karnataka
+10-03-2024,Uttara Kannada,464,25,3,High,Karnataka
+10-03-2024,Chamarajanagar,1519,134,6,Moderate,Karnataka
+10-03-2024,Ramanagara,564,215,43,Low,Karnataka
+10-03-2024,Chikkamagaluru,837,28,36,High,Karnataka
+10-03-2024,Dakshina Kannada,1439,45,57,High,Karnataka
+17-03-2024,Bengaluru Urban,1885,290,74,Low,Karnataka
+17-03-2024,Bengaluru Rural,1313,115,61,Moderate,Karnataka
+17-03-2024,Mysuru,572,61,92,Moderate,Karnataka
+17-03-2024,Mandya,1698,11,51,High,Karnataka
+17-03-2024,Tumakuru,912,148,24,Moderate,Karnataka
+17-03-2024,Kolar,1611,156,45,Low,Karnataka
+17-03-2024,Chikkaballapur,561,204,36,Low,Karnataka
+17-03-2024,Hassan,1080,37,14,High,Karnataka
+17-03-2024,Kodagu,1425,250,92,Low,Karnataka
+17-03-2024,Mangaluru,345,69,57,Moderate,Karnataka
+17-03-2024,Udupi,150,129,18,Moderate,Karnataka
+17-03-2024,Shivamogga,1774,209,81,Low,Karnataka
+17-03-2024,Davangere,151,27,44,High,Karnataka
+17-03-2024,Chitradurga,186,236,58,Low,Karnataka
+17-03-2024,Ballari,956,26,49,High,Karnataka
+17-03-2024,Koppal,195,225,69,Low,Karnataka
+17-03-2024,Raichur,1348,18,79,High,Karnataka
+17-03-2024,Yadgir,302,37,33,High,Karnataka
+17-03-2024,Kalaburagi,1709,146,40,Moderate,Karnataka
+17-03-2024,Bidar,1139,113,38,Moderate,Karnataka
+17-03-2024,Belagavi,1704,239,61,Low,Karnataka
+17-03-2024,Bagalkot,1841,285,42,Low,Karnataka
+17-03-2024,Vijayapura,498,159,21,Low,Karnataka
+17-03-2024,Dharwad,1768,34,47,High,Karnataka
+17-03-2024,Haveri,1468,222,85,Low,Karnataka
+17-03-2024,Gadag,431,144,12,Moderate,Karnataka
+17-03-2024,Uttara Kannada,1756,278,78,Low,Karnataka
+17-03-2024,Chamarajanagar,378,43,61,High,Karnataka
+17-03-2024,Ramanagara,1632,80,63,Moderate,Karnataka
+17-03-2024,Chikkamagaluru,1666,297,96,Low,Karnataka
+17-03-2024,Dakshina Kannada,1046,292,45,Low,Karnataka
+24-03-2024,Bengaluru Urban,1645,130,0,Moderate,Karnataka
+24-03-2024,Bengaluru Rural,1595,299,35,Low,Karnataka
+24-03-2024,Mysuru,977,148,58,Moderate,Karnataka
+24-03-2024,Mandya,679,288,9,Low,Karnataka
+24-03-2024,Tumakuru,1830,165,47,Low,Karnataka
+24-03-2024,Kolar,1429,259,58,Low,Karnataka
+24-03-2024,Chikkaballapur,777,44,48,High,Karnataka
+24-03-2024,Hassan,861,83,61,Moderate,Karnataka
+24-03-2024,Kodagu,657,268,97,Low,Karnataka
+24-03-2024,Mangaluru,158,135,88,Moderate,Karnataka
+24-03-2024,Udupi,410,45,88,High,Karnataka
+24-03-2024,Shivamogga,1066,249,26,Low,Karnataka
+24-03-2024,Davangere,554,249,31,Low,Karnataka
+24-03-2024,Chitradurga,1208,10,38,High,Karnataka
+24-03-2024,Ballari,593,166,39,Low,Karnataka
+24-03-2024,Koppal,1637,239,10,Low,Karnataka
+24-03-2024,Raichur,1253,114,27,Moderate,Karnataka
+24-03-2024,Yadgir,1285,73,49,Moderate,Karnataka
+24-03-2024,Kalaburagi,460,230,11,Low,Karnataka
+24-03-2024,Bidar,1715,80,52,Moderate,Karnataka
+24-03-2024,Belagavi,287,104,39,Moderate,Karnataka
+24-03-2024,Bagalkot,213,167,56,Low,Karnataka
+24-03-2024,Vijayapura,1366,293,48,Low,Karnataka
+24-03-2024,Dharwad,271,244,42,Low,Karnataka
+24-03-2024,Haveri,819,130,66,Moderate,Karnataka
+24-03-2024,Gadag,1174,35,9,High,Karnataka
+24-03-2024,Uttara Kannada,166,125,18,Moderate,Karnataka
+24-03-2024,Chamarajanagar,1461,237,53,Low,Karnataka
+24-03-2024,Ramanagara,605,254,39,Low,Karnataka
+24-03-2024,Chikkamagaluru,1231,98,88,Moderate,Karnataka
+24-03-2024,Dakshina Kannada,936,175,17,Low,Karnataka
+31-03-2024,Bengaluru Urban,933,105,20,Moderate,Karnataka
+31-03-2024,Bengaluru Rural,1200,27,90,High,Karnataka
+31-03-2024,Mysuru,1836,167,21,Low,Karnataka
+31-03-2024,Mandya,1798,226,5,Low,Karnataka
+31-03-2024,Tumakuru,1719,142,69,Moderate,Karnataka
+31-03-2024,Kolar,792,228,26,Low,Karnataka
+31-03-2024,Chikkaballapur,1210,232,39,Low,Karnataka
+31-03-2024,Hassan,828,7,38,High,Karnataka
+31-03-2024,Kodagu,1000,231,56,Low,Karnataka
+31-03-2024,Mangaluru,1838,57,35,High,Karnataka
+31-03-2024,Udupi,1582,76,88,Moderate,Karnataka
+31-03-2024,Shivamogga,404,24,48,High,Karnataka
+31-03-2024,Davangere,1096,271,50,Low,Karnataka
+31-03-2024,Chitradurga,225,276,40,Low,Karnataka
+31-03-2024,Ballari,1329,200,15,Low,Karnataka
+31-03-2024,Koppal,322,211,30,Low,Karnataka
+31-03-2024,Raichur,1082,134,99,Moderate,Karnataka
+31-03-2024,Yadgir,1406,45,44,High,Karnataka
+31-03-2024,Kalaburagi,848,7,16,High,Karnataka
+31-03-2024,Bidar,1165,252,54,Low,Karnataka
+31-03-2024,Belagavi,899,207,29,Low,Karnataka
+31-03-2024,Bagalkot,1823,182,66,Low,Karnataka
+31-03-2024,Vijayapura,392,254,13,Low,Karnataka
+31-03-2024,Dharwad,1660,88,61,Moderate,Karnataka
+31-03-2024,Haveri,681,166,83,Low,Karnataka
+31-03-2024,Gadag,1747,199,38,Low,Karnataka
+31-03-2024,Uttara Kannada,1187,245,13,Low,Karnataka
+31-03-2024,Chamarajanagar,1663,130,9,Moderate,Karnataka
+31-03-2024,Ramanagara,330,214,7,Low,Karnataka
+31-03-2024,Chikkamagaluru,266,201,21,Low,Karnataka
+31-03-2024,Dakshina Kannada,363,124,77,Moderate,Karnataka
+07-04-2024,Bengaluru Urban,757,22,16,High,Karnataka
+07-04-2024,Bengaluru Rural,1021,284,86,Low,Karnataka
+07-04-2024,Mysuru,224,164,31,Low,Karnataka
+07-04-2024,Mandya,1613,22,88,High,Karnataka
+07-04-2024,Tumakuru,673,139,93,Moderate,Karnataka
+07-04-2024,Kolar,1922,49,14,High,Karnataka
+07-04-2024,Chikkaballapur,1739,53,55,High,Karnataka
+07-04-2024,Hassan,1895,128,25,Moderate,Karnataka
+07-04-2024,Kodagu,566,294,52,Low,Karnataka
+07-04-2024,Mangaluru,1671,263,43,Low,Karnataka
+07-04-2024,Udupi,1551,150,69,Moderate,Karnataka
+07-04-2024,Shivamogga,336,293,69,Low,Karnataka
+07-04-2024,Davangere,1698,30,52,High,Karnataka
+07-04-2024,Chitradurga,709,70,25,Moderate,Karnataka
+07-04-2024,Ballari,1324,61,34,Moderate,Karnataka
+07-04-2024,Koppal,1472,137,19,Moderate,Karnataka
+07-04-2024,Raichur,1453,30,60,High,Karnataka
+07-04-2024,Yadgir,723,217,54,Low,Karnataka
+07-04-2024,Kalaburagi,1290,73,7,Moderate,Karnataka
+07-04-2024,Bidar,887,127,60,Moderate,Karnataka
+07-04-2024,Belagavi,1149,33,89,High,Karnataka
+07-04-2024,Bagalkot,354,297,7,Low,Karnataka
+07-04-2024,Vijayapura,1670,113,98,Moderate,Karnataka
+07-04-2024,Dharwad,1301,40,65,High,Karnataka
+07-04-2024,Haveri,818,4,2,High,Karnataka
+07-04-2024,Gadag,178,100,49,Moderate,Karnataka
+07-04-2024,Uttara Kannada,1380,178,57,Low,Karnataka
+07-04-2024,Chamarajanagar,1672,206,72,Low,Karnataka
+07-04-2024,Ramanagara,1544,293,40,Low,Karnataka
+07-04-2024,Chikkamagaluru,762,78,23,Moderate,Karnataka
+07-04-2024,Dakshina Kannada,204,56,48,High,Karnataka
+14-04-2024,Bengaluru Urban,943,271,31,Low,Karnataka
+14-04-2024,Bengaluru Rural,1184,277,63,Low,Karnataka
+14-04-2024,Mysuru,1572,254,16,Low,Karnataka
+14-04-2024,Mandya,739,282,1,Low,Karnataka
+14-04-2024,Tumakuru,1423,197,3,Low,Karnataka
+14-04-2024,Kolar,863,281,81,Low,Karnataka
+14-04-2024,Chikkaballapur,666,45,63,High,Karnataka
+14-04-2024,Hassan,1421,122,69,Moderate,Karnataka
+14-04-2024,Kodagu,1234,166,94,Low,Karnataka
+14-04-2024,Mangaluru,1431,139,92,Moderate,Karnataka
+14-04-2024,Udupi,447,276,24,Low,Karnataka
+14-04-2024,Shivamogga,700,227,16,Low,Karnataka
+14-04-2024,Davangere,1500,195,18,Low,Karnataka
+14-04-2024,Chitradurga,1083,242,9,Low,Karnataka
+14-04-2024,Ballari,328,247,50,Low,Karnataka
+14-04-2024,Koppal,654,152,73,Low,Karnataka
+14-04-2024,Raichur,370,227,50,Low,Karnataka
+14-04-2024,Yadgir,504,148,14,Moderate,Karnataka
+14-04-2024,Kalaburagi,542,68,28,Moderate,Karnataka
+14-04-2024,Bidar,1140,137,36,Moderate,Karnataka
+14-04-2024,Belagavi,724,86,13,Moderate,Karnataka
+14-04-2024,Bagalkot,364,123,86,Moderate,Karnataka
+14-04-2024,Vijayapura,1396,136,65,Moderate,Karnataka
+14-04-2024,Dharwad,1577,82,63,Moderate,Karnataka
+14-04-2024,Haveri,1333,163,88,Low,Karnataka
+14-04-2024,Gadag,810,12,2,High,Karnataka
+14-04-2024,Uttara Kannada,1788,16,66,High,Karnataka
+14-04-2024,Chamarajanagar,1932,51,55,High,Karnataka
+14-04-2024,Ramanagara,352,55,18,High,Karnataka
+14-04-2024,Chikkamagaluru,274,93,90,Moderate,Karnataka
+14-04-2024,Dakshina Kannada,671,160,3,Low,Karnataka
+21-04-2024,Bengaluru Urban,1945,9,64,High,Karnataka
+21-04-2024,Bengaluru Rural,574,58,15,High,Karnataka
+21-04-2024,Mysuru,584,195,88,Low,Karnataka
+21-04-2024,Mandya,1571,167,53,Low,Karnataka
+21-04-2024,Tumakuru,547,97,75,Moderate,Karnataka
+21-04-2024,Kolar,1443,278,3,Low,Karnataka
+21-04-2024,Chikkaballapur,1059,285,75,Low,Karnataka
+21-04-2024,Hassan,1115,244,41,Low,Karnataka
+21-04-2024,Kodagu,1091,297,5,Low,Karnataka
+21-04-2024,Mangaluru,1340,184,40,Low,Karnataka
+21-04-2024,Udupi,648,105,52,Moderate,Karnataka
+21-04-2024,Shivamogga,1106,282,19,Low,Karnataka
+21-04-2024,Davangere,217,101,26,Moderate,Karnataka
+21-04-2024,Chitradurga,625,176,66,Low,Karnataka
+21-04-2024,Ballari,1430,146,27,Moderate,Karnataka
+21-04-2024,Koppal,969,248,11,Low,Karnataka
+21-04-2024,Raichur,963,240,48,Low,Karnataka
+21-04-2024,Yadgir,1549,247,44,Low,Karnataka
+21-04-2024,Kalaburagi,1651,246,39,Low,Karnataka
+21-04-2024,Bidar,1385,91,42,Moderate,Karnataka
+21-04-2024,Belagavi,1477,93,41,Moderate,Karnataka
+21-04-2024,Bagalkot,293,271,61,Low,Karnataka
+21-04-2024,Vijayapura,442,91,36,Moderate,Karnataka
+21-04-2024,Dharwad,1582,193,53,Low,Karnataka
+21-04-2024,Haveri,745,109,2,Moderate,Karnataka
+21-04-2024,Gadag,1552,284,31,Low,Karnataka
+21-04-2024,Uttara Kannada,249,211,13,Low,Karnataka
+21-04-2024,Chamarajanagar,664,70,6,Moderate,Karnataka
+21-04-2024,Ramanagara,683,108,77,Moderate,Karnataka
+21-04-2024,Chikkamagaluru,432,13,77,High,Karnataka
+21-04-2024,Dakshina Kannada,661,14,1,High,Karnataka
+28-04-2024,Bengaluru Urban,1938,231,46,Low,Karnataka
+28-04-2024,Bengaluru Rural,1261,138,36,Moderate,Karnataka
+28-04-2024,Mysuru,1596,205,20,Low,Karnataka
+28-04-2024,Mandya,1831,9,67,High,Karnataka
+28-04-2024,Tumakuru,1651,254,21,Low,Karnataka
+28-04-2024,Kolar,872,268,82,Low,Karnataka
+28-04-2024,Chikkaballapur,1016,71,91,Moderate,Karnataka
+28-04-2024,Hassan,1703,155,42,Low,Karnataka
+28-04-2024,Kodagu,1040,78,87,Moderate,Karnataka
+28-04-2024,Mangaluru,1106,116,94,Moderate,Karnataka
+28-04-2024,Udupi,762,295,55,Low,Karnataka
+28-04-2024,Shivamogga,1450,170,51,Low,Karnataka
+28-04-2024,Davangere,1449,298,82,Low,Karnataka
+28-04-2024,Chitradurga,1821,205,87,Low,Karnataka
+28-04-2024,Ballari,1385,28,61,High,Karnataka
+28-04-2024,Koppal,1860,251,81,Low,Karnataka
+28-04-2024,Raichur,700,156,4,Low,Karnataka
+28-04-2024,Yadgir,388,103,81,Moderate,Karnataka
+28-04-2024,Kalaburagi,1295,23,60,High,Karnataka
+28-04-2024,Bidar,378,160,48,Low,Karnataka
+28-04-2024,Belagavi,1747,39,7,High,Karnataka
+28-04-2024,Bagalkot,1048,297,12,Low,Karnataka
+28-04-2024,Vijayapura,1617,53,80,High,Karnataka
+28-04-2024,Dharwad,1654,236,28,Low,Karnataka
+28-04-2024,Haveri,1062,74,83,Moderate,Karnataka
+28-04-2024,Gadag,415,293,43,Low,Karnataka
+28-04-2024,Uttara Kannada,1517,100,40,Moderate,Karnataka
+28-04-2024,Chamarajanagar,629,121,85,Moderate,Karnataka
+28-04-2024,Ramanagara,1745,17,93,High,Karnataka
+28-04-2024,Chikkamagaluru,1100,88,24,Moderate,Karnataka
+28-04-2024,Dakshina Kannada,704,94,75,Moderate,Karnataka
+05-05-2024,Bengaluru Urban,1405,74,59,Moderate,Karnataka
+05-05-2024,Bengaluru Rural,1775,67,85,Moderate,Karnataka
+05-05-2024,Mysuru,1053,195,48,Low,Karnataka
+05-05-2024,Mandya,1378,283,2,Low,Karnataka
+05-05-2024,Tumakuru,635,80,77,Moderate,Karnataka
+05-05-2024,Kolar,736,167,88,Low,Karnataka
+05-05-2024,Chikkaballapur,228,195,99,Low,Karnataka
+05-05-2024,Hassan,827,73,27,Moderate,Karnataka
+05-05-2024,Kodagu,1070,163,98,Low,Karnataka
+05-05-2024,Mangaluru,654,85,17,Moderate,Karnataka
+05-05-2024,Udupi,314,185,9,Low,Karnataka
+05-05-2024,Shivamogga,1762,277,90,Low,Karnataka
+05-05-2024,Davangere,493,24,50,High,Karnataka
+05-05-2024,Chitradurga,1577,91,82,Moderate,Karnataka
+05-05-2024,Ballari,1404,187,16,Low,Karnataka
+05-05-2024,Koppal,1041,295,98,Low,Karnataka
+05-05-2024,Raichur,1682,236,65,Low,Karnataka
+05-05-2024,Yadgir,468,59,81,High,Karnataka
+05-05-2024,Kalaburagi,1317,82,25,Moderate,Karnataka
+05-05-2024,Bidar,706,72,24,Moderate,Karnataka
+05-05-2024,Belagavi,966,108,1,Moderate,Karnataka
+05-05-2024,Bagalkot,586,13,10,High,Karnataka
+05-05-2024,Vijayapura,1310,251,16,Low,Karnataka
+05-05-2024,Dharwad,401,8,68,High,Karnataka
+05-05-2024,Haveri,1496,154,8,Low,Karnataka
+05-05-2024,Gadag,1459,227,53,Low,Karnataka
+05-05-2024,Uttara Kannada,1878,250,27,Low,Karnataka
+05-05-2024,Chamarajanagar,1208,38,51,High,Karnataka
+05-05-2024,Ramanagara,960,29,20,High,Karnataka
+05-05-2024,Chikkamagaluru,1682,85,39,Moderate,Karnataka
+05-05-2024,Dakshina Kannada,1184,195,18,Low,Karnataka
+12-05-2024,Bengaluru Urban,643,87,23,Moderate,Karnataka
+12-05-2024,Bengaluru Rural,638,188,1,Low,Karnataka
+12-05-2024,Mysuru,253,128,60,Moderate,Karnataka
+12-05-2024,Mandya,233,144,30,Moderate,Karnataka
+12-05-2024,Tumakuru,437,47,55,High,Karnataka
+12-05-2024,Kolar,1432,250,30,Low,Karnataka
+12-05-2024,Chikkaballapur,950,35,35,High,Karnataka
+12-05-2024,Hassan,170,241,80,Low,Karnataka
+12-05-2024,Kodagu,1930,287,43,Low,Karnataka
+12-05-2024,Mangaluru,281,196,99,Low,Karnataka
+12-05-2024,Udupi,1165,168,48,Low,Karnataka
+12-05-2024,Shivamogga,236,78,39,Moderate,Karnataka
+12-05-2024,Davangere,1210,113,66,Moderate,Karnataka
+12-05-2024,Chitradurga,590,158,47,Low,Karnataka
+12-05-2024,Ballari,518,99,57,Moderate,Karnataka
+12-05-2024,Koppal,1511,48,14,High,Karnataka
+12-05-2024,Raichur,1752,60,35,High,Karnataka
+12-05-2024,Yadgir,1248,15,2,High,Karnataka
+12-05-2024,Kalaburagi,747,84,0,Moderate,Karnataka
+12-05-2024,Bidar,296,280,25,Low,Karnataka
+12-05-2024,Belagavi,240,122,95,Moderate,Karnataka
+12-05-2024,Bagalkot,1084,205,62,Low,Karnataka
+12-05-2024,Vijayapura,1015,118,75,Moderate,Karnataka
+12-05-2024,Dharwad,385,88,78,Moderate,Karnataka
+12-05-2024,Haveri,1277,49,90,High,Karnataka
+12-05-2024,Gadag,375,286,95,Low,Karnataka
+12-05-2024,Uttara Kannada,184,118,60,Moderate,Karnataka
+12-05-2024,Chamarajanagar,1502,175,26,Low,Karnataka
+12-05-2024,Ramanagara,405,20,4,High,Karnataka
+12-05-2024,Chikkamagaluru,750,144,46,Moderate,Karnataka
+12-05-2024,Dakshina Kannada,727,50,48,High,Karnataka
+19-05-2024,Bengaluru Urban,370,95,20,Moderate,Karnataka
+19-05-2024,Bengaluru Rural,519,244,42,Low,Karnataka
+19-05-2024,Mysuru,351,43,82,High,Karnataka
+19-05-2024,Mandya,1136,175,84,Low,Karnataka
+19-05-2024,Tumakuru,158,271,88,Low,Karnataka
+19-05-2024,Kolar,293,177,28,Low,Karnataka
+19-05-2024,Chikkaballapur,1002,74,68,Moderate,Karnataka
+19-05-2024,Hassan,575,236,33,Low,Karnataka
+19-05-2024,Kodagu,190,56,68,High,Karnataka
+19-05-2024,Mangaluru,447,212,36,Low,Karnataka
+19-05-2024,Udupi,473,286,42,Low,Karnataka
+19-05-2024,Shivamogga,1677,267,80,Low,Karnataka
+19-05-2024,Davangere,316,34,48,High,Karnataka
+19-05-2024,Chitradurga,1176,189,7,Low,Karnataka
+19-05-2024,Ballari,157,298,57,Low,Karnataka
+19-05-2024,Koppal,1474,75,67,Moderate,Karnataka
+19-05-2024,Raichur,578,17,33,High,Karnataka
+19-05-2024,Yadgir,525,155,75,Low,Karnataka
+19-05-2024,Kalaburagi,1461,37,46,High,Karnataka
+19-05-2024,Bidar,1744,262,20,Low,Karnataka
+19-05-2024,Belagavi,1936,240,86,Low,Karnataka
+19-05-2024,Bagalkot,1733,45,8,High,Karnataka
+19-05-2024,Vijayapura,798,166,64,Low,Karnataka
+19-05-2024,Dharwad,168,25,12,High,Karnataka
+19-05-2024,Haveri,872,228,81,Low,Karnataka
+19-05-2024,Gadag,1158,125,13,Moderate,Karnataka
+19-05-2024,Uttara Kannada,1840,190,37,Low,Karnataka
+19-05-2024,Chamarajanagar,474,27,43,High,Karnataka
+19-05-2024,Ramanagara,198,184,15,Low,Karnataka
+19-05-2024,Chikkamagaluru,750,190,11,Low,Karnataka
+19-05-2024,Dakshina Kannada,338,18,55,High,Karnataka
+26-05-2024,Bengaluru Urban,964,28,23,High,Karnataka
+26-05-2024,Bengaluru Rural,810,74,85,Moderate,Karnataka
+26-05-2024,Mysuru,530,189,38,Low,Karnataka
+26-05-2024,Mandya,896,71,62,Moderate,Karnataka
+26-05-2024,Tumakuru,1296,46,32,High,Karnataka
+26-05-2024,Kolar,1375,144,39,Moderate,Karnataka
+26-05-2024,Chikkaballapur,744,221,71,Low,Karnataka
+26-05-2024,Hassan,1822,167,51,Low,Karnataka
+26-05-2024,Kodagu,1117,76,29,Moderate,Karnataka
+26-05-2024,Mangaluru,277,195,24,Low,Karnataka
+26-05-2024,Udupi,247,268,26,Low,Karnataka
+26-05-2024,Shivamogga,1056,70,97,Moderate,Karnataka
+26-05-2024,Davangere,1033,10,20,High,Karnataka
+26-05-2024,Chitradurga,1143,185,85,Low,Karnataka
+26-05-2024,Ballari,576,65,86,Moderate,Karnataka
+26-05-2024,Koppal,1756,295,13,Low,Karnataka
+26-05-2024,Raichur,1522,253,4,Low,Karnataka
+26-05-2024,Yadgir,812,201,23,Low,Karnataka
+26-05-2024,Kalaburagi,854,216,29,Low,Karnataka
+26-05-2024,Bidar,772,224,34,Low,Karnataka
+26-05-2024,Belagavi,691,79,87,Moderate,Karnataka
+26-05-2024,Bagalkot,705,74,39,Moderate,Karnataka
+26-05-2024,Vijayapura,1359,116,51,Moderate,Karnataka
+26-05-2024,Dharwad,885,59,80,High,Karnataka
+26-05-2024,Haveri,1656,133,41,Moderate,Karnataka
+26-05-2024,Gadag,811,123,4,Moderate,Karnataka
+26-05-2024,Uttara Kannada,1914,137,61,Moderate,Karnataka
+26-05-2024,Chamarajanagar,1770,64,80,Moderate,Karnataka
+26-05-2024,Ramanagara,1194,248,34,Low,Karnataka
+26-05-2024,Chikkamagaluru,1216,238,25,Low,Karnataka
+26-05-2024,Dakshina Kannada,1478,98,79,Moderate,Karnataka
+02-06-2024,Bengaluru Urban,164,246,57,Low,Karnataka
+02-06-2024,Bengaluru Rural,1409,6,19,High,Karnataka
+02-06-2024,Mysuru,982,179,13,Low,Karnataka
+02-06-2024,Mandya,1780,101,78,Moderate,Karnataka
+02-06-2024,Tumakuru,1404,14,17,High,Karnataka
+02-06-2024,Kolar,589,67,6,Moderate,Karnataka
+02-06-2024,Chikkaballapur,174,99,0,Moderate,Karnataka
+02-06-2024,Hassan,1579,6,51,High,Karnataka
+02-06-2024,Kodagu,1119,187,63,Low,Karnataka
+02-06-2024,Mangaluru,910,27,39,High,Karnataka
+02-06-2024,Udupi,1832,232,76,Low,Karnataka
+02-06-2024,Shivamogga,1061,69,51,Moderate,Karnataka
+02-06-2024,Davangere,1485,167,84,Low,Karnataka
+02-06-2024,Chitradurga,1296,209,53,Low,Karnataka
+02-06-2024,Ballari,399,114,74,Moderate,Karnataka
+02-06-2024,Koppal,1103,235,17,Low,Karnataka
+02-06-2024,Raichur,153,140,14,Moderate,Karnataka
+02-06-2024,Yadgir,1561,18,77,High,Karnataka
+02-06-2024,Kalaburagi,205,196,7,Low,Karnataka
+02-06-2024,Bidar,976,102,26,Moderate,Karnataka
+02-06-2024,Belagavi,1839,275,88,Low,Karnataka
+02-06-2024,Bagalkot,1908,35,42,High,Karnataka
+02-06-2024,Vijayapura,260,282,72,Low,Karnataka
+02-06-2024,Dharwad,947,12,3,High,Karnataka
+02-06-2024,Haveri,1778,21,44,High,Karnataka
+02-06-2024,Gadag,1095,22,25,High,Karnataka
+02-06-2024,Uttara Kannada,432,102,74,Moderate,Karnataka
+02-06-2024,Chamarajanagar,537,102,62,Moderate,Karnataka
+02-06-2024,Ramanagara,1885,131,36,Moderate,Karnataka
+02-06-2024,Chikkamagaluru,183,271,25,Low,Karnataka
+02-06-2024,Dakshina Kannada,928,159,26,Low,Karnataka
+09-06-2024,Bengaluru Urban,499,76,47,Moderate,Karnataka
+09-06-2024,Bengaluru Rural,621,237,76,Low,Karnataka
+09-06-2024,Mysuru,1250,156,17,Low,Karnataka
+09-06-2024,Mandya,1203,265,86,Low,Karnataka
+09-06-2024,Tumakuru,983,85,41,Moderate,Karnataka
+09-06-2024,Kolar,264,48,64,High,Karnataka
+09-06-2024,Chikkaballapur,215,292,95,Low,Karnataka
+09-06-2024,Hassan,1099,299,39,Low,Karnataka
+09-06-2024,Kodagu,878,91,29,Moderate,Karnataka
+09-06-2024,Mangaluru,895,153,86,Low,Karnataka
+09-06-2024,Udupi,1435,100,31,Moderate,Karnataka
+09-06-2024,Shivamogga,155,8,7,High,Karnataka
+09-06-2024,Davangere,1465,61,93,Moderate,Karnataka
+09-06-2024,Chitradurga,1106,77,64,Moderate,Karnataka
+09-06-2024,Ballari,937,244,47,Low,Karnataka
+09-06-2024,Koppal,1901,166,35,Low,Karnataka
+09-06-2024,Raichur,1318,203,4,Low,Karnataka
+09-06-2024,Yadgir,219,107,61,Moderate,Karnataka
+09-06-2024,Kalaburagi,1123,208,15,Low,Karnataka
+09-06-2024,Bidar,1567,131,82,Moderate,Karnataka
+09-06-2024,Belagavi,867,88,51,Moderate,Karnataka
+09-06-2024,Bagalkot,815,124,34,Moderate,Karnataka
+09-06-2024,Vijayapura,1857,154,73,Low,Karnataka
+09-06-2024,Dharwad,848,148,61,Moderate,Karnataka
+09-06-2024,Haveri,320,230,5,Low,Karnataka
+09-06-2024,Gadag,1410,146,18,Moderate,Karnataka
+09-06-2024,Uttara Kannada,1856,34,81,High,Karnataka
+09-06-2024,Chamarajanagar,647,97,71,Moderate,Karnataka
+09-06-2024,Ramanagara,727,21,31,High,Karnataka
+09-06-2024,Chikkamagaluru,895,235,34,Low,Karnataka
+09-06-2024,Dakshina Kannada,1360,137,81,Moderate,Karnataka
+16-06-2024,Bengaluru Urban,1940,9,17,High,Karnataka
+16-06-2024,Bengaluru Rural,961,261,16,Low,Karnataka
+16-06-2024,Mysuru,1031,175,14,Low,Karnataka
+16-06-2024,Mandya,702,261,54,Low,Karnataka
+16-06-2024,Tumakuru,171,156,79,Low,Karnataka
+16-06-2024,Kolar,1860,114,31,Moderate,Karnataka
+16-06-2024,Chikkaballapur,1568,239,63,Low,Karnataka
+16-06-2024,Hassan,1367,218,65,Low,Karnataka
+16-06-2024,Kodagu,1215,19,47,High,Karnataka
+16-06-2024,Mangaluru,1828,277,48,Low,Karnataka
+16-06-2024,Udupi,1944,184,42,Low,Karnataka
+16-06-2024,Shivamogga,362,85,39,Moderate,Karnataka
+16-06-2024,Davangere,1093,186,9,Low,Karnataka
+16-06-2024,Chitradurga,1819,262,44,Low,Karnataka
+16-06-2024,Ballari,519,169,60,Low,Karnataka
+16-06-2024,Koppal,958,253,13,Low,Karnataka
+16-06-2024,Raichur,372,146,80,Moderate,Karnataka
+16-06-2024,Yadgir,225,275,91,Low,Karnataka
+16-06-2024,Kalaburagi,1170,184,41,Low,Karnataka
+16-06-2024,Bidar,1652,58,91,High,Karnataka
+16-06-2024,Belagavi,182,92,7,Moderate,Karnataka
+16-06-2024,Bagalkot,268,146,86,Moderate,Karnataka
+16-06-2024,Vijayapura,1268,60,10,High,Karnataka
+16-06-2024,Dharwad,1080,122,3,Moderate,Karnataka
+16-06-2024,Haveri,1094,56,81,High,Karnataka
+16-06-2024,Gadag,1455,293,75,Low,Karnataka
+16-06-2024,Uttara Kannada,667,28,53,High,Karnataka
+16-06-2024,Chamarajanagar,1431,28,7,High,Karnataka
+16-06-2024,Ramanagara,1712,64,66,Moderate,Karnataka
+16-06-2024,Chikkamagaluru,1372,53,67,High,Karnataka
+16-06-2024,Dakshina Kannada,1850,113,40,Moderate,Karnataka
+23-06-2024,Bengaluru Urban,1929,35,83,High,Karnataka
+23-06-2024,Bengaluru Rural,1658,39,57,High,Karnataka
+23-06-2024,Mysuru,1516,153,5,Low,Karnataka
+23-06-2024,Mandya,1423,256,49,Low,Karnataka
+23-06-2024,Tumakuru,323,31,7,High,Karnataka
+23-06-2024,Kolar,156,0,46,High,Karnataka
+23-06-2024,Chikkaballapur,576,68,45,Moderate,Karnataka
+23-06-2024,Hassan,1686,271,26,Low,Karnataka
+23-06-2024,Kodagu,542,63,7,Moderate,Karnataka
+23-06-2024,Mangaluru,407,298,53,Low,Karnataka
+23-06-2024,Udupi,1108,24,68,High,Karnataka
+23-06-2024,Shivamogga,387,149,97,Moderate,Karnataka
+23-06-2024,Davangere,781,165,32,Low,Karnataka
+23-06-2024,Chitradurga,670,2,22,High,Karnataka
+23-06-2024,Ballari,1425,285,95,Low,Karnataka
+23-06-2024,Koppal,1184,98,18,Moderate,Karnataka
+23-06-2024,Raichur,269,73,88,Moderate,Karnataka
+23-06-2024,Yadgir,1004,140,58,Moderate,Karnataka
+23-06-2024,Kalaburagi,184,91,60,Moderate,Karnataka
+23-06-2024,Bidar,1917,197,52,Low,Karnataka
+23-06-2024,Belagavi,570,254,51,Low,Karnataka
+23-06-2024,Bagalkot,234,83,77,Moderate,Karnataka
+23-06-2024,Vijayapura,304,63,57,Moderate,Karnataka
+23-06-2024,Dharwad,627,136,1,Moderate,Karnataka
+23-06-2024,Haveri,1216,213,29,Low,Karnataka
+23-06-2024,Gadag,1900,280,17,Low,Karnataka
+23-06-2024,Uttara Kannada,357,21,91,High,Karnataka
+23-06-2024,Chamarajanagar,1140,35,79,High,Karnataka
+23-06-2024,Ramanagara,1445,218,79,Low,Karnataka
+23-06-2024,Chikkamagaluru,1289,70,5,Moderate,Karnataka
+23-06-2024,Dakshina Kannada,207,237,77,Low,Karnataka
+30-06-2024,Bengaluru Urban,562,229,99,Low,Karnataka
+30-06-2024,Bengaluru Rural,427,177,17,Low,Karnataka
+30-06-2024,Mysuru,1565,201,68,Low,Karnataka
+30-06-2024,Mandya,1167,135,76,Moderate,Karnataka
+30-06-2024,Tumakuru,1210,258,12,Low,Karnataka
+30-06-2024,Kolar,799,194,97,Low,Karnataka
+30-06-2024,Chikkaballapur,1557,222,72,Low,Karnataka
+30-06-2024,Hassan,958,104,63,Moderate,Karnataka
+30-06-2024,Kodagu,502,94,40,Moderate,Karnataka
+30-06-2024,Mangaluru,1753,244,43,Low,Karnataka
+30-06-2024,Udupi,1466,136,41,Moderate,Karnataka
+30-06-2024,Shivamogga,1174,232,45,Low,Karnataka
+30-06-2024,Davangere,1788,27,62,High,Karnataka
+30-06-2024,Chitradurga,774,227,74,Low,Karnataka
+30-06-2024,Ballari,158,166,11,Low,Karnataka
+30-06-2024,Koppal,727,196,62,Low,Karnataka
+30-06-2024,Raichur,1841,10,61,High,Karnataka
+30-06-2024,Yadgir,1311,171,16,Low,Karnataka
+30-06-2024,Kalaburagi,211,256,94,Low,Karnataka
+30-06-2024,Bidar,1669,269,45,Low,Karnataka
+30-06-2024,Belagavi,970,49,1,High,Karnataka
+30-06-2024,Bagalkot,1712,157,22,Low,Karnataka
+30-06-2024,Vijayapura,344,264,84,Low,Karnataka
+30-06-2024,Dharwad,821,93,36,Moderate,Karnataka
+30-06-2024,Haveri,801,164,79,Low,Karnataka
+30-06-2024,Gadag,1668,118,87,Moderate,Karnataka
+30-06-2024,Uttara Kannada,1421,237,93,Low,Karnataka
+30-06-2024,Chamarajanagar,1052,19,98,High,Karnataka
+30-06-2024,Ramanagara,894,274,38,Low,Karnataka
+30-06-2024,Chikkamagaluru,843,110,23,Moderate,Karnataka
+30-06-2024,Dakshina Kannada,478,293,41,Low,Karnataka
+07-07-2024,Bengaluru Urban,715,119,7,Moderate,Karnataka
+07-07-2024,Bengaluru Rural,1893,161,17,Low,Karnataka
+07-07-2024,Mysuru,1432,35,22,High,Karnataka
+07-07-2024,Mandya,400,129,57,Moderate,Karnataka
+07-07-2024,Tumakuru,1735,288,98,Low,Karnataka
+07-07-2024,Kolar,870,79,83,Moderate,Karnataka
+07-07-2024,Chikkaballapur,1809,63,58,Moderate,Karnataka
+07-07-2024,Hassan,829,286,6,Low,Karnataka
+07-07-2024,Kodagu,539,14,66,High,Karnataka
+07-07-2024,Mangaluru,1672,201,41,Low,Karnataka
+07-07-2024,Udupi,395,282,90,Low,Karnataka
+07-07-2024,Shivamogga,1589,63,74,Moderate,Karnataka
+07-07-2024,Davangere,645,66,38,Moderate,Karnataka
+07-07-2024,Chitradurga,1924,170,51,Low,Karnataka
+07-07-2024,Ballari,671,33,5,High,Karnataka
+07-07-2024,Koppal,1648,132,65,Moderate,Karnataka
+07-07-2024,Raichur,1654,238,36,Low,Karnataka
+07-07-2024,Yadgir,248,211,17,Low,Karnataka
+07-07-2024,Kalaburagi,353,110,56,Moderate,Karnataka
+07-07-2024,Bidar,813,194,83,Low,Karnataka
+07-07-2024,Belagavi,318,208,87,Low,Karnataka
+07-07-2024,Bagalkot,1848,232,62,Low,Karnataka
+07-07-2024,Vijayapura,1409,222,73,Low,Karnataka
+07-07-2024,Dharwad,1400,94,43,Moderate,Karnataka
+07-07-2024,Haveri,725,170,21,Low,Karnataka
+07-07-2024,Gadag,794,17,68,High,Karnataka
+07-07-2024,Uttara Kannada,1798,268,17,Low,Karnataka
+07-07-2024,Chamarajanagar,1176,51,12,High,Karnataka
+07-07-2024,Ramanagara,862,42,38,High,Karnataka
+07-07-2024,Chikkamagaluru,1326,37,79,High,Karnataka
+07-07-2024,Dakshina Kannada,351,16,10,High,Karnataka
+14-07-2024,Bengaluru Urban,862,16,53,High,Karnataka
+14-07-2024,Bengaluru Rural,1538,73,76,Moderate,Karnataka
+14-07-2024,Mysuru,1147,88,87,Moderate,Karnataka
+14-07-2024,Mandya,333,116,46,Moderate,Karnataka
+14-07-2024,Tumakuru,191,31,10,High,Karnataka
+14-07-2024,Kolar,1810,42,24,High,Karnataka
+14-07-2024,Chikkaballapur,1548,60,5,High,Karnataka
+14-07-2024,Hassan,616,166,1,Low,Karnataka
+14-07-2024,Kodagu,1467,258,28,Low,Karnataka
+14-07-2024,Mangaluru,195,158,32,Low,Karnataka
+14-07-2024,Udupi,689,157,49,Low,Karnataka
+14-07-2024,Shivamogga,1768,19,70,High,Karnataka
+14-07-2024,Davangere,1550,127,54,Moderate,Karnataka
+14-07-2024,Chitradurga,1500,250,23,Low,Karnataka
+14-07-2024,Ballari,1205,24,31,High,Karnataka
+14-07-2024,Koppal,1031,277,30,Low,Karnataka
+14-07-2024,Raichur,1568,84,56,Moderate,Karnataka
+14-07-2024,Yadgir,877,18,15,High,Karnataka
+14-07-2024,Kalaburagi,648,209,35,Low,Karnataka
+14-07-2024,Bidar,266,261,59,Low,Karnataka
+14-07-2024,Belagavi,1760,155,21,Low,Karnataka
+14-07-2024,Bagalkot,308,267,24,Low,Karnataka
+14-07-2024,Vijayapura,1742,130,49,Moderate,Karnataka
+14-07-2024,Dharwad,554,283,5,Low,Karnataka
+14-07-2024,Haveri,1561,123,16,Moderate,Karnataka
+14-07-2024,Gadag,1763,152,84,Low,Karnataka
+14-07-2024,Uttara Kannada,435,215,8,Low,Karnataka
+14-07-2024,Chamarajanagar,1890,134,74,Moderate,Karnataka
+14-07-2024,Ramanagara,1001,279,86,Low,Karnataka
+14-07-2024,Chikkamagaluru,885,192,42,Low,Karnataka
+14-07-2024,Dakshina Kannada,1585,199,63,Low,Karnataka
+21-07-2024,Bengaluru Urban,861,122,49,Moderate,Karnataka
+21-07-2024,Bengaluru Rural,1415,112,56,Moderate,Karnataka
+21-07-2024,Mysuru,433,168,91,Low,Karnataka
+21-07-2024,Mandya,513,217,18,Low,Karnataka
+21-07-2024,Tumakuru,1790,263,70,Low,Karnataka
+21-07-2024,Kolar,1499,150,46,Moderate,Karnataka
+21-07-2024,Chikkaballapur,1728,273,76,Low,Karnataka
+21-07-2024,Hassan,1803,52,61,High,Karnataka
+21-07-2024,Kodagu,1268,286,23,Low,Karnataka
+21-07-2024,Mangaluru,1258,5,18,High,Karnataka
+21-07-2024,Udupi,1522,138,28,Moderate,Karnataka
+21-07-2024,Shivamogga,390,215,98,Low,Karnataka
+21-07-2024,Davangere,998,250,81,Low,Karnataka
+21-07-2024,Chitradurga,858,276,7,Low,Karnataka
+21-07-2024,Ballari,616,186,63,Low,Karnataka
+21-07-2024,Koppal,935,18,31,High,Karnataka
+21-07-2024,Raichur,1864,208,67,Low,Karnataka
+21-07-2024,Yadgir,1908,293,53,Low,Karnataka
+21-07-2024,Kalaburagi,1216,101,8,Moderate,Karnataka
+21-07-2024,Bidar,597,262,92,Low,Karnataka
+21-07-2024,Belagavi,1032,121,89,Moderate,Karnataka
+21-07-2024,Bagalkot,432,212,36,Low,Karnataka
+21-07-2024,Vijayapura,511,256,5,Low,Karnataka
+21-07-2024,Dharwad,761,262,55,Low,Karnataka
+21-07-2024,Haveri,980,231,69,Low,Karnataka
+21-07-2024,Gadag,1903,258,91,Low,Karnataka
+21-07-2024,Uttara Kannada,1027,175,44,Low,Karnataka
+21-07-2024,Chamarajanagar,860,179,74,Low,Karnataka
+21-07-2024,Ramanagara,594,4,60,High,Karnataka
+21-07-2024,Chikkamagaluru,425,236,66,Low,Karnataka
+21-07-2024,Dakshina Kannada,560,214,97,Low,Karnataka
+28-07-2024,Bengaluru Urban,904,262,73,Low,Karnataka
+28-07-2024,Bengaluru Rural,1748,133,34,Moderate,Karnataka
+28-07-2024,Mysuru,440,145,78,Moderate,Karnataka
+28-07-2024,Mandya,594,284,32,Low,Karnataka
+28-07-2024,Tumakuru,407,225,71,Low,Karnataka
+28-07-2024,Kolar,956,21,14,High,Karnataka
+28-07-2024,Chikkaballapur,537,165,71,Low,Karnataka
+28-07-2024,Hassan,789,188,29,Low,Karnataka
+28-07-2024,Kodagu,316,78,37,Moderate,Karnataka
+28-07-2024,Mangaluru,905,117,70,Moderate,Karnataka
+28-07-2024,Udupi,708,21,73,High,Karnataka
+28-07-2024,Shivamogga,158,129,64,Moderate,Karnataka
+28-07-2024,Davangere,240,58,16,High,Karnataka
+28-07-2024,Chitradurga,1568,195,14,Low,Karnataka
+28-07-2024,Ballari,1192,201,60,Low,Karnataka
+28-07-2024,Koppal,1244,254,60,Low,Karnataka
+28-07-2024,Raichur,1096,249,86,Low,Karnataka
+28-07-2024,Yadgir,479,260,58,Low,Karnataka
+28-07-2024,Kalaburagi,1077,288,12,Low,Karnataka
+28-07-2024,Bidar,319,297,28,Low,Karnataka
+28-07-2024,Belagavi,519,225,62,Low,Karnataka
+28-07-2024,Bagalkot,887,170,25,Low,Karnataka
+28-07-2024,Vijayapura,548,189,4,Low,Karnataka
+28-07-2024,Dharwad,1215,156,79,Low,Karnataka
+28-07-2024,Haveri,928,145,60,Moderate,Karnataka
+28-07-2024,Gadag,539,126,28,Moderate,Karnataka
+28-07-2024,Uttara Kannada,752,131,26,Moderate,Karnataka
+28-07-2024,Chamarajanagar,1055,256,24,Low,Karnataka
+28-07-2024,Ramanagara,360,32,57,High,Karnataka
+28-07-2024,Chikkamagaluru,1008,58,17,High,Karnataka
+28-07-2024,Dakshina Kannada,498,163,63,Low,Karnataka
+04-08-2024,Bengaluru Urban,710,293,13,Low,Karnataka
+04-08-2024,Bengaluru Rural,336,198,16,Low,Karnataka
+04-08-2024,Mysuru,1865,37,67,High,Karnataka
+04-08-2024,Mandya,1532,123,53,Moderate,Karnataka
+04-08-2024,Tumakuru,671,123,63,Moderate,Karnataka
+04-08-2024,Kolar,204,65,86,Moderate,Karnataka
+04-08-2024,Chikkaballapur,567,12,38,High,Karnataka
+04-08-2024,Hassan,1340,32,33,High,Karnataka
+04-08-2024,Kodagu,542,222,14,Low,Karnataka
+04-08-2024,Mangaluru,1092,195,64,Low,Karnataka
+04-08-2024,Udupi,715,166,33,Low,Karnataka
+04-08-2024,Shivamogga,1135,225,1,Low,Karnataka
+04-08-2024,Davangere,501,272,54,Low,Karnataka
+04-08-2024,Chitradurga,1902,23,75,High,Karnataka
+04-08-2024,Ballari,1334,266,56,Low,Karnataka
+04-08-2024,Koppal,1068,294,28,Low,Karnataka
+04-08-2024,Raichur,939,68,79,Moderate,Karnataka
+04-08-2024,Yadgir,255,79,44,Moderate,Karnataka
+04-08-2024,Kalaburagi,1269,240,62,Low,Karnataka
+04-08-2024,Bidar,523,58,55,High,Karnataka
+04-08-2024,Belagavi,1834,148,98,Moderate,Karnataka
+04-08-2024,Bagalkot,838,169,51,Low,Karnataka
+04-08-2024,Vijayapura,371,198,74,Low,Karnataka
+04-08-2024,Dharwad,507,24,34,High,Karnataka
+04-08-2024,Haveri,1139,10,30,High,Karnataka
+04-08-2024,Gadag,408,278,7,Low,Karnataka
+04-08-2024,Uttara Kannada,1208,277,21,Low,Karnataka
+04-08-2024,Chamarajanagar,1638,285,94,Low,Karnataka
+04-08-2024,Ramanagara,992,33,59,High,Karnataka
+04-08-2024,Chikkamagaluru,1075,162,75,Low,Karnataka
+04-08-2024,Dakshina Kannada,1910,126,29,Moderate,Karnataka
+11-08-2024,Bengaluru Urban,1642,82,60,Moderate,Karnataka
+11-08-2024,Bengaluru Rural,1109,132,66,Moderate,Karnataka
+11-08-2024,Mysuru,721,225,52,Low,Karnataka
+11-08-2024,Mandya,1781,92,22,Moderate,Karnataka
+11-08-2024,Tumakuru,1938,133,86,Moderate,Karnataka
+11-08-2024,Kolar,494,117,21,Moderate,Karnataka
+11-08-2024,Chikkaballapur,933,40,41,High,Karnataka
+11-08-2024,Hassan,589,299,34,Low,Karnataka
+11-08-2024,Kodagu,1022,111,50,Moderate,Karnataka
+11-08-2024,Mangaluru,820,197,3,Low,Karnataka
+11-08-2024,Udupi,308,6,95,High,Karnataka
+11-08-2024,Shivamogga,683,299,93,Low,Karnataka
+11-08-2024,Davangere,1025,58,15,High,Karnataka
+11-08-2024,Chitradurga,1175,205,74,Low,Karnataka
+11-08-2024,Ballari,410,127,0,Moderate,Karnataka
+11-08-2024,Koppal,256,264,53,Low,Karnataka
+11-08-2024,Raichur,1171,111,61,Moderate,Karnataka
+11-08-2024,Yadgir,1683,70,32,Moderate,Karnataka
+11-08-2024,Kalaburagi,1412,295,8,Low,Karnataka
+11-08-2024,Bidar,1122,245,39,Low,Karnataka
+11-08-2024,Belagavi,1039,275,54,Low,Karnataka
+11-08-2024,Bagalkot,1297,162,46,Low,Karnataka
+11-08-2024,Vijayapura,1475,37,84,High,Karnataka
+11-08-2024,Dharwad,665,97,54,Moderate,Karnataka
+11-08-2024,Haveri,1499,235,6,Low,Karnataka
+11-08-2024,Gadag,1459,214,11,Low,Karnataka
+11-08-2024,Uttara Kannada,1143,52,87,High,Karnataka
+11-08-2024,Chamarajanagar,1518,150,88,Moderate,Karnataka
+11-08-2024,Ramanagara,435,293,42,Low,Karnataka
+11-08-2024,Chikkamagaluru,1482,239,25,Low,Karnataka
+11-08-2024,Dakshina Kannada,638,17,30,High,Karnataka
+18-08-2024,Bengaluru Urban,1449,287,11,Low,Karnataka
+18-08-2024,Bengaluru Rural,948,165,42,Low,Karnataka
+18-08-2024,Mysuru,687,202,96,Low,Karnataka
+18-08-2024,Mandya,1795,21,24,High,Karnataka
+18-08-2024,Tumakuru,1697,82,65,Moderate,Karnataka
+18-08-2024,Kolar,1234,86,88,Moderate,Karnataka
+18-08-2024,Chikkaballapur,1875,232,49,Low,Karnataka
+18-08-2024,Hassan,1267,278,66,Low,Karnataka
+18-08-2024,Kodagu,215,280,65,Low,Karnataka
+18-08-2024,Mangaluru,341,272,41,Low,Karnataka
+18-08-2024,Udupi,1189,53,90,High,Karnataka
+18-08-2024,Shivamogga,690,162,73,Low,Karnataka
+18-08-2024,Davangere,1589,238,25,Low,Karnataka
+18-08-2024,Chitradurga,1317,239,94,Low,Karnataka
+18-08-2024,Ballari,1051,8,73,High,Karnataka
+18-08-2024,Koppal,1303,125,84,Moderate,Karnataka
+18-08-2024,Raichur,936,83,44,Moderate,Karnataka
+18-08-2024,Yadgir,1385,20,81,High,Karnataka
+18-08-2024,Kalaburagi,1107,158,28,Low,Karnataka
+18-08-2024,Bidar,815,93,91,Moderate,Karnataka
+18-08-2024,Belagavi,1949,153,62,Low,Karnataka
+18-08-2024,Bagalkot,1401,44,84,High,Karnataka
+18-08-2024,Vijayapura,507,230,36,Low,Karnataka
+18-08-2024,Dharwad,941,294,20,Low,Karnataka
+18-08-2024,Haveri,693,178,89,Low,Karnataka
+18-08-2024,Gadag,158,235,73,Low,Karnataka
+18-08-2024,Uttara Kannada,1090,163,81,Low,Karnataka
+18-08-2024,Chamarajanagar,1813,60,15,High,Karnataka
+18-08-2024,Ramanagara,1845,164,45,Low,Karnataka
+18-08-2024,Chikkamagaluru,1892,144,2,Moderate,Karnataka
+18-08-2024,Dakshina Kannada,1205,44,78,High,Karnataka
+25-08-2024,Bengaluru Urban,1908,140,8,Moderate,Karnataka
+25-08-2024,Bengaluru Rural,1065,146,97,Moderate,Karnataka
+25-08-2024,Mysuru,1478,267,5,Low,Karnataka
+25-08-2024,Mandya,818,221,93,Low,Karnataka
+25-08-2024,Tumakuru,796,230,21,Low,Karnataka
+25-08-2024,Kolar,536,73,58,Moderate,Karnataka
+25-08-2024,Chikkaballapur,1701,133,48,Moderate,Karnataka
+25-08-2024,Hassan,175,192,96,Low,Karnataka
+25-08-2024,Kodagu,1492,160,40,Low,Karnataka
+25-08-2024,Mangaluru,312,260,99,Low,Karnataka
+25-08-2024,Udupi,1530,176,9,Low,Karnataka
+25-08-2024,Shivamogga,1582,186,66,Low,Karnataka
+25-08-2024,Davangere,274,54,29,High,Karnataka
+25-08-2024,Chitradurga,469,158,79,Low,Karnataka
+25-08-2024,Ballari,388,133,62,Moderate,Karnataka
+25-08-2024,Koppal,1187,45,1,High,Karnataka
+25-08-2024,Raichur,1189,167,13,Low,Karnataka
+25-08-2024,Yadgir,298,198,39,Low,Karnataka
+25-08-2024,Kalaburagi,912,245,95,Low,Karnataka
+25-08-2024,Bidar,425,13,12,High,Karnataka
+25-08-2024,Belagavi,480,199,89,Low,Karnataka
+25-08-2024,Bagalkot,798,120,49,Moderate,Karnataka
+25-08-2024,Vijayapura,828,45,21,High,Karnataka
+25-08-2024,Dharwad,938,133,1,Moderate,Karnataka
+25-08-2024,Haveri,1083,3,81,High,Karnataka
+25-08-2024,Gadag,1102,124,45,Moderate,Karnataka
+25-08-2024,Uttara Kannada,1003,58,18,High,Karnataka
+25-08-2024,Chamarajanagar,1470,218,38,Low,Karnataka
+25-08-2024,Ramanagara,530,154,97,Low,Karnataka
+25-08-2024,Chikkamagaluru,587,143,35,Moderate,Karnataka
+25-08-2024,Dakshina Kannada,1201,226,96,Low,Karnataka
+01-09-2024,Bengaluru Urban,1028,237,27,Low,Karnataka
+01-09-2024,Bengaluru Rural,1493,88,1,Moderate,Karnataka
+01-09-2024,Mysuru,1831,277,81,Low,Karnataka
+01-09-2024,Mandya,874,160,48,Low,Karnataka
+01-09-2024,Tumakuru,178,93,50,Moderate,Karnataka
+01-09-2024,Kolar,1941,253,46,Low,Karnataka
+01-09-2024,Chikkaballapur,1256,236,56,Low,Karnataka
+01-09-2024,Hassan,1806,211,60,Low,Karnataka
+01-09-2024,Kodagu,1140,285,45,Low,Karnataka
+01-09-2024,Mangaluru,217,96,54,Moderate,Karnataka
+01-09-2024,Udupi,607,285,17,Low,Karnataka
+01-09-2024,Shivamogga,1389,168,50,Low,Karnataka
+01-09-2024,Davangere,376,132,79,Moderate,Karnataka
+01-09-2024,Chitradurga,1858,213,22,Low,Karnataka
+01-09-2024,Ballari,542,144,93,Moderate,Karnataka
+01-09-2024,Koppal,1845,174,53,Low,Karnataka
+01-09-2024,Raichur,986,299,55,Low,Karnataka
+01-09-2024,Yadgir,346,242,89,Low,Karnataka
+01-09-2024,Kalaburagi,185,18,5,High,Karnataka
+01-09-2024,Bidar,1595,78,62,Moderate,Karnataka
+01-09-2024,Belagavi,772,64,91,Moderate,Karnataka
+01-09-2024,Bagalkot,1588,134,30,Moderate,Karnataka
+01-09-2024,Vijayapura,550,244,17,Low,Karnataka
+01-09-2024,Dharwad,1067,253,9,Low,Karnataka
+01-09-2024,Haveri,1002,12,10,High,Karnataka
+01-09-2024,Gadag,692,95,11,Moderate,Karnataka
+01-09-2024,Uttara Kannada,1855,241,35,Low,Karnataka
+01-09-2024,Chamarajanagar,765,80,54,Moderate,Karnataka
+01-09-2024,Ramanagara,1251,46,95,High,Karnataka
+01-09-2024,Chikkamagaluru,1166,106,23,Moderate,Karnataka
+01-09-2024,Dakshina Kannada,932,17,45,High,Karnataka
+08-09-2024,Bengaluru Urban,670,192,72,Low,Karnataka
+08-09-2024,Bengaluru Rural,437,86,53,Moderate,Karnataka
+08-09-2024,Mysuru,1819,124,15,Moderate,Karnataka
+08-09-2024,Mandya,741,32,61,High,Karnataka
+08-09-2024,Tumakuru,1547,0,54,High,Karnataka
+08-09-2024,Kolar,946,155,32,Low,Karnataka
+08-09-2024,Chikkaballapur,784,18,99,High,Karnataka
+08-09-2024,Hassan,1875,229,66,Low,Karnataka
+08-09-2024,Kodagu,1293,247,48,Low,Karnataka
+08-09-2024,Mangaluru,1732,154,4,Low,Karnataka
+08-09-2024,Udupi,807,295,41,Low,Karnataka
+08-09-2024,Shivamogga,1737,70,43,Moderate,Karnataka
+08-09-2024,Davangere,391,24,69,High,Karnataka
+08-09-2024,Chitradurga,1316,273,11,Low,Karnataka
+08-09-2024,Ballari,877,113,44,Moderate,Karnataka
+08-09-2024,Koppal,369,42,98,High,Karnataka
+08-09-2024,Raichur,1420,152,54,Low,Karnataka
+08-09-2024,Yadgir,1739,280,42,Low,Karnataka
+08-09-2024,Kalaburagi,205,39,0,High,Karnataka
+08-09-2024,Bidar,1191,209,15,Low,Karnataka
+08-09-2024,Belagavi,1261,60,56,High,Karnataka
+08-09-2024,Bagalkot,1475,17,49,High,Karnataka
+08-09-2024,Vijayapura,1746,223,68,Low,Karnataka
+08-09-2024,Dharwad,1426,285,7,Low,Karnataka
+08-09-2024,Haveri,1084,293,17,Low,Karnataka
+08-09-2024,Gadag,1087,31,17,High,Karnataka
+08-09-2024,Uttara Kannada,1601,19,37,High,Karnataka
+08-09-2024,Chamarajanagar,955,248,37,Low,Karnataka
+08-09-2024,Ramanagara,1768,173,93,Low,Karnataka
+08-09-2024,Chikkamagaluru,510,271,22,Low,Karnataka
+08-09-2024,Dakshina Kannada,1926,263,17,Low,Karnataka
+15-09-2024,Bengaluru Urban,290,136,14,Moderate,Karnataka
+15-09-2024,Bengaluru Rural,507,182,7,Low,Karnataka
+15-09-2024,Mysuru,1764,285,71,Low,Karnataka
+15-09-2024,Mandya,402,181,64,Low,Karnataka
+15-09-2024,Tumakuru,1627,122,83,Moderate,Karnataka
+15-09-2024,Kolar,738,30,97,High,Karnataka
+15-09-2024,Chikkaballapur,851,80,52,Moderate,Karnataka
+15-09-2024,Hassan,1169,274,37,Low,Karnataka
+15-09-2024,Kodagu,1087,177,43,Low,Karnataka
+15-09-2024,Mangaluru,1900,7,80,High,Karnataka
+15-09-2024,Udupi,1537,241,77,Low,Karnataka
+15-09-2024,Shivamogga,1052,278,79,Low,Karnataka
+15-09-2024,Davangere,833,258,71,Low,Karnataka
+15-09-2024,Chitradurga,218,223,99,Low,Karnataka
+15-09-2024,Ballari,1662,261,8,Low,Karnataka
+15-09-2024,Koppal,1491,162,96,Low,Karnataka
+15-09-2024,Raichur,520,241,63,Low,Karnataka
+15-09-2024,Yadgir,985,190,18,Low,Karnataka
+15-09-2024,Kalaburagi,1877,38,53,High,Karnataka
+15-09-2024,Bidar,1730,120,74,Moderate,Karnataka
+15-09-2024,Belagavi,302,94,61,Moderate,Karnataka
+15-09-2024,Bagalkot,1878,189,73,Low,Karnataka
+15-09-2024,Vijayapura,473,83,13,Moderate,Karnataka
+15-09-2024,Dharwad,799,146,8,Moderate,Karnataka
+15-09-2024,Haveri,1502,92,26,Moderate,Karnataka
+15-09-2024,Gadag,1868,103,69,Moderate,Karnataka
+15-09-2024,Uttara Kannada,415,179,44,Low,Karnataka
+15-09-2024,Chamarajanagar,369,196,96,Low,Karnataka
+15-09-2024,Ramanagara,1473,234,44,Low,Karnataka
+15-09-2024,Chikkamagaluru,1948,204,26,Low,Karnataka
+15-09-2024,Dakshina Kannada,323,181,96,Low,Karnataka
+22-09-2024,Bengaluru Urban,477,236,8,Low,Karnataka
+22-09-2024,Bengaluru Rural,1675,124,44,Moderate,Karnataka
+22-09-2024,Mysuru,302,87,27,Moderate,Karnataka
+22-09-2024,Mandya,428,57,80,High,Karnataka
+22-09-2024,Tumakuru,343,74,19,Moderate,Karnataka
+22-09-2024,Kolar,573,192,91,Low,Karnataka
+22-09-2024,Chikkaballapur,236,163,22,Low,Karnataka
+22-09-2024,Hassan,815,196,41,Low,Karnataka
+22-09-2024,Kodagu,1900,240,70,Low,Karnataka
+22-09-2024,Mangaluru,1724,167,64,Low,Karnataka
+22-09-2024,Udupi,1658,40,13,High,Karnataka
+22-09-2024,Shivamogga,634,210,96,Low,Karnataka
+22-09-2024,Davangere,422,260,10,Low,Karnataka
+22-09-2024,Chitradurga,1496,157,37,Low,Karnataka
+22-09-2024,Ballari,1643,42,14,High,Karnataka
+22-09-2024,Koppal,686,248,80,Low,Karnataka
+22-09-2024,Raichur,666,61,39,Moderate,Karnataka
+22-09-2024,Yadgir,1447,177,37,Low,Karnataka
+22-09-2024,Kalaburagi,390,291,0,Low,Karnataka
+22-09-2024,Bidar,1389,246,41,Low,Karnataka
+22-09-2024,Belagavi,421,286,57,Low,Karnataka
+22-09-2024,Bagalkot,598,203,67,Low,Karnataka
+22-09-2024,Vijayapura,633,92,98,Moderate,Karnataka
+22-09-2024,Dharwad,1169,225,88,Low,Karnataka
+22-09-2024,Haveri,746,210,53,Low,Karnataka
+22-09-2024,Gadag,667,272,72,Low,Karnataka
+22-09-2024,Uttara Kannada,694,22,31,High,Karnataka
+22-09-2024,Chamarajanagar,1528,92,96,Moderate,Karnataka
+22-09-2024,Ramanagara,1864,94,95,Moderate,Karnataka
+22-09-2024,Chikkamagaluru,1402,197,14,Low,Karnataka
+22-09-2024,Dakshina Kannada,1411,197,96,Low,Karnataka
+29-09-2024,Bengaluru Urban,1128,119,87,Moderate,Karnataka
+29-09-2024,Bengaluru Rural,1348,160,5,Low,Karnataka
+29-09-2024,Mysuru,1715,45,49,High,Karnataka
+29-09-2024,Mandya,1468,280,30,Low,Karnataka
+29-09-2024,Tumakuru,261,6,22,High,Karnataka
+29-09-2024,Kolar,728,294,98,Low,Karnataka
+29-09-2024,Chikkaballapur,636,155,12,Low,Karnataka
+29-09-2024,Hassan,1112,247,7,Low,Karnataka
+29-09-2024,Kodagu,1529,82,0,Moderate,Karnataka
+29-09-2024,Mangaluru,586,203,8,Low,Karnataka
+29-09-2024,Udupi,1251,44,84,High,Karnataka
+29-09-2024,Shivamogga,382,65,7,Moderate,Karnataka
+29-09-2024,Davangere,958,32,95,High,Karnataka
+29-09-2024,Chitradurga,1672,18,2,High,Karnataka
+29-09-2024,Ballari,1713,186,41,Low,Karnataka
+29-09-2024,Koppal,401,42,38,High,Karnataka
+29-09-2024,Raichur,1050,78,26,Moderate,Karnataka
+29-09-2024,Yadgir,1026,232,38,Low,Karnataka
+29-09-2024,Kalaburagi,1703,104,8,Moderate,Karnataka
+29-09-2024,Bidar,901,188,25,Low,Karnataka
+29-09-2024,Belagavi,1790,78,91,Moderate,Karnataka
+29-09-2024,Bagalkot,671,26,4,High,Karnataka
+29-09-2024,Vijayapura,181,298,3,Low,Karnataka
+29-09-2024,Dharwad,1648,203,73,Low,Karnataka
+29-09-2024,Haveri,1490,152,71,Low,Karnataka
+29-09-2024,Gadag,561,276,1,Low,Karnataka
+29-09-2024,Uttara Kannada,1328,25,60,High,Karnataka
+29-09-2024,Chamarajanagar,169,146,3,Moderate,Karnataka
+29-09-2024,Ramanagara,435,182,58,Low,Karnataka
+29-09-2024,Chikkamagaluru,355,61,90,Moderate,Karnataka
+29-09-2024,Dakshina Kannada,588,144,54,Moderate,Karnataka
+06-10-2024,Bengaluru Urban,339,80,92,Moderate,Karnataka
+06-10-2024,Bengaluru Rural,1637,196,39,Low,Karnataka
+06-10-2024,Mysuru,228,5,20,High,Karnataka
+06-10-2024,Mandya,1474,60,92,High,Karnataka
+06-10-2024,Tumakuru,1885,245,57,Low,Karnataka
+06-10-2024,Kolar,154,175,0,Low,Karnataka
+06-10-2024,Chikkaballapur,853,76,53,Moderate,Karnataka
+06-10-2024,Hassan,1291,255,16,Low,Karnataka
+06-10-2024,Kodagu,1469,267,64,Low,Karnataka
+06-10-2024,Mangaluru,1340,62,42,Moderate,Karnataka
+06-10-2024,Udupi,1280,145,68,Moderate,Karnataka
+06-10-2024,Shivamogga,1367,137,0,Moderate,Karnataka
+06-10-2024,Davangere,487,47,85,High,Karnataka
+06-10-2024,Chitradurga,1182,286,9,Low,Karnataka
+06-10-2024,Ballari,787,196,25,Low,Karnataka
+06-10-2024,Koppal,262,191,52,Low,Karnataka
+06-10-2024,Raichur,1679,11,84,High,Karnataka
+06-10-2024,Yadgir,1744,50,19,High,Karnataka
+06-10-2024,Kalaburagi,1701,138,49,Moderate,Karnataka
+06-10-2024,Bidar,1863,196,67,Low,Karnataka
+06-10-2024,Belagavi,1561,142,60,Moderate,Karnataka
+06-10-2024,Bagalkot,1734,178,98,Low,Karnataka
+06-10-2024,Vijayapura,1671,268,39,Low,Karnataka
+06-10-2024,Dharwad,642,152,15,Low,Karnataka
+06-10-2024,Haveri,1128,57,99,High,Karnataka
+06-10-2024,Gadag,1022,194,91,Low,Karnataka
+06-10-2024,Uttara Kannada,601,239,9,Low,Karnataka
+06-10-2024,Chamarajanagar,1825,180,17,Low,Karnataka
+06-10-2024,Ramanagara,1829,179,81,Low,Karnataka
+06-10-2024,Chikkamagaluru,1175,115,18,Moderate,Karnataka
+06-10-2024,Dakshina Kannada,627,208,31,Low,Karnataka
+13-10-2024,Bengaluru Urban,1190,55,91,High,Karnataka
+13-10-2024,Bengaluru Rural,1172,27,28,High,Karnataka
+13-10-2024,Mysuru,1868,66,23,Moderate,Karnataka
+13-10-2024,Mandya,1030,7,32,High,Karnataka
+13-10-2024,Tumakuru,1149,189,6,Low,Karnataka
+13-10-2024,Kolar,1907,285,17,Low,Karnataka
+13-10-2024,Chikkaballapur,1512,75,56,Moderate,Karnataka
+13-10-2024,Hassan,1567,128,80,Moderate,Karnataka
+13-10-2024,Kodagu,387,157,52,Low,Karnataka
+13-10-2024,Mangaluru,792,200,89,Low,Karnataka
+13-10-2024,Udupi,334,133,49,Moderate,Karnataka
+13-10-2024,Shivamogga,522,29,14,High,Karnataka
+13-10-2024,Davangere,1702,196,32,Low,Karnataka
+13-10-2024,Chitradurga,693,256,94,Low,Karnataka
+13-10-2024,Ballari,1595,93,62,Moderate,Karnataka
+13-10-2024,Koppal,264,91,35,Moderate,Karnataka
+13-10-2024,Raichur,210,198,70,Low,Karnataka
+13-10-2024,Yadgir,1128,246,91,Low,Karnataka
+13-10-2024,Kalaburagi,1343,5,53,High,Karnataka
+13-10-2024,Bidar,261,140,6,Moderate,Karnataka
+13-10-2024,Belagavi,1606,79,16,Moderate,Karnataka
+13-10-2024,Bagalkot,1512,291,49,Low,Karnataka
+13-10-2024,Vijayapura,1416,143,78,Moderate,Karnataka
+13-10-2024,Dharwad,1124,13,98,High,Karnataka
+13-10-2024,Haveri,459,198,86,Low,Karnataka
+13-10-2024,Gadag,338,201,45,Low,Karnataka
+13-10-2024,Uttara Kannada,386,24,18,High,Karnataka
+13-10-2024,Chamarajanagar,741,69,3,Moderate,Karnataka
+13-10-2024,Ramanagara,800,182,48,Low,Karnataka
+13-10-2024,Chikkamagaluru,1485,98,99,Moderate,Karnataka
+13-10-2024,Dakshina Kannada,898,263,27,Low,Karnataka
+20-10-2024,Bengaluru Urban,1876,13,91,High,Karnataka
+20-10-2024,Bengaluru Rural,914,266,61,Low,Karnataka
+20-10-2024,Mysuru,946,168,36,Low,Karnataka
+20-10-2024,Mandya,1547,265,12,Low,Karnataka
+20-10-2024,Tumakuru,886,21,2,High,Karnataka
+20-10-2024,Kolar,433,149,47,Moderate,Karnataka
+20-10-2024,Chikkaballapur,578,280,60,Low,Karnataka
+20-10-2024,Hassan,607,90,18,Moderate,Karnataka
+20-10-2024,Kodagu,632,130,38,Moderate,Karnataka
+20-10-2024,Mangaluru,1587,27,63,High,Karnataka
+20-10-2024,Udupi,1735,139,13,Moderate,Karnataka
+20-10-2024,Shivamogga,1601,205,64,Low,Karnataka
+20-10-2024,Davangere,1414,66,72,Moderate,Karnataka
+20-10-2024,Chitradurga,375,147,54,Moderate,Karnataka
+20-10-2024,Ballari,287,53,50,High,Karnataka
+20-10-2024,Koppal,684,62,65,Moderate,Karnataka
+20-10-2024,Raichur,1854,209,69,Low,Karnataka
+20-10-2024,Yadgir,197,144,81,Moderate,Karnataka
+20-10-2024,Kalaburagi,903,209,57,Low,Karnataka
+20-10-2024,Bidar,649,26,2,High,Karnataka
+20-10-2024,Belagavi,1565,295,90,Low,Karnataka
+20-10-2024,Bagalkot,1173,11,51,High,Karnataka
+20-10-2024,Vijayapura,1546,257,46,Low,Karnataka
+20-10-2024,Dharwad,625,81,42,Moderate,Karnataka
+20-10-2024,Haveri,1752,72,21,Moderate,Karnataka
+20-10-2024,Gadag,1675,120,5,Moderate,Karnataka
+20-10-2024,Uttara Kannada,365,180,51,Low,Karnataka
+20-10-2024,Chamarajanagar,751,37,68,High,Karnataka
+20-10-2024,Ramanagara,1065,57,46,High,Karnataka
+20-10-2024,Chikkamagaluru,1323,209,24,Low,Karnataka
+20-10-2024,Dakshina Kannada,1476,9,50,High,Karnataka
+27-10-2024,Bengaluru Urban,1888,25,74,High,Karnataka
+27-10-2024,Bengaluru Rural,1366,203,63,Low,Karnataka
+27-10-2024,Mysuru,511,182,73,Low,Karnataka
+27-10-2024,Mandya,260,281,96,Low,Karnataka
+27-10-2024,Tumakuru,640,165,50,Low,Karnataka
+27-10-2024,Kolar,1042,263,39,Low,Karnataka
+27-10-2024,Chikkaballapur,647,270,73,Low,Karnataka
+27-10-2024,Hassan,1232,279,99,Low,Karnataka
+27-10-2024,Kodagu,1507,77,73,Moderate,Karnataka
+27-10-2024,Mangaluru,1087,180,88,Low,Karnataka
+27-10-2024,Udupi,1610,88,73,Moderate,Karnataka
+27-10-2024,Shivamogga,1521,123,97,Moderate,Karnataka
+27-10-2024,Davangere,1617,191,74,Low,Karnataka
+27-10-2024,Chitradurga,188,145,77,Moderate,Karnataka
+27-10-2024,Ballari,1003,149,82,Moderate,Karnataka
+27-10-2024,Koppal,1884,252,48,Low,Karnataka
+27-10-2024,Raichur,1606,268,11,Low,Karnataka
+27-10-2024,Yadgir,485,184,99,Low,Karnataka
+27-10-2024,Kalaburagi,1427,29,93,High,Karnataka
+27-10-2024,Bidar,457,286,71,Low,Karnataka
+27-10-2024,Belagavi,1275,216,71,Low,Karnataka
+27-10-2024,Bagalkot,1752,157,73,Low,Karnataka
+27-10-2024,Vijayapura,354,78,48,Moderate,Karnataka
+27-10-2024,Dharwad,918,118,45,Moderate,Karnataka
+27-10-2024,Haveri,1145,19,50,High,Karnataka
+27-10-2024,Gadag,1685,79,12,Moderate,Karnataka
+27-10-2024,Uttara Kannada,1419,258,36,Low,Karnataka
+27-10-2024,Chamarajanagar,1238,297,70,Low,Karnataka
+27-10-2024,Ramanagara,430,248,63,Low,Karnataka
+27-10-2024,Chikkamagaluru,519,98,78,Moderate,Karnataka
+27-10-2024,Dakshina Kannada,1264,95,99,Moderate,Karnataka
+03-11-2024,Bengaluru Urban,721,263,26,Low,Karnataka
+03-11-2024,Bengaluru Rural,619,133,77,Moderate,Karnataka
+03-11-2024,Mysuru,1218,63,55,Moderate,Karnataka
+03-11-2024,Mandya,1091,36,14,High,Karnataka
+03-11-2024,Tumakuru,154,189,38,Low,Karnataka
+03-11-2024,Kolar,836,76,21,Moderate,Karnataka
+03-11-2024,Chikkaballapur,1322,86,7,Moderate,Karnataka
+03-11-2024,Hassan,1074,186,61,Low,Karnataka
+03-11-2024,Kodagu,1307,283,61,Low,Karnataka
+03-11-2024,Mangaluru,827,232,48,Low,Karnataka
+03-11-2024,Udupi,1348,233,66,Low,Karnataka
+03-11-2024,Shivamogga,1768,286,78,Low,Karnataka
+03-11-2024,Davangere,1823,20,40,High,Karnataka
+03-11-2024,Chitradurga,843,158,96,Low,Karnataka
+03-11-2024,Ballari,650,72,71,Moderate,Karnataka
+03-11-2024,Koppal,384,171,69,Low,Karnataka
+03-11-2024,Raichur,289,223,71,Low,Karnataka
+03-11-2024,Yadgir,1916,38,33,High,Karnataka
+03-11-2024,Kalaburagi,465,292,50,Low,Karnataka
+03-11-2024,Bidar,1784,220,72,Low,Karnataka
+03-11-2024,Belagavi,981,286,63,Low,Karnataka
+03-11-2024,Bagalkot,496,162,45,Low,Karnataka
+03-11-2024,Vijayapura,283,60,76,High,Karnataka
+03-11-2024,Dharwad,855,204,0,Low,Karnataka
+03-11-2024,Haveri,176,145,85,Moderate,Karnataka
+03-11-2024,Gadag,895,217,99,Low,Karnataka
+03-11-2024,Uttara Kannada,1517,208,51,Low,Karnataka
+03-11-2024,Chamarajanagar,262,100,93,Moderate,Karnataka
+03-11-2024,Ramanagara,1736,252,98,Low,Karnataka
+03-11-2024,Chikkamagaluru,619,160,17,Low,Karnataka
+03-11-2024,Dakshina Kannada,295,76,72,Moderate,Karnataka
+10-11-2024,Bengaluru Urban,674,51,53,High,Karnataka
+10-11-2024,Bengaluru Rural,1224,273,83,Low,Karnataka
+10-11-2024,Mysuru,387,58,23,High,Karnataka
+10-11-2024,Mandya,1355,54,36,High,Karnataka
+10-11-2024,Tumakuru,293,287,47,Low,Karnataka
+10-11-2024,Kolar,1542,62,63,Moderate,Karnataka
+10-11-2024,Chikkaballapur,1612,232,44,Low,Karnataka
+10-11-2024,Hassan,1735,87,82,Moderate,Karnataka
+10-11-2024,Kodagu,613,82,55,Moderate,Karnataka
+10-11-2024,Mangaluru,234,151,64,Low,Karnataka
+10-11-2024,Udupi,1157,94,82,Moderate,Karnataka
+10-11-2024,Shivamogga,1886,225,19,Low,Karnataka
+10-11-2024,Davangere,1486,282,88,Low,Karnataka
+10-11-2024,Chitradurga,1144,218,23,Low,Karnataka
+10-11-2024,Ballari,1224,24,54,High,Karnataka
+10-11-2024,Koppal,173,0,37,High,Karnataka
+10-11-2024,Raichur,1720,294,18,Low,Karnataka
+10-11-2024,Yadgir,897,248,10,Low,Karnataka
+10-11-2024,Kalaburagi,1675,15,98,High,Karnataka
+10-11-2024,Bidar,1259,70,88,Moderate,Karnataka
+10-11-2024,Belagavi,172,49,37,High,Karnataka
+10-11-2024,Bagalkot,524,287,23,Low,Karnataka
+10-11-2024,Vijayapura,1430,281,40,Low,Karnataka
+10-11-2024,Dharwad,464,93,24,Moderate,Karnataka
+10-11-2024,Haveri,1636,98,44,Moderate,Karnataka
+10-11-2024,Gadag,1382,267,5,Low,Karnataka
+10-11-2024,Uttara Kannada,1426,281,65,Low,Karnataka
+10-11-2024,Chamarajanagar,539,171,79,Low,Karnataka
+10-11-2024,Ramanagara,526,196,94,Low,Karnataka
+10-11-2024,Chikkamagaluru,1652,270,88,Low,Karnataka
+10-11-2024,Dakshina Kannada,709,265,86,Low,Karnataka
+17-11-2024,Bengaluru Urban,1084,131,9,Moderate,Karnataka
+17-11-2024,Bengaluru Rural,1901,2,5,High,Karnataka
+17-11-2024,Mysuru,1149,267,75,Low,Karnataka
+17-11-2024,Mandya,746,204,6,Low,Karnataka
+17-11-2024,Tumakuru,1833,117,59,Moderate,Karnataka
+17-11-2024,Kolar,1460,220,72,Low,Karnataka
+17-11-2024,Chikkaballapur,265,141,28,Moderate,Karnataka
+17-11-2024,Hassan,392,234,87,Low,Karnataka
+17-11-2024,Kodagu,1256,159,96,Low,Karnataka
+17-11-2024,Mangaluru,1762,217,1,Low,Karnataka
+17-11-2024,Udupi,171,85,88,Moderate,Karnataka
+17-11-2024,Shivamogga,685,94,2,Moderate,Karnataka
+17-11-2024,Davangere,363,3,84,High,Karnataka
+17-11-2024,Chitradurga,1613,185,9,Low,Karnataka
+17-11-2024,Ballari,380,34,12,High,Karnataka
+17-11-2024,Koppal,991,79,72,Moderate,Karnataka
+17-11-2024,Raichur,1848,103,38,Moderate,Karnataka
+17-11-2024,Yadgir,653,84,48,Moderate,Karnataka
+17-11-2024,Kalaburagi,864,258,86,Low,Karnataka
+17-11-2024,Bidar,282,27,69,High,Karnataka
+17-11-2024,Belagavi,441,66,42,Moderate,Karnataka
+17-11-2024,Bagalkot,1376,217,61,Low,Karnataka
+17-11-2024,Vijayapura,1403,46,3,High,Karnataka
+17-11-2024,Dharwad,1481,99,33,Moderate,Karnataka
+17-11-2024,Haveri,219,12,76,High,Karnataka
+17-11-2024,Gadag,702,114,85,Moderate,Karnataka
+17-11-2024,Uttara Kannada,1125,272,96,Low,Karnataka
+17-11-2024,Chamarajanagar,1459,174,39,Low,Karnataka
+17-11-2024,Ramanagara,777,56,93,High,Karnataka
+17-11-2024,Chikkamagaluru,608,19,38,High,Karnataka
+17-11-2024,Dakshina Kannada,1117,135,85,Moderate,Karnataka
+24-11-2024,Bengaluru Urban,979,22,60,High,Karnataka
+24-11-2024,Bengaluru Rural,573,204,5,Low,Karnataka
+24-11-2024,Mysuru,326,73,53,Moderate,Karnataka
+24-11-2024,Mandya,1854,236,46,Low,Karnataka
+24-11-2024,Tumakuru,961,243,15,Low,Karnataka
+24-11-2024,Kolar,975,116,65,Moderate,Karnataka
+24-11-2024,Chikkaballapur,411,49,80,High,Karnataka
+24-11-2024,Hassan,214,223,97,Low,Karnataka
+24-11-2024,Kodagu,1462,294,93,Low,Karnataka
+24-11-2024,Mangaluru,1653,282,25,Low,Karnataka
+24-11-2024,Udupi,290,140,38,Moderate,Karnataka
+24-11-2024,Shivamogga,171,284,37,Low,Karnataka
+24-11-2024,Davangere,331,24,61,High,Karnataka
+24-11-2024,Chitradurga,1334,182,13,Low,Karnataka
+24-11-2024,Ballari,1198,240,73,Low,Karnataka
+24-11-2024,Koppal,363,41,89,High,Karnataka
+24-11-2024,Raichur,1431,60,59,High,Karnataka
+24-11-2024,Yadgir,873,24,97,High,Karnataka
+24-11-2024,Kalaburagi,422,281,41,Low,Karnataka
+24-11-2024,Bidar,1459,80,1,Moderate,Karnataka
+24-11-2024,Belagavi,1724,159,65,Low,Karnataka
+24-11-2024,Bagalkot,1702,161,33,Low,Karnataka
+24-11-2024,Vijayapura,408,275,22,Low,Karnataka
+24-11-2024,Dharwad,589,51,34,High,Karnataka
+24-11-2024,Haveri,1693,8,1,High,Karnataka
+24-11-2024,Gadag,672,154,38,Low,Karnataka
+24-11-2024,Uttara Kannada,855,39,37,High,Karnataka
+24-11-2024,Chamarajanagar,467,8,19,High,Karnataka
+24-11-2024,Ramanagara,741,245,11,Low,Karnataka
+24-11-2024,Chikkamagaluru,1311,12,96,High,Karnataka
+24-11-2024,Dakshina Kannada,886,198,29,Low,Karnataka
+01-12-2024,Bengaluru Urban,1082,109,64,Moderate,Karnataka
+01-12-2024,Bengaluru Rural,1369,197,25,Low,Karnataka
+01-12-2024,Mysuru,230,201,38,Low,Karnataka
+01-12-2024,Mandya,929,153,87,Low,Karnataka
+01-12-2024,Tumakuru,635,103,87,Moderate,Karnataka
+01-12-2024,Kolar,1668,43,42,High,Karnataka
+01-12-2024,Chikkaballapur,752,25,98,High,Karnataka
+01-12-2024,Hassan,1075,277,28,Low,Karnataka
+01-12-2024,Kodagu,1370,187,25,Low,Karnataka
+01-12-2024,Mangaluru,672,238,10,Low,Karnataka
+01-12-2024,Udupi,1115,53,42,High,Karnataka
+01-12-2024,Shivamogga,908,125,88,Moderate,Karnataka
+01-12-2024,Davangere,650,130,30,Moderate,Karnataka
+01-12-2024,Chitradurga,349,6,20,High,Karnataka
+01-12-2024,Ballari,223,106,27,Moderate,Karnataka
+01-12-2024,Koppal,1123,106,36,Moderate,Karnataka
+01-12-2024,Raichur,1862,172,8,Low,Karnataka
+01-12-2024,Yadgir,423,79,76,Moderate,Karnataka
+01-12-2024,Kalaburagi,740,160,9,Low,Karnataka
+01-12-2024,Bidar,1871,23,85,High,Karnataka
+01-12-2024,Belagavi,1226,224,48,Low,Karnataka
+01-12-2024,Bagalkot,1789,96,90,Moderate,Karnataka
+01-12-2024,Vijayapura,1805,118,97,Moderate,Karnataka
+01-12-2024,Dharwad,1752,53,41,High,Karnataka
+01-12-2024,Haveri,1438,224,93,Low,Karnataka
+01-12-2024,Gadag,1925,65,48,Moderate,Karnataka
+01-12-2024,Uttara Kannada,1174,150,79,Moderate,Karnataka
+01-12-2024,Chamarajanagar,788,254,87,Low,Karnataka
+01-12-2024,Ramanagara,893,144,69,Moderate,Karnataka
+01-12-2024,Chikkamagaluru,1433,274,8,Low,Karnataka
+01-12-2024,Dakshina Kannada,1904,202,89,Low,Karnataka
+08-12-2024,Bengaluru Urban,701,218,94,Low,Karnataka
+08-12-2024,Bengaluru Rural,1632,197,45,Low,Karnataka
+08-12-2024,Mysuru,714,242,96,Low,Karnataka
+08-12-2024,Mandya,1428,137,81,Moderate,Karnataka
+08-12-2024,Tumakuru,441,84,87,Moderate,Karnataka
+08-12-2024,Kolar,424,234,34,Low,Karnataka
+08-12-2024,Chikkaballapur,401,287,42,Low,Karnataka
+08-12-2024,Hassan,1465,14,31,High,Karnataka
+08-12-2024,Kodagu,153,24,56,High,Karnataka
+08-12-2024,Mangaluru,1018,5,43,High,Karnataka
+08-12-2024,Udupi,1776,122,91,Moderate,Karnataka
+08-12-2024,Shivamogga,286,187,93,Low,Karnataka
+08-12-2024,Davangere,1529,219,20,Low,Karnataka
+08-12-2024,Chitradurga,1494,186,37,Low,Karnataka
+08-12-2024,Ballari,1600,107,16,Moderate,Karnataka
+08-12-2024,Koppal,1180,242,25,Low,Karnataka
+08-12-2024,Raichur,208,210,10,Low,Karnataka
+08-12-2024,Yadgir,1336,50,0,High,Karnataka
+08-12-2024,Kalaburagi,350,73,60,Moderate,Karnataka
+08-12-2024,Bidar,600,228,86,Low,Karnataka
+08-12-2024,Belagavi,1277,226,76,Low,Karnataka
+08-12-2024,Bagalkot,816,61,46,Moderate,Karnataka
+08-12-2024,Vijayapura,794,16,27,High,Karnataka
+08-12-2024,Dharwad,1817,42,85,High,Karnataka
+08-12-2024,Haveri,1035,229,38,Low,Karnataka
+08-12-2024,Gadag,1035,131,63,Moderate,Karnataka
+08-12-2024,Uttara Kannada,1035,265,21,Low,Karnataka
+08-12-2024,Chamarajanagar,874,52,53,High,Karnataka
+08-12-2024,Ramanagara,494,20,48,High,Karnataka
+08-12-2024,Chikkamagaluru,1560,181,80,Low,Karnataka
+08-12-2024,Dakshina Kannada,1130,283,59,Low,Karnataka
+15-12-2024,Bengaluru Urban,1243,290,36,Low,Karnataka
+15-12-2024,Bengaluru Rural,1930,23,85,High,Karnataka
+15-12-2024,Mysuru,1757,292,68,Low,Karnataka
+15-12-2024,Mandya,1542,183,73,Low,Karnataka
+15-12-2024,Tumakuru,1889,167,16,Low,Karnataka
+15-12-2024,Kolar,1100,286,74,Low,Karnataka
+15-12-2024,Chikkaballapur,554,98,79,Moderate,Karnataka
+15-12-2024,Hassan,1461,259,59,Low,Karnataka
+15-12-2024,Kodagu,1343,160,42,Low,Karnataka
+15-12-2024,Mangaluru,375,134,18,Moderate,Karnataka
+15-12-2024,Udupi,1031,180,97,Low,Karnataka
+15-12-2024,Shivamogga,1147,15,37,High,Karnataka
+15-12-2024,Davangere,1829,136,38,Moderate,Karnataka
+15-12-2024,Chitradurga,1582,53,19,High,Karnataka
+15-12-2024,Ballari,641,278,77,Low,Karnataka
+15-12-2024,Koppal,1484,156,34,Low,Karnataka
+15-12-2024,Raichur,505,142,75,Moderate,Karnataka
+15-12-2024,Yadgir,729,123,33,Moderate,Karnataka
+15-12-2024,Kalaburagi,1722,94,50,Moderate,Karnataka
+15-12-2024,Bidar,1592,18,3,High,Karnataka
+15-12-2024,Belagavi,1580,103,46,Moderate,Karnataka
+15-12-2024,Bagalkot,503,259,75,Low,Karnataka
+15-12-2024,Vijayapura,955,290,84,Low,Karnataka
+15-12-2024,Dharwad,1202,239,49,Low,Karnataka
+15-12-2024,Haveri,1261,31,79,High,Karnataka
+15-12-2024,Gadag,1364,108,2,Moderate,Karnataka
+15-12-2024,Uttara Kannada,858,206,34,Low,Karnataka
+15-12-2024,Chamarajanagar,175,137,57,Moderate,Karnataka
+15-12-2024,Ramanagara,923,271,5,Low,Karnataka
+15-12-2024,Chikkamagaluru,597,80,82,Moderate,Karnataka
+15-12-2024,Dakshina Kannada,1029,162,14,Low,Karnataka
+22-12-2024,Bengaluru Urban,1043,68,85,Moderate,Karnataka
+22-12-2024,Bengaluru Rural,723,229,94,Low,Karnataka
+22-12-2024,Mysuru,455,147,4,Moderate,Karnataka
+22-12-2024,Mandya,1642,110,74,Moderate,Karnataka
+22-12-2024,Tumakuru,1247,56,8,High,Karnataka
+22-12-2024,Kolar,1693,10,37,High,Karnataka
+22-12-2024,Chikkaballapur,536,122,27,Moderate,Karnataka
+22-12-2024,Hassan,1479,153,10,Low,Karnataka
+22-12-2024,Kodagu,1567,30,17,High,Karnataka
+22-12-2024,Mangaluru,1898,173,61,Low,Karnataka
+22-12-2024,Udupi,869,153,0,Low,Karnataka
+22-12-2024,Shivamogga,1112,23,18,High,Karnataka
+22-12-2024,Davangere,1296,53,68,High,Karnataka
+22-12-2024,Chitradurga,1268,78,68,Moderate,Karnataka
+22-12-2024,Ballari,737,117,2,Moderate,Karnataka
+22-12-2024,Koppal,913,135,93,Moderate,Karnataka
+22-12-2024,Raichur,1613,161,93,Low,Karnataka
+22-12-2024,Yadgir,352,119,40,Moderate,Karnataka
+22-12-2024,Kalaburagi,1776,205,51,Low,Karnataka
+22-12-2024,Bidar,1516,265,91,Low,Karnataka
+22-12-2024,Belagavi,711,276,0,Low,Karnataka
+22-12-2024,Bagalkot,1039,146,85,Moderate,Karnataka
+22-12-2024,Vijayapura,1907,39,72,High,Karnataka
+22-12-2024,Dharwad,514,29,58,High,Karnataka
+22-12-2024,Haveri,1674,65,36,Moderate,Karnataka
+22-12-2024,Gadag,1555,212,43,Low,Karnataka
+22-12-2024,Uttara Kannada,727,250,82,Low,Karnataka
+22-12-2024,Chamarajanagar,522,169,84,Low,Karnataka
+22-12-2024,Ramanagara,295,170,85,Low,Karnataka
+22-12-2024,Chikkamagaluru,502,47,92,High,Karnataka
+22-12-2024,Dakshina Kannada,720,155,71,Low,Karnataka
+29-12-2024,Bengaluru Urban,1446,166,74,Low,Karnataka
+29-12-2024,Bengaluru Rural,1409,74,76,Moderate,Karnataka
+29-12-2024,Mysuru,823,110,33,Moderate,Karnataka
+29-12-2024,Mandya,1471,34,96,High,Karnataka
+29-12-2024,Tumakuru,531,31,36,High,Karnataka
+29-12-2024,Kolar,1306,236,97,Low,Karnataka
+29-12-2024,Chikkaballapur,1571,239,61,Low,Karnataka
+29-12-2024,Hassan,1247,218,66,Low,Karnataka
+29-12-2024,Kodagu,1439,102,31,Moderate,Karnataka
+29-12-2024,Mangaluru,1841,225,70,Low,Karnataka
+29-12-2024,Udupi,816,185,82,Low,Karnataka
+29-12-2024,Shivamogga,264,261,91,Low,Karnataka
+29-12-2024,Davangere,1050,296,60,Low,Karnataka
+29-12-2024,Chitradurga,1286,38,62,High,Karnataka
+29-12-2024,Ballari,1945,83,43,Moderate,Karnataka
+29-12-2024,Koppal,1824,39,71,High,Karnataka
+29-12-2024,Raichur,1368,77,5,Moderate,Karnataka
+29-12-2024,Yadgir,1783,204,2,Low,Karnataka
+29-12-2024,Kalaburagi,1366,266,47,Low,Karnataka
+29-12-2024,Bidar,1853,155,74,Low,Karnataka
+29-12-2024,Belagavi,321,167,20,Low,Karnataka
+29-12-2024,Bagalkot,1019,257,37,Low,Karnataka
+29-12-2024,Vijayapura,1944,292,10,Low,Karnataka
+29-12-2024,Dharwad,1511,17,4,High,Karnataka
+29-12-2024,Haveri,1520,261,97,Low,Karnataka
+29-12-2024,Gadag,292,260,54,Low,Karnataka
+29-12-2024,Uttara Kannada,1050,135,37,Moderate,Karnataka
+29-12-2024,Chamarajanagar,291,254,77,Low,Karnataka
+29-12-2024,Ramanagara,993,36,78,High,Karnataka
+29-12-2024,Chikkamagaluru,1481,5,25,High,Karnataka
+29-12-2024,Dakshina Kannada,531,120,99,Moderate,Karnataka
