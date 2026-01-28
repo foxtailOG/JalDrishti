@@ -284,7 +284,8 @@ export function SeasonalDemandBar() {
   useEffect(() => {
     const fetchSeasonal = async () => {
       const { data: rows, error } = await supabase
-        .from("water_consumption")
+        .from("water_consumption_analytics")
+
         .select("season, weekly_consumption");
 
       if (error || !rows) return setLoading(false);

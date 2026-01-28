@@ -8,7 +8,12 @@ import { Brain, TrendingUp, MapPin, Activity } from "lucide-react";
 import { cn } from "../../lib/utils";
 
 /* ================= CARD UI COMPONENTS ================= */
-
+interface StateForecastRow {
+  state: string;
+  forecast: number;
+  demand: number;
+  droughtRisk: "Low" | "High" | "Critical";
+}
 function Card({ className, ...props }: React.ComponentProps<"div">) {
   return (
     <div
@@ -181,73 +186,87 @@ const ForecastHeatmap: React.FC<{ data: StateDemand[] }> = ({ data }) => {
 /* ================= PAGE ================= */
 
 export function ForecastingPage({ modelType }: ForecastingPageProps) {
-  const [stateData, setStateData] = useState<StateDemand[]>([]);
-  const [loading, setLoading] = useState(true);
+const [stateData, setStateData] = useState<StateForecastRow[]>([]);
+const [loading, setLoading] = useState(true);
 
-  useEffect(() => {
-    const fetchForecastData = async () => {
-      setLoading(true);
+useEffect(() => {
+  const fetchStateForecast = async () => {
+    setLoading(true);
 
-      const { data: rows, error } = await supabase
-        .from("water_consumption")
-        .select("state, weekly_consumption, drought_risk");
+    const { data, error } = await supabase
+      .from("water_consumption_analytics") // 👈 VIEW (State1–State15)
+      .select(
+        "state, weekly_consumption, weekly_rainfall, reservoir_level, temperature"
+      );
 
-      if (error) {
-        console.error(error);
-        setLoading(false);
-        return;
+    if (error || !data) {
+      console.error(error);
+      setLoading(false);
+      return;
+    }
+
+    const map: Record<
+      string,
+      { consumption: number; rainfall: number; reservoir: number; temp: number; count: number }
+    > = {};
+
+    data.forEach((r: any) => {
+      if (!r.state) return;
+
+      if (!map[r.state]) {
+        map[r.state] = {
+          consumption: 0,
+          rainfall: 0,
+          reservoir: 0,
+          temp: 0,
+          count: 0,
+        };
       }
 
-      const aggregated: Record<
-        string,
-        { total: number; riskScore: number }
-      > = {};
+      map[r.state].consumption += Number(r.weekly_consumption) || 0;
+      map[r.state].rainfall += Number(r.weekly_rainfall) || 0;
+      map[r.state].reservoir += Number(r.reservoir_level) || 0;
+      map[r.state].temp += Number(r.temperature) || 0;
+      map[r.state].count += 1;
+    });
 
-      rows.forEach((row: any) => {
-        const normalizedState = STATE_NAME_MAP[row.state];
-        if (!normalizedState) return;
+    const formatted: StateForecastRow[] = Object.entries(map).map(
+      ([state, v]) => {
+        const avgDemand = v.consumption / v.count;
+        const avgRain = v.rainfall / v.count;
+        const avgRes = v.reservoir / v.count;
+        const avgTemp = v.temp / v.count;
 
-        const consumption = Number(row.weekly_consumption) || 0;
+        // 🔮 Simple forecast model
+        const forecast =
+          avgDemand * (1 + Math.max(0, avgTemp - 30) * 0.015);
 
-        if (!aggregated[normalizedState]) {
-          aggregated[normalizedState] = { total: 0, riskScore: 0 };
-        }
+        const intensity = (avgDemand / forecast) * 100;
 
-        aggregated[normalizedState].total += consumption;
+        // 🚨 Risk logic based on intensity
+        let droughtRisk: StateForecastRow["droughtRisk"] = "Low";
+        if (intensity >= 80) droughtRisk = "Critical";
+        else if (intensity >= 60) droughtRisk = "High";
 
-        if (row.drought_risk === "Critical") aggregated[normalizedState].riskScore += 3;
-        else if (row.drought_risk === "High") aggregated[normalizedState].riskScore += 2;
-        else aggregated[normalizedState].riskScore += 1;
-      });
-
-      const maxDemand = Math.max(
-        ...Object.values(aggregated).map((v) => v.total)
-      );
-
-      const formatted: StateDemand[] = Object.entries(aggregated).map(
-        ([state, obj]) => ({
+        return {
           state,
-          forecast: Math.round(obj.total),
-          demand: maxDemand ? obj.total / maxDemand : 0,
-          droughtRisk:
-            obj.riskScore >= 6
-              ? "Critical"
-              : obj.riskScore >= 4
-              ? "High"
-              : "Normal",
-        })
-      );
+          forecast: Math.round(forecast),
+          demand: avgDemand / forecast, // intensity ratio
+          droughtRisk,
+        };
+      }
+    );
 
-      setStateData(formatted);
-      setLoading(false);
-    };
+    setStateData(formatted);
+    setLoading(false);
+  };
 
-    fetchForecastData();
-  }, []);
+  fetchStateForecast();
+}, []);
 
   const totalForecast = stateData.reduce((sum, s) => sum + s.forecast, 0);
   const highRiskStates = stateData.filter(
-    (s) => s.droughtRisk !== "Normal"
+    (s) => s.droughtRisk === "High" || s.droughtRisk === "Critical"
   );
   const peakState = [...stateData].sort(
     (a, b) => b.forecast - a.forecast
@@ -336,50 +355,64 @@ export function ForecastingPage({ modelType }: ForecastingPageProps) {
 
       {/* TABLE */}
       <Card>
-        <CardHeader>
-          <CardTitle>State-wise Forecast Details</CardTitle>
-        </CardHeader>
-        <CardContent>
-          <table className="w-full text-sm">
-            <thead>
-              <tr className="border-b">
-                <th className="p-3 text-left">State</th>
-                <th className="p-3 text-right">Forecast (ML)</th>
-                <th className="p-3 text-right">Intensity</th>
-                <th className="p-3 text-center">Risk</th>
+  <CardHeader>
+    <CardTitle>State-wise Forecast Details</CardTitle>
+  </CardHeader>
+
+  <CardContent>
+    {loading ? (
+      <p className="text-center text-gray-500">Loading forecast data…</p>
+    ) : stateData.length === 0 ? (
+      <p className="text-center text-gray-500">No data available</p>
+    ) : (
+      <table className="w-full text-sm">
+        <thead>
+          <tr className="border-b">
+            <th className="p-3 text-left">State</th>
+            <th className="p-3 text-right">Forecast (ML)</th>
+            <th className="p-3 text-right">Intensity</th>
+            <th className="p-3 text-center">Risk</th>
+          </tr>
+        </thead>
+        <tbody>
+          {stateData
+            .sort((a, b) => b.forecast - a.forecast)
+            .map((row) => (
+              <tr
+                key={row.state}
+                className="border-b hover:bg-gray-50"
+              >
+                <td className="p-3 font-medium">{row.state}</td>
+
+                <td className="p-3 text-right">
+                  {row.forecast.toLocaleString()}
+                </td>
+
+                <td className="p-3 text-right">
+                  {(row.demand * 100).toFixed(0)}%
+                </td>
+
+                <td className="p-3 text-center">
+                  <span
+                    className={`px-2 py-1 rounded-full text-xs ${
+                      row.droughtRisk === "Critical"
+                        ? "bg-red-100 text-red-800"
+                        : row.droughtRisk === "High"
+                        ? "bg-yellow-100 text-yellow-800"
+                        : "bg-green-100 text-green-800"
+                    }`}
+                  >
+                    {row.droughtRisk}
+                  </span>
+                </td>
               </tr>
-            </thead>
-            <tbody>
-              {stateData
-                .sort((a, b) => b.forecast - a.forecast)
-                .map((row) => (
-                  <tr key={row.state} className="border-b hover:bg-gray-50">
-                    <td className="p-3 font-medium">{row.state}</td>
-                    <td className="p-3 text-right">
-                      {row.forecast.toLocaleString()}
-                    </td>
-                    <td className="p-3 text-right">
-                      {(row.demand * 100).toFixed(0)}%
-                    </td>
-                    <td className="p-3 text-center">
-                      <span
-                        className={`px-2 py-1 rounded-full text-xs ${
-                          row.droughtRisk === "Critical"
-                            ? "bg-red-100 text-red-800"
-                            : row.droughtRisk === "High"
-                            ? "bg-yellow-100 text-yellow-800"
-                            : "bg-green-100 text-green-800"
-                        }`}
-                      >
-                        {row.droughtRisk}
-                      </span>
-                    </td>
-                  </tr>
-                ))}
-            </tbody>
-          </table>
-        </CardContent>
-      </Card>
+            ))}
+        </tbody>
+      </table>
+    )}
+  </CardContent>
+</Card>
+
     </div>
   );
 }

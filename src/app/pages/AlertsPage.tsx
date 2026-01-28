@@ -93,7 +93,7 @@ function useAlertsData() {
       setLoading(true);
 
       const { data, error } = await supabase
-        .from("water_consumption_all")
+        .from("water_consumption_analytics")
         .select(
           "state, weekly_consumption, weekly_rainfall, reservoir_level, temperature, population"
         );
