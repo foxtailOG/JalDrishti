@@ -4,12 +4,12 @@ import { supabase } from "../../lib/supabase";
 /* ================= CONFIG ================= */
 
 const ALERT_CONFIG = {
-  rainfallLow: 20,
-  reservoirLow: 40,
-  highDemandRatio: 0.85,
-  populationHigh: 50_000_000,
-  criticalScore: 5,
-  highScore: 3,
+  rainfallLow: 25,
+  reservoirLow: 45,
+  highDemandRatio: 0.75,
+  tempHigh: 35,
+  criticalScore: 4,
+  highScore: 2,
 };
 
 /* ================= TYPES ================= */
@@ -29,7 +29,6 @@ interface RawRow {
   weekly_rainfall: number;
   reservoir_level: number;
   temperature: number;
-  population: number;
 }
 
 /* ================= ALERT ENGINE ================= */
@@ -39,13 +38,14 @@ function evaluateStateRisk(
     demand: number;
     rainfall: number;
     reservoir: number;
-    population: number;
+    temperature: number;
     count: number;
   },
   maxDemand: number
 ): Alert | null {
   const avgRainfall = rowAgg.rainfall / rowAgg.count;
   const avgReservoir = rowAgg.reservoir / rowAgg.count;
+  const avgTemp = rowAgg.temperature / rowAgg.count;
   const demandRatio = rowAgg.demand / maxDemand;
 
   let score = 0;
@@ -53,7 +53,7 @@ function evaluateStateRisk(
 
   if (avgRainfall < ALERT_CONFIG.rainfallLow) {
     score += 2;
-    reasons.push("Very low rainfall");
+    reasons.push("Low rainfall");
   }
 
   if (avgReservoir < ALERT_CONFIG.reservoirLow) {
@@ -63,12 +63,12 @@ function evaluateStateRisk(
 
   if (demandRatio > ALERT_CONFIG.highDemandRatio) {
     score += 2;
-    reasons.push("Extremely high water demand");
+    reasons.push("High water demand");
   }
 
-  if (rowAgg.population > ALERT_CONFIG.populationHigh) {
+  if (avgTemp > ALERT_CONFIG.tempHigh) {
     score += 1;
-    reasons.push("High population pressure");
+    reasons.push("High temperature");
   }
 
   if (score < ALERT_CONFIG.highScore) return null;
@@ -93,9 +93,9 @@ function useAlertsData() {
       setLoading(true);
 
       const { data, error } = await supabase
-        .from("water_consumption_analytics")
+        .from("water_consumption")
         .select(
-          "state, weekly_consumption, weekly_rainfall, reservoir_level, temperature, population"
+          "state, weekly_consumption, weekly_rainfall, reservoir_level, temperature"
         );
 
       if (error || !data) {
@@ -110,7 +110,7 @@ function useAlertsData() {
           demand: number;
           rainfall: number;
           reservoir: number;
-          population: number;
+          temperature: number;
           count: number;
         }
       > = {};
@@ -121,7 +121,7 @@ function useAlertsData() {
             demand: 0,
             rainfall: 0,
             reservoir: 0,
-            population: r.population || 0,
+            temperature: 0,
             count: 0,
           };
         }
@@ -129,6 +129,7 @@ function useAlertsData() {
         stateAgg[r.state].demand += r.weekly_consumption || 0;
         stateAgg[r.state].rainfall += r.weekly_rainfall || 0;
         stateAgg[r.state].reservoir += r.reservoir_level || 0;
+        stateAgg[r.state].temperature += r.temperature || 0;
         stateAgg[r.state].count += 1;
       });
 

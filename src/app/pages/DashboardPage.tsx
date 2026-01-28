@@ -335,7 +335,7 @@ export function WaterConsumptionChart({
       setLoading(true);
 
       const { data: rows, error } = await supabase
-        .from("water_consumption_all")
+        .from("water_consumption_analytics")
         .select("week, state, weekly_consumption")
         .order("week", { ascending: true });
 

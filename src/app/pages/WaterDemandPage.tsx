@@ -72,7 +72,7 @@ export function ZoneWiseDemand() {
       setLoading(true);
 
       const { data: rows, error } = await supabase
-        .from("water_consumption")
+        .from("water_consumption_analytics")
         .select("state, weekly_consumption");
 
       if (error) {
