@@ -1,18 +1,11 @@
-import { DashboardSidebar } from "../app/components/DashboardSidebar";
-import { DashboardHeader } from "../app/components/DashboardHeader";
-import { DashboardFilters } from "../app/components/DashboardFilters";
-import { WaterConsumptionChart } from "../app/components/WaterConsumptionChart";
-import { RainfallChart } from "../app/components/RainfallChart";
-import { DroughtRiskIndicator } from "../app/components/DroughtRiskIndicator";
-import { ForecastCards } from "../app/components/ForecastCards";
+import { useState } from "react";
+
+import { DashboardSidebar, DashboardHeader, DashboardFilters } from "../app/pages/DashboardPage";
+import { DashboardPage } from "../app/pages/DashboardPage";
 import { WaterDemandPage } from "../app/pages/WaterDemandPage";
 import { ForecastingPage } from "../app/pages/ForecastingPage";
-
 import { AdvancedAnalyticsPage } from "../app/pages/AdvancedAnalyticsPage";
 import { AlertsPage } from "../app/pages/AlertsPage";
-
-
-import { useState } from "react";
 
 type TimeRange = "7D" | "30D" | "90D";
 type ModelType = "rf" | "lstm" | "ensemble";
@@ -34,12 +27,12 @@ export default function App() {
   const [searchQuery, setSearchQuery] = useState("");
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-gray-50 flex">
       {/* Sidebar */}
       <DashboardSidebar activeView={activeView} onViewChange={setActiveView} />
 
       {/* Main Content */}
-      <div className="ml-64">
+      <div className="flex-1 ml-64">
         <DashboardHeader
           searchQuery={searchQuery}
           onSearchChange={setSearchQuery}
@@ -47,8 +40,8 @@ export default function App() {
 
         <main className="pt-16 p-8">
           <div className="max-w-[1600px] mx-auto space-y-6">
-            {/* Page Title */}
-            <div className="mb-8">
+            {/* Page Heading */}
+            <header className="mb-8">
               <h1 className="text-3xl font-bold text-gray-900 mb-2">
                 {activeView === "dashboard" && "Water Demand Forecasting Dashboard"}
                 {activeView === "demand" && "Water Demand Analysis"}
@@ -75,9 +68,9 @@ export default function App() {
                 {activeView === "settings" &&
                   "Configure system parameters and preferences"}
               </p>
-            </div>
+            </header>
 
-            {/* DASHBOARD */}
+            {/* DASHBOARD VIEW */}
             {activeView === "dashboard" && (
               <>
                 <DashboardFilters
@@ -88,27 +81,16 @@ export default function App() {
                   onTimeRangeChange={setTimeRange}
                   onModelTypeChange={setModelType}
                 />
-
-                <ForecastCards modelType={modelType} area={area} />
-
-                <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-                  <div className="lg:col-span-2">
-                    <WaterConsumptionChart
-                      timeRange={timeRange}
-                      area={area}
-                    />
-                  </div>
-
-                  <div className="lg:col-span-1">
-                    <DroughtRiskIndicator area={area} />
-                  </div>
-                </div>
-
-                <RainfallChart timeRange={timeRange} area={area} />
+                <DashboardPage
+                  area={area}
+                  timeRange={timeRange}
+                  modelType={modelType}
+                />
               </>
             )}
-            {activeView === "alerts" && <AlertsPage />}
 
+            {/* ALERTS */}
+            {activeView === "alerts" && <AlertsPage />}
 
             {/* WATER DEMAND ANALYSIS */}
             {activeView === "demand" && (
@@ -118,28 +100,25 @@ export default function App() {
                 modelType={modelType}
               />
             )}
-            {activeView === "forecasts" && (
-  <ForecastingPage modelType={modelType} />
-)}
 
+            {/* FORECAST MODELS */}
+            {activeView === "forecasts" && (
+              <ForecastingPage modelType={modelType} />
+            )}
 
             {/* ADVANCED ANALYTICS */}
             {activeView === "analytics" && (
-              <AdvancedAnalyticsPage
-                area={area}
-                modelType={modelType}
-              />
+              <AdvancedAnalyticsPage />
             )}
 
-            {/* PLACEHOLDER FOR REMAINING VIEWS */}
-            {!["dashboard", "demand", "analytics", "forecasts","alerts"].includes(activeView) && (
-  <div className="bg-white rounded-lg shadow-md p-12 text-center">
-    <p className="text-gray-500 text-lg">
-      {activeView.charAt(0).toUpperCase() + activeView.slice(1)} view content will be displayed here
-    </p>
-  </div>
-)}
-
+            {/* PLACEHOLDER FOR OTHER VIEWS */}
+            {["reports", "settings"].includes(activeView) && (
+              <div className="bg-white rounded-lg shadow-md p-12 text-center">
+                <p className="text-gray-500 text-lg">
+                  {activeView.charAt(0).toUpperCase() + activeView.slice(1)} view content will be displayed here.
+                </p>
+              </div>
+            )}
           </div>
         </main>
       </div>

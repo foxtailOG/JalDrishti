@@ -1,17 +1,69 @@
-import React, { useEffect, useRef, useState } from "react";
-import L from "leaflet";
+import * as React from "react";
+import { useEffect, useRef, useState } from "react";
+import * as L from "leaflet";
 import "leaflet/dist/leaflet.css";
 
 import { supabase } from "../../lib/supabase";
-
-import {
-  Card,
-  CardContent,
-  CardHeader,
-  CardTitle,
-} from "../components/ui/card";
-
 import { Brain, TrendingUp, MapPin, Activity } from "lucide-react";
+import { cn } from "../../lib/utils";
+
+/* ================= CARD UI COMPONENTS ================= */
+
+function Card({ className, ...props }: React.ComponentProps<"div">) {
+  return (
+    <div
+      data-slot="card"
+      className={cn(
+        "bg-card text-card-foreground flex flex-col gap-6 rounded-xl border",
+        className,
+      )}
+      {...props}
+    />
+  );
+}
+
+function CardHeader({ className, ...props }: React.ComponentProps<"div">) {
+  return (
+    <div
+      data-slot="card-header"
+      className={cn(
+        "@container/card-header grid auto-rows-min grid-rows-[auto_auto] items-start gap-1.5 px-6 pt-6 has-data-[slot=card-action]:grid-cols-[1fr_auto] [.border-b]:pb-6",
+        className,
+      )}
+      {...props}
+    />
+  );
+}
+
+function CardTitle({ className, ...props }: React.ComponentProps<"div">) {
+  return (
+    <h4
+      data-slot="card-title"
+      className={cn("leading-none", className)}
+      {...props}
+    />
+  );
+}
+
+function CardContent({ className, ...props }: React.ComponentProps<"div">) {
+  return (
+    <div
+      data-slot="card-content"
+      className={cn("px-6 [&:last-child]:pb-6", className)}
+      {...props}
+    />
+  );
+}
+
+function CardFooter({ className, ...props }: React.ComponentProps<"div">) {
+  return (
+    <div
+      data-slot="card-footer"
+      className={cn("flex items-center px-6 pb-6 [.border-t]:pt-6", className)}
+      {...props}
+    />
+  );
+}
 
 /* ================= TYPES ================= */
 
@@ -88,7 +140,7 @@ const ForecastHeatmap: React.FC<{ data: StateDemand[] }> = ({ data }) => {
       .then((res) => res.json())
       .then((geo) => {
         L.geoJSON(geo, {
-          style: (feature) => {
+          style: (feature: any) => {
             const stateName = feature?.properties?.NAME_1;
             const stateData = stateMap[stateName];
 
@@ -99,7 +151,7 @@ const ForecastHeatmap: React.FC<{ data: StateDemand[] }> = ({ data }) => {
               fillOpacity: 0.7,
             };
           },
-          onEachFeature: (feature, layer) => {
+          onEachFeature: (feature: any, layer: any) => {
             const stateName = feature.properties.NAME_1;
             const stateData = stateMap[stateName];
 
@@ -151,7 +203,7 @@ export function ForecastingPage({ modelType }: ForecastingPageProps) {
         { total: number; riskScore: number }
       > = {};
 
-      rows.forEach((row) => {
+      rows.forEach((row: any) => {
         const normalizedState = STATE_NAME_MAP[row.state];
         if (!normalizedState) return;
 
