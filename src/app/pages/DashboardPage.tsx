@@ -79,7 +79,7 @@ export function DashboardSidebar({ activeView, onViewChange }: DashboardSidebarP
             <Droplets className="w-6 h-6 text-blue-950" />
           </div>
           <div>
-            <h1 className="font-bold text-lg">AquaForecast</h1>
+            <h1 className="font-bold text-lg">Jal Drishti</h1>
             <p className="text-xs text-blue-300">Water Intelligence</p>
           </div>
         </div>
@@ -335,7 +335,7 @@ export function WaterConsumptionChart({
       setLoading(true);
 
       const { data: rows, error } = await supabase
-        .from("water_consumption")
+        .from("water_consumption_all")
         .select("week, state, weekly_consumption")
         .order("week", { ascending: true });
 
@@ -456,7 +456,7 @@ export function RainfallChart({ timeRange, area }: RainfallChartProps) {
       setLoading(true);
 
       const { data: rows, error } = await supabase
-        .from("water_consumption")
+        .from("water_consumption_all")
         .select("week, state, weekly_rainfall, reservoir_level")
         .order("week", { ascending: true });
 
@@ -608,10 +608,28 @@ export function DroughtRiskIndicator({ area }: DroughtRiskIndicatorProps) {
 
   const colors =
     riskColor === "green"
-      ? { bg: "bg-green-500", text: "text-green-700", badge: "bg-green-100" }
+      ? { 
+          bg: "from-green-400 to-emerald-500", 
+          text: "text-green-700", 
+          badge: "bg-gradient-to-r from-green-100 to-emerald-100 text-green-800",
+          stroke: "#10b981",
+          glow: "shadow-green-200"
+        }
       : riskColor === "yellow"
-      ? { bg: "bg-yellow-500", text: "text-yellow-700", badge: "bg-yellow-100" }
-      : { bg: "bg-red-500", text: "text-red-700", badge: "bg-red-100" };
+      ? { 
+          bg: "from-yellow-400 to-orange-500", 
+          text: "text-yellow-700", 
+          badge: "bg-gradient-to-r from-yellow-100 to-orange-100 text-yellow-800",
+          stroke: "#f59e0b",
+          glow: "shadow-yellow-200"
+        }
+      : { 
+          bg: "from-red-400 to-rose-500", 
+          text: "text-red-700", 
+          badge: "bg-gradient-to-r from-red-100 to-rose-100 text-red-800",
+          stroke: "#ef4444",
+          glow: "shadow-red-200"
+        };
 
   const areaLabels: Record<AreaType, string> = {
     central: "Central India",
@@ -622,55 +640,112 @@ export function DroughtRiskIndicator({ area }: DroughtRiskIndicatorProps) {
   };
 
   return (
-    <Card className="p-6 shadow-md">
-      <div className="flex justify-between mb-4">
+    <Card className={`p-6 shadow-lg ${colors.glow} bg-gradient-to-br from-white to-gray-50 border-0`}>
+      <div className="flex justify-between mb-6">
         <div>
-          <h3 className="font-bold text-lg">Drought Risk Indicator</h3>
-          <p className="text-sm text-gray-500">30-Day Forecast • {areaLabels[area]}</p>
+          <h3 className="font-bold text-xl text-gray-900 flex items-center gap-2">
+            <div className={`w-3 h-3 rounded-full bg-gradient-to-r ${colors.bg} animate-pulse`}></div>
+            Drought Risk Monitor
+          </h3>
+          <p className="text-sm text-gray-600 mt-1">30-Day AI Forecast • {areaLabels[area]}</p>
         </div>
-        <AlertTriangle className={`w-6 h-6 ${colors.text}`} />
-      </div>
-
-      <div className="relative flex justify-center my-6">
-        <svg className="w-44 h-44 -rotate-90">
-          <circle cx="88" cy="88" r="70" stroke="#e5e7eb" strokeWidth="10" fill="none" />
-          <circle
-            cx="88"
-            cy="88"
-            r="70"
-            stroke={colors.bg.replace("bg-", "#")}
-            strokeWidth="10"
-            strokeDasharray={`${risk * 4.4} 440`}
-            strokeLinecap="round"
-          />
-        </svg>
-
-        <div className="absolute inset-0 flex flex-col items-center justify-center">
-          <Droplets className={`w-8 h-8 ${colors.text}`} />
-          <span className="text-3xl font-bold">{risk}%</span>
-          <span className="text-sm text-gray-500">Risk Level</span>
+        <div className={`p-3 rounded-full bg-gradient-to-r ${colors.bg} ${colors.glow} shadow-lg`}>
+          <AlertTriangle className="w-6 h-6 text-white" />
         </div>
       </div>
 
-      <div className="flex justify-center gap-3 items-center">
-        <Badge className={`${colors.badge} ${colors.text} px-4 py-1`}>{riskStatus} Risk</Badge>
-        <span className="text-sm text-gray-600">
+      <div className="relative flex justify-center my-8">
+        {/* Outer glow ring */}
+        <div className={`absolute inset-0 rounded-full bg-gradient-to-r ${colors.bg} opacity-20 blur-xl animate-pulse`}></div>
+        
+        {/* Main circular progress */}
+        <div className="relative">
+          <svg className="w-48 h-48 -rotate-90 drop-shadow-lg">
+            {/* Background circle */}
+            <circle 
+              cx="96" 
+              cy="96" 
+              r="75" 
+              stroke="#f1f5f9" 
+              strokeWidth="12" 
+              fill="none" 
+              className="drop-shadow-sm"
+            />
+            {/* Progress circle with gradient */}
+            <defs>
+              <linearGradient id={`gradient-${riskColor}`} x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stopColor={riskColor === "green" ? "#10b981" : riskColor === "yellow" ? "#f59e0b" : "#ef4444"} />
+                <stop offset="100%" stopColor={riskColor === "green" ? "#059669" : riskColor === "yellow" ? "#d97706" : "#dc2626"} />
+              </linearGradient>
+            </defs>
+            <circle
+              cx="96"
+              cy="96"
+              r="75"
+              stroke={`url(#gradient-${riskColor})`}
+              strokeWidth="12"
+              strokeDasharray={`${risk * 4.71} 471`}
+              strokeLinecap="round"
+              fill="none"
+              className="drop-shadow-md transition-all duration-1000 ease-out"
+              style={{
+                filter: `drop-shadow(0 0 8px ${colors.stroke}40)`
+              }}
+            />
+          </svg>
+
+          {/* Center content */}
+          <div className="absolute inset-0 flex flex-col items-center justify-center">
+            <div className={`p-4 rounded-full bg-gradient-to-r ${colors.bg} shadow-lg mb-2`}>
+              <Droplets className="w-8 h-8 text-white" />
+            </div>
+            <span className="text-4xl font-bold text-gray-900 mb-1">{risk}%</span>
+            <span className="text-sm text-gray-500 font-medium">Risk Level</span>
+          </div>
+        </div>
+      </div>
+
+      <div className="flex justify-center mb-6">
+        <div className={`${colors.badge} px-6 py-3 rounded-full shadow-md border`}>
+          <div className="flex items-center gap-3">
+            <div className={`w-2 h-2 rounded-full bg-gradient-to-r ${colors.bg} animate-pulse`}></div>
+            <span className="font-semibold text-lg">{riskStatus} Risk</span>
+          </div>
+        </div>
+      </div>
+
+      <div className="text-center mb-6">
+        <p className={`text-sm font-medium ${colors.text}`}>
           {riskStatus === "Low"
-            ? "Water supply stable"
+            ? "🌊 Water supply is stable and secure"
             : riskStatus === "Moderate"
-            ? "Monitor usage closely"
-            : "Immediate conservation needed"}
-        </span>
+            ? "⚠️ Monitor water usage patterns closely"
+            : "🚨 Immediate water conservation measures needed"}
+        </p>
       </div>
 
-      <div className="grid grid-cols-2 gap-4 mt-6 pt-4 border-t">
-        <div>
-          <p className="text-xs text-gray-500">Reservoir Level</p>
-          <p className="text-lg font-bold">{reservoir}%</p>
+      <div className="grid grid-cols-2 gap-6">
+        <div className="bg-gradient-to-br from-blue-50 to-cyan-50 p-4 rounded-xl border border-blue-100">
+          <div className="flex items-center gap-2 mb-2">
+            <div className="w-2 h-2 rounded-full bg-blue-500"></div>
+            <p className="text-xs text-blue-600 font-medium uppercase tracking-wide">Reservoir Level</p>
+          </div>
+          <p className="text-2xl font-bold text-blue-900">{reservoir}%</p>
+          <div className="w-full bg-blue-200 h-2 rounded-full mt-2">
+            <div 
+              className="bg-gradient-to-r from-blue-400 to-blue-600 h-2 rounded-full transition-all duration-1000 ease-out" 
+              style={{ width: `${reservoir}%` }}
+            ></div>
+          </div>
         </div>
-        <div>
-          <p className="text-xs text-gray-500">Days to Critical</p>
-          <p className="text-lg font-bold">{daysToCritical} days</p>
+        
+        <div className="bg-gradient-to-br from-purple-50 to-indigo-50 p-4 rounded-xl border border-purple-100">
+          <div className="flex items-center gap-2 mb-2">
+            <div className="w-2 h-2 rounded-full bg-purple-500"></div>
+            <p className="text-xs text-purple-600 font-medium uppercase tracking-wide">Days to Critical</p>
+          </div>
+          <p className="text-2xl font-bold text-purple-900">{daysToCritical}</p>
+          <p className="text-xs text-purple-600 mt-1">days remaining</p>
         </div>
       </div>
     </Card>
@@ -702,7 +777,7 @@ export function ForecastCards({ modelType, area }: ForecastCardsProps) {
   useEffect(() => {
     const fetchData = async () => {
       const { data, error } = await supabase
-        .from("water_consumption")
+        .from("water_consumption_all")
         .select("weekly_consumption, weekly_rainfall, temperature, season, state");
 
       if (!error && data) {
