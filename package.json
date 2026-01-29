@@ -64,5 +64,20 @@
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.46.4",
     "vite": "^7.2.4"
-  }
+  },
+  "description": "Team App",
+  "main": "eslint.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ansh19872005/Jal_Drishti.git"
+  },
+  "keywords": [
+    "Harsh"
+  ],
+  "author": "Harsh",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ansh19872005/Jal_Drishti/issues"
+  },
+  "homepage": "https://github.com/Ansh19872005/Jal_Drishti#readme"
 }
