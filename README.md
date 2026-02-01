@@ -1,73 +1,166 @@
-# React + TypeScript + Vite
+# Jal Drishti 🌊
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A comprehensive water demand forecasting and analytics platform built with React, TypeScript, and modern web technologies. Jal Drishti provides real-time monitoring, predictive analytics, and AI-driven insights for water resource management across multiple Indian states.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Real-time Dashboard**: Monitor water consumption patterns and demand forecasts
+- **Predictive Analytics**: AI-powered weekly demand prediction using multiple ML models
+- **State-wise Analysis**: Comprehensive data coverage for 8 Indian states
+- **Interactive Visualizations**: Charts, maps, and data tables for better insights
+- **Advanced Filtering**: Filter by area, time range, and prediction models
+- **Alert System**: Critical notifications for demand anomalies
+- **Responsive Design**: Modern UI with dark/light theme support
 
-## React Compiler
+## 🏗️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend**: React 19, TypeScript, Vite
+- **UI Components**: Radix UI, Tailwind CSS
+- **Charts**: Recharts
+- **Maps**: Leaflet, React Leaflet
+- **Database**: Supabase
+- **AI Integration**: OpenAI API
+- **State Management**: React Hooks
+- **Styling**: Tailwind CSS with custom themes
 
-## Expanding the ESLint configuration
+## 📊 Data Coverage
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+The platform includes weekly water consumption datasets for:
+- Andhra Pradesh
+- Assam
+- Chhattisgarh
+- Goa
+- Gujarat
+- Karnataka
+- Maharashtra
+- Rajasthan
+    And More!!!!
+## 🛠️ Installation
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+1. **Clone the repository**
+   ```bash
+   git clone https:/foxtailOG/github.com//Jal_Drishti.git
+   cd Jal_Drishti
+   ```
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+3. **Environment Setup**
+   Create a `.env` file in the root directory and add your environment variables:
+   ```env
+   VITE_SUPABASE_URL=your_supabase_url
+   VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+   VITE_OPENAI_API_KEY=your_openai_api_key
+   ```
+
+4. **Start the development server**
+   ```bash
+   npm run dev
+   ```
+
+5. **Open your browser**
+   Navigate to `http://localhost:5173`
+
+## 📝 Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
+
+## 🏛️ Project Structure
+
+```
+src/
+├── app/
+│   ├── components/
+│   │   ├── ui/           # Reusable UI components
+│   │   └── figma/        # Design system components
+│   ├── pages/            # Main application pages
+│   │   ├── DashboardPage.tsx
+│   │   ├── WaterDemandPage.tsx
+│   │   ├── ForecastingPage.tsx
+│   │   ├── AdvancedAnalyticsPage.tsx
+│   │   ├── AlertsPage.tsx
+│   │   └── SettingsPage.tsx
+│   └── App.tsx           # Main application component
+├── lib/
+│   ├── supabase.ts       # Database configuration
+│   └── utils.ts          # Utility functions
+├── styles/               # Global styles and themes
+└── Data/                 # CSV datasets for different states
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🎯 Key Components
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Dashboard
+- Real-time water demand monitoring
+- Predictive analytics overview
+- Key performance indicators
+- Interactive charts and visualizations
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### Water Demand Analysis
+- Detailed consumption patterns
+- Historical data analysis
+- State-wise comparisons
+- Usage trend analysis
+
+### Advanced Analytics
+- AI-powered weekly predictions
+- Machine learning model insights
+- Demand forecasting accuracy metrics
+- Anomaly detection
+
+### Forecasting Models
+- Random Forest (RF)
+- LSTM Neural Networks
+- Ensemble Methods
+- Model performance comparison
+
+## 🔧 Configuration
+
+### Tailwind CSS
+The project uses a custom Tailwind configuration with:
+- Custom color schemes
+- Responsive breakpoints
+- Component-specific utilities
+
+### TypeScript
+Strict TypeScript configuration for:
+- Type safety
+- Better development experience
+- Enhanced code quality
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## 📄 License
+
+This project is licensed under the ISC License.
+
+## 👥 Team
+
+- **Author**: Harsh
+- **Repository**: [Jal_Drishti](https://github.com/Ansh19872005/Jal_Drishti)
+
+## 🐛 Issues
+
+Report bugs and feature requests on the [Issues page](https://github.com/Ansh19872005/Jal_Drishti/issues).
+
+## 🌟 Acknowledgments
+
+- Water consumption data from various Indian state departments
+- Open source community for the amazing tools and libraries
+- Contributors and maintainers
+
+---
+
+**Jal Drishti** - Empowering water resource management through data-driven insights and predictive analytics.
